@@ -1,0 +1,57 @@
+name: Mise à jour de la carte
+
+on:
+  schedule:
+    - cron: "23 * * * *"   # toutes les heures
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: carte
+  cancel-in-progress: false
+
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publication.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Lire l'actualité
+        id: lecture
+        continue-on-error: true
+        run: python3 moteur/update.py
+        env:
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          IA_MODEL: ${{ vars.IA_MODEL }}
+
+      - name: Enregistrer les données
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data.json site/data.js
+          git diff --cached --quiet && exit 0
+          git commit -m "Mise à jour automatique de la carte"
+          git pull --rebase
+          git push
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - id: publication
+        uses: actions/deploy-pages@v4
+
+      - name: Signaler un échec de lecture
+        if: steps.lecture.outcome == 'failure'
+        run: exit 1
