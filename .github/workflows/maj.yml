@@ -50,7 +50,7 @@ jobs:
           path: site
 
       - id: publication
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
       - name: Signaler un échec de lecture
         if: steps.lecture.outcome == 'failure'
