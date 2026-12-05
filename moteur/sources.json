@@ -1,0 +1,12 @@
+[
+ {"nom": "France 24", "groupe": "france-medias-monde", "url": "https://www.france24.com/fr/rss"},
+ {"nom": "RFI", "groupe": "france-medias-monde", "url": "https://www.rfi.fr/fr/rss"},
+ {"nom": "Le Monde", "groupe": "lemonde", "url": "https://www.lemonde.fr/international/rss_full.xml"},
+ {"nom": "Franceinfo", "groupe": "franceinfo", "url": "https://www.franceinfo.fr/monde.rss", "secours": ["https://www.francetvinfo.fr/monde.rss"]},
+ {"nom": "Le Figaro", "groupe": "lefigaro", "url": "https://www.lefigaro.fr/rss/figaro_international.xml"},
+ {"nom": "Libération", "groupe": "liberation", "url": "https://www.liberation.fr/arc/outboundfeeds/rss-all/category/international/?outputType=xml"},
+ {"nom": "La Croix", "groupe": "lacroix", "url": "https://www.la-croix.com/feeds/rss/site.xml"},
+ {"nom": "20 Minutes", "groupe": "20minutes", "url": "https://www.20minutes.fr/feeds/rss-monde.xml", "secours": ["https://www.20minutes.fr/feeds/rss-une.xml"]},
+ {"nom": "Ouest-France", "groupe": "ouest-france", "url": "https://www.ouest-france.fr/rss/monde", "secours": ["https://www.ouest-france.fr/rss/une"]},
+ {"nom": "ONU Info", "groupe": "onu", "url": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml"}
+]

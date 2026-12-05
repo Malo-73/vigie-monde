@@ -1,0 +1,1742 @@
+{
+ "meta": {
+  "genere": "2026-12-04T12:34:16+01:00",
+  "verification": null,
+  "mode": "initial",
+  "sources_ok": 0,
+  "sources_total": 0
+ },
+ "situations": [
+  {
+   "id": "ukraine",
+   "type": "guerre",
+   "titre": "Guerre Russie–Ukraine",
+   "court": "Ukraine",
+   "lieu": "Est de l'Ukraine",
+   "lat": 48.2,
+   "lon": 36.9,
+   "depuis": "2022-02-24",
+   "statut": "Combats en cours, médiation américaine",
+   "resume": "Invasion russe à grande échelle depuis février 2022, après l'annexion de la Crimée en 2014. Une médiation américaine est en cours et les frappes se poursuivent.",
+   "camps": [
+    {
+     "nom": "Russie",
+     "pays": [
+      "RUS"
+     ]
+    },
+    {
+     "nom": "Ukraine",
+     "pays": [
+      "UKR"
+     ]
+    }
+   ],
+   "pays": [
+    "RUS",
+    "UKR",
+    "USA"
+   ],
+   "mots_cles": [
+    "ukrain",
+    "zelensk",
+    "kyiv$",
+    "kiev$",
+    "donbas",
+    "zaporij",
+    "zaporizh"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "texte": "Des frappes russes font au moins 24 morts selon les autorités ukrainiennes ; l'ambassade d'Allemagne à Kyiv est endommagée.",
+     "sources": [
+      {
+       "nom": "AFP · Boursorama",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/ukraine-24-morts-dans-des-frappes-russes-l-ambassade-allemande-endommagee-a-kiev-c78c4a67e4788fe74d2ff68d56dcf43c"
+      }
+     ],
+     "origine": "initial"
+    },
+    {
+     "date": "2026-12-02",
+     "texte": "À l'OTAN, pas de consensus pour autoriser la Pologne à abattre des missiles russes au-dessus de l'Ukraine.",
+     "sources": [
+      {
+       "nom": "AFP · Boursorama",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/ukraine-24-morts-dans-des-frappes-russes-l-ambassade-allemande-endommagee-a-kiev-c78c4a67e4788fe74d2ff68d56dcf43c"
+      }
+     ],
+     "origine": "initial"
+    },
+    {
+     "date": "2026-12-02",
+     "texte": "La médiation menée par les États-Unis, récemment relancée, n'enregistre pas d'avancée majeure.",
+     "sources": [
+      {
+       "nom": "AFP · Boursorama",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/ukraine-24-morts-dans-des-frappes-russes-l-ambassade-allemande-endommagee-a-kiev-c78c4a67e4788fe74d2ff68d56dcf43c"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "iran",
+   "type": "guerre",
+   "titre": "Guerre Iran contre États-Unis et Israël",
+   "court": "Iran",
+   "lieu": "Iran et détroit d'Ormuz",
+   "lat": 29.0,
+   "lon": 54.5,
+   "depuis": "2026-02-28",
+   "statut": "Blocus américain, pas d'accord",
+   "resume": "Guerre déclenchée fin février 2026 par des frappes américaines et israéliennes. La marine américaine bloque les ports iraniens et le trafic dans le détroit d'Ormuz reste menacé.",
+   "camps": [
+    {
+     "nom": "États-Unis et Israël",
+     "pays": [
+      "USA",
+      "ISR"
+     ]
+    },
+    {
+     "nom": "Iran",
+     "pays": [
+      "IRN"
+     ]
+    }
+   ],
+   "pays": [
+    "IRN",
+    "USA",
+    "ISR"
+   ],
+   "mots_cles": [
+    "iran",
+    "tehran",
+    "teheran",
+    "hormuz",
+    "ormuz"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "texte": "Deux pétroliers prennent feu après avoir heurté des mines dans le détroit d'Ormuz, selon les Gardiens de la révolution iraniens ; le lendemain, le Brent dépasse 95 dollars.",
+     "sources": [
+      {
+       "nom": "Reuters · Boursorama",
+       "url": "https://www.boursorama.com/bourse/actualites/les-cours-du-petrole-progressent-d-environ-1-suite-aux-attaques-contre-des-navires-dans-le-detroit-d-ormuz-af032d42298902528c7acca25bcae282"
+      }
+     ],
+     "origine": "initial"
+    },
+    {
+     "date": "2026-11-25",
+     "texte": "L'inflation annuelle a atteint 76,8 % en octobre selon les chiffres officiels ; Téhéran dit ne pas s'inquiéter du blocus naval américain.",
+     "sources": [
+      {
+       "nom": "Reuters · Boursorama",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/l-iran-se-dit-pret-a-resister-au-blocus-americain-veut-freiner-l-inflation-aceb4ffa2bf0eceeb9cb012427910976"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "gaza",
+   "type": "guerre",
+   "titre": "Guerre à Gaza",
+   "court": "Gaza",
+   "lieu": "Bande de Gaza",
+   "lat": 31.35,
+   "lon": 34.35,
+   "depuis": "2023-10-07",
+   "statut": "Cessez-le-feu fragile depuis octobre 2025",
+   "resume": "Guerre déclenchée par l'attaque du Hamas du 7 octobre 2023. Le cessez-le-feu d'octobre 2025 tient mal et le plan de paix avance lentement.",
+   "camps": [
+    {
+     "nom": "Israël",
+     "pays": [
+      "ISR"
+     ]
+    },
+    {
+     "nom": "Hamas",
+     "pays": [
+      "PSE"
+     ]
+    }
+   ],
+   "pays": [
+    "ISR",
+    "PSE",
+    "USA"
+   ],
+   "mots_cles": [
+    "gaza",
+    "hamas"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-12-01",
+     "texte": "Un premier pas est franchi vers le déploiement de la force internationale de stabilisation à Gaza.",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/gaza/plan-de-paix-pour-gaza-un-premier-pas-pour-le-deploiement-de-la-force-internationale-de-stabilisation-8958c910-ed81-11f1-abac-4b71c6510ef6"
+      }
+     ],
+     "origine": "initial"
+    },
+    {
+     "date": "2026-11-30",
+     "texte": "Donald Trump réunit son « Conseil de la paix » pour faire avancer ses projets pour Gaza.",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261130-gaza-trump-r%C3%A9unit-conseil-paix-pour-faire-avancer-projets-isf"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "liban",
+   "type": "guerre",
+   "titre": "Israël contre le Hezbollah au Liban",
+   "court": "Liban",
+   "lieu": "Sud du Liban",
+   "lat": 33.7,
+   "lon": 35.7,
+   "depuis": "2026-03-02",
+   "statut": "Trêve précaire, violations répétées",
+   "resume": "Nouvelle guerre ouverte depuis le 2 mars 2026. Des trêves ont été annoncées au printemps, sans règlement durable.",
+   "camps": [
+    {
+     "nom": "Israël",
+     "pays": [
+      "ISR"
+     ]
+    },
+    {
+     "nom": "Hezbollah",
+     "pays": [
+      "LBN"
+     ]
+    }
+   ],
+   "pays": [
+    "ISR",
+    "LBN"
+   ],
+   "mots_cles": [
+    "hezbollah",
+    "leban",
+    "liban"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "texte": "Un rapport de l'ONU dénonce de probables crimes contre l'humanité commis par Israël au Liban et met aussi en cause le Hezbollah ; Israël le rejette.",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/l-onu-denonce-de-probables-crimes-contre-l-humanite-commis-par-israel-au-liban-et-appelle-a-une-action-internationale-pour-mettre-fin-a-l-impunite_8308272.html"
+      },
+      {
+       "nom": "Human Rights Watch",
+       "url": "https://www.hrw.org/fr/news/2026/12/02/liban-un-rapport-de-lonu-conclut-quisrael-et-le-hezbollah-ont-commis-des-crimes"
+      }
+     ],
+     "origine": "initial"
+    },
+    {
+     "date": "2026-06-26",
+     "texte": "Israël et le Liban signent à Washington un accord-cadre, que le Hezbollah rejette.",
+     "sources": [
+      {
+       "nom": "Slate.fr",
+       "url": "https://www.slate.fr/politique/israel-liban-hezbollah-iran-accord-cadre-washington-desarmement-retrait"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "yemen",
+   "type": "guerre",
+   "titre": "Yémen : Houthis contre la coalition saoudienne",
+   "court": "Yémen",
+   "lieu": "Yémen",
+   "lat": 15.4,
+   "lon": 44.3,
+   "depuis": "2026-09-03",
+   "statut": "Offensive en cours, frappes sur l'Arabie saoudite",
+   "resume": "La guerre civile yéménite, ouverte en 2014, s'est brutalement rallumée en septembre 2026. Les Houthis frappent le territoire saoudien.",
+   "camps": [
+    {
+     "nom": "Houthis",
+     "pays": [
+      "YEM"
+     ]
+    },
+    {
+     "nom": "Arabie saoudite et gouvernement yéménite",
+     "pays": [
+      "SAU"
+     ]
+    }
+   ],
+   "pays": [
+    "YEM",
+    "SAU"
+   ],
+   "mots_cles": [
+    "houthi",
+    "yemen"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-12-03",
+     "texte": "Le centre de Riyad est touché pour la première fois par une frappe attribuée aux Houthis.",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/info-en-continu/20261203-le-centre-de-riyad-touch%C3%A9-pour-la-premi%C3%A8re-fois-par-une-frappe-attribu%C3%A9e-aux-houthis"
+      }
+     ],
+     "origine": "initial"
+    },
+    {
+     "date": "2026-09-05",
+     "texte": "Les Houthis mènent une offensive terrestre vers le détroit de Bab el-Mandeb et menacent Taëz.",
+     "sources": [
+      {
+       "nom": "RFI · Yahoo Actualités",
+       "url": "https://fr.news.yahoo.com/y%C3%A9men-pr%C3%A8s-200-morts-nouvelle-154121563.html"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "soudan",
+   "type": "guerre",
+   "titre": "Guerre au Soudan",
+   "court": "Soudan",
+   "lieu": "Kordofan",
+   "lat": 13.4,
+   "lon": 29.6,
+   "depuis": "2023-04-15",
+   "statut": "Combats en cours, médiation affaiblie",
+   "resume": "L'armée régulière affronte les Forces de soutien rapide (FSR), une force paramilitaire, depuis avril 2023. C'est l'une des pires crises humanitaires actuelles.",
+   "camps": [
+    {
+     "nom": "Armée soudanaise",
+     "pays": [
+      "SDN"
+     ]
+    },
+    {
+     "nom": "Forces de soutien rapide",
+     "pays": [
+      "SDN"
+     ]
+    }
+   ],
+   "pays": [
+    "SDN",
+    "ARE"
+   ],
+   "mots_cles": [
+    "sudan",
+    "soudan",
+    "darfur",
+    "darfour",
+    "khartoum"
+   ],
+   "sauf": [
+    "south_sudan",
+    "soudan_du_sud",
+    "sud_soudan"
+   ],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "texte": "L'ONU alerte sur des signes de famine : plus de 19 millions de personnes sont en insécurité alimentaire aiguë au Soudan.",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/fr/story/2026/12/1159938"
+      }
+     ],
+     "origine": "initial"
+    },
+    {
+     "date": "2026-12-02",
+     "texte": "Les Émirats arabes unis se retirent du « Quad », le groupe de quatre pays qui cherche une issue à la guerre.",
+     "sources": [
+      {
+       "nom": "Boursorama",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/soudan-les-emirats-arabes-unis-se-retirent-du-quad-cherchant-une-issue-a-la-guerre-9e8f7dd647cf3d627a06c3c1090670c9"
+      }
+     ],
+     "origine": "initial"
+    },
+    {
+     "date": "2026-11-22",
+     "texte": "Des frappes de drones imputées à l'Éthiopie touchent des habitations à Khartoum.",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/afrique/20261122-des-frappes-de-drones-imput%C3%A9es-%C3%A0-l-%C3%A9thiopie-touchent-des-habitations-%C3%A0-khartoum"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "ethiopie",
+   "type": "guerre",
+   "titre": "Guerre en Éthiopie, bras de fer avec l'Érythrée",
+   "court": "Éthiopie",
+   "lieu": "Tigré et nord de l'Éthiopie",
+   "lat": 13.6,
+   "lon": 39.2,
+   "depuis": "2026-09-23",
+   "statut": "Combats en cours",
+   "resume": "Une coalition de forces opposées à Addis-Abeba a lancé une offensive en septembre 2026. L'implication de l'Érythrée fait craindre une guerre entre les deux États.",
+   "camps": [
+    {
+     "nom": "Gouvernement éthiopien",
+     "pays": [
+      "ETH"
+     ]
+    },
+    {
+     "nom": "Érythrée et coalition rebelle",
+     "pays": [
+      "ERI"
+     ]
+    }
+   ],
+   "pays": [
+    "ETH",
+    "ERI"
+   ],
+   "mots_cles": [
+    "ethiopi",
+    "tigray",
+    "eritre",
+    "erythre",
+    "amhara"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-09-28",
+     "texte": "Les rebelles du Tigré avancent en Afar ; l'Éthiopie accuse ses voisins.",
+     "sources": [
+      {
+       "nom": "Euronews",
+       "url": "https://fr.euronews.com/2026/09/28/les-rebelles-du-tigre-avancent-en-afar-lethiopie-accuse-ses-voisins"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "rdc",
+   "type": "guerre",
+   "titre": "Est de la RD Congo : guerre avec le M23",
+   "court": "RD Congo",
+   "lieu": "Kivu",
+   "lat": -1.8,
+   "lon": 28.9,
+   "depuis": "2022",
+   "statut": "Combats en cours, processus de paix enlisés",
+   "resume": "Le mouvement rebelle M23, soutenu par le Rwanda selon l'ONU et Washington, contrôle des zones de l'est congolais. Kigali conteste ces accusations.",
+   "camps": [
+    {
+     "nom": "RD Congo",
+     "pays": [
+      "COD"
+     ]
+    },
+    {
+     "nom": "M23 et Rwanda",
+     "pays": [
+      "RWA"
+     ]
+    }
+   ],
+   "pays": [
+    "COD",
+    "RWA"
+   ],
+   "mots_cles": [
+    "m23$",
+    "kivu",
+    "goma$",
+    "rdc$",
+    "dr_congo",
+    "rd_congo",
+    "democratique_du_congo"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-10-29",
+     "texte": "Washington sanctionne le ministère rwandais de la Défense, qu'il accuse de soutenir le M23.",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261029-rd-congo-washington-sanctionne-le-minist%C3%A8re-rwandais-de-la-d%C3%A9fense-pour-son-soutien-au-m23"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "sahel",
+   "type": "guerre",
+   "titre": "Mali et Sahel : offensive jihadiste et rebelle",
+   "court": "Mali",
+   "lieu": "Mali",
+   "lat": 16.8,
+   "lon": -2.2,
+   "depuis": "2012",
+   "statut": "Offensive en cours depuis avril 2026",
+   "resume": "Insurrection au Sahel depuis 2012. En avril 2026, les jihadistes du JNIM et les rebelles du FLA ont lancé une offensive coordonnée contre la junte, appuyée par la Russie.",
+   "camps": [
+    {
+     "nom": "Junte malienne et Africa Corps russe",
+     "pays": [
+      "MLI",
+      "RUS"
+     ]
+    },
+    {
+     "nom": "JNIM et rebelles du FLA",
+     "pays": []
+    }
+   ],
+   "pays": [
+    "MLI",
+    "BFA",
+    "NER",
+    "RUS"
+   ],
+   "mots_cles": [
+    "mali$",
+    "malian",
+    "malien",
+    "bamako",
+    "jnim",
+    "kidal",
+    "sahel",
+    "burkina",
+    "niger$"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-10-06",
+     "texte": "L'armée malienne annonce être entrée dans Kidal, désertée par les rebelles touareg.",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/afrique/20261006-mali-l-arm%C3%A9e-annonce-%C3%AAtre-entr%C3%A9e-dans-kidal-d%C3%A9sert%C3%A9e-par-les-rebelles-touareg"
+      }
+     ],
+     "origine": "initial"
+    },
+    {
+     "date": "2026-04-25",
+     "texte": "Les jihadistes du JNIM revendiquent des attaques coordonnées avec les rebelles touareg à travers le Mali.",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/afrique/20260425-en-direct-mali-arm%C3%A9e-groupes-terroristes-combats-bamako-casernes-gao-kidal-s%C3%A9var%C3%A9-kati-a%C3%A9roport"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "birmanie",
+   "type": "guerre",
+   "titre": "Guerre civile en Birmanie",
+   "court": "Birmanie",
+   "lieu": "Birmanie",
+   "lat": 20.6,
+   "lon": 96.0,
+   "depuis": "2021-02-01",
+   "statut": "Combats en cours",
+   "resume": "Depuis le coup d'État de 2021, l'armée affronte une résistance armée et des groupes ethniques. Un pouvoir soutenu par les militaires s'est installé en 2026 après des élections contestées.",
+   "camps": [
+    {
+     "nom": "Armée birmane",
+     "pays": [
+      "MMR"
+     ]
+    },
+    {
+     "nom": "Résistance et groupes ethniques armés",
+     "pays": [
+      "MMR"
+     ]
+    }
+   ],
+   "pays": [
+    "MMR"
+   ],
+   "mots_cles": [
+    "myanmar",
+    "birman",
+    "arakan",
+    "rohingya"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-11-29",
+     "texte": "Cinquante personnes sont tuées dans des frappes de la junte militaire.",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/asie-pacifique/20261129-cinquante-personnes-tu%C3%A9es-dans-des-frappes-de-la-junte-militaire-en-birmanie"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "afpak",
+   "type": "guerre",
+   "titre": "Affrontements Pakistan–Afghanistan",
+   "court": "Pak.–Afgh.",
+   "lieu": "Frontière afghano-pakistanaise",
+   "lat": 33.8,
+   "lon": 70.4,
+   "depuis": "2026-02",
+   "statut": "Accrochages frontaliers répétés",
+   "resume": "Islamabad s'est déclaré en « guerre ouverte » fin février 2026. Le Pakistan accuse les talibans afghans d'abriter le TTP, un mouvement armé pakistanais.",
+   "camps": [
+    {
+     "nom": "Pakistan",
+     "pays": [
+      "PAK"
+     ]
+    },
+    {
+     "nom": "Afghanistan des talibans",
+     "pays": [
+      "AFG"
+     ]
+    }
+   ],
+   "pays": [
+    "PAK",
+    "AFG"
+   ],
+   "mots_cles": [
+    "pakistan_afghan",
+    "pakistan afghan",
+    "pakistan taliban",
+    "torkham",
+    "ttp$ pakistan"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-09-24",
+     "texte": "Le Pakistan dit avoir frappé des cibles en Afghanistan.",
+     "sources": [
+      {
+       "nom": "Boursorama",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/le-pakistan-dit-avoir-frappe-des-cibles-en-afghanistan-a0f1c36204e0ce8f86a6d7e06ee084b5"
+      }
+     ],
+     "origine": "initial"
+    },
+    {
+     "date": "2026-02-27",
+     "texte": "Le Pakistan frappe des cibles en Afghanistan et se déclare en « guerre ouverte ».",
+     "sources": [
+      {
+       "nom": "Boursorama",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/le-pakistan-frappe-des-cibles-en-afghanistan-d124148e6442cf075640eb0153b0dc0a"
+      },
+      {
+       "nom": "24matins",
+       "url": "https://www.24matins.fr/le-pakistan-se-declare-en-guerre-ouverte-contre-lafghanistan-1403724"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "somalie",
+   "type": "guerre",
+   "titre": "Somalie : insurrection des Shebab",
+   "court": "Somalie",
+   "lieu": "Somalie",
+   "lat": 2.9,
+   "lon": 45.1,
+   "depuis": "2007",
+   "statut": "Insurrection en cours",
+   "resume": "Le mouvement jihadiste al-Shabaab combat l'État somalien et ses alliés depuis près de vingt ans, sur fond de crise alimentaire.",
+   "camps": [
+    {
+     "nom": "Gouvernement somalien et alliés",
+     "pays": [
+      "SOM"
+     ]
+    },
+    {
+     "nom": "Al-Shabaab",
+     "pays": [
+      "SOM"
+     ]
+    }
+   ],
+   "pays": [
+    "SOM"
+   ],
+   "mots_cles": [
+    "somalia",
+    "somalie",
+    "somali$",
+    "shabaab",
+    "shebab",
+    "mogadi"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "texte": "L'ONU alerte sur un risque de famine : environ 1,5 million de Somaliens sont en situation d'urgence alimentaire.",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/fr/story/2026/12/1159938"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "soudan-du-sud",
+   "type": "crise",
+   "titre": "Soudan du Sud : violences et élection reportée",
+   "court": "Soudan du Sud",
+   "lieu": "Soudan du Sud",
+   "lat": 7.0,
+   "lon": 30.6,
+   "depuis": "2013-12",
+   "statut": "Transition bloquée",
+   "resume": "Le pays reste marqué par la guerre civile ouverte en 2013. La présidentielle a de nouveau été reportée.",
+   "camps": [],
+   "pays": [
+    "SSD"
+   ],
+   "mots_cles": [
+    "south_sudan",
+    "soudan_du_sud",
+    "sud_soudan",
+    "juba$"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "texte": "L'ONU signale un risque crédible de famine dans des zones des États du Jonglei et du Haut-Nil.",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/fr/story/2026/12/1159938"
+      }
+     ],
+     "origine": "initial"
+    },
+    {
+     "date": "2026-11-16",
+     "texte": "Les premières élections présidentielles du pays sont de nouveau reportées.",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261116-soudan-du-sud-les-premi%C3%A8res-%C3%A9lections-pr%C3%A9sidentielles-de-nouveau-report%C3%A9es"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "haiti",
+   "type": "crise",
+   "titre": "Haïti aux prises avec les gangs",
+   "court": "Haïti",
+   "lieu": "Port-au-Prince",
+   "lat": 18.9,
+   "lon": -72.4,
+   "depuis": "2021",
+   "statut": "Violences massives, élections reportées",
+   "resume": "Des coalitions de gangs contrôlent une grande partie de la capitale depuis l'assassinat du président Moïse en 2021. Des forces étrangères appuient l'État.",
+   "camps": [],
+   "pays": [
+    "HTI",
+    "SLV"
+   ],
+   "mots_cles": [
+    "haiti",
+    "port-au-prince"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-12",
+     "texte": "L'armée du Salvador intervient dans des zones contrôlées par les gangs.",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/haiti-l-armee-du-salvador-intervient-dans-des-zones-controlees-par-les-gangs_8312586.html"
+      }
+     ],
+     "origine": "initial"
+    },
+    {
+     "date": "2026-10",
+     "texte": "Les élections présidentielle et législatives sont reportées à juillet 2027.",
+     "sources": [
+      {
+       "nom": "Outre-mer La 1ère",
+       "url": "https://la1ere.franceinfo.fr/martinique/haiti-les-elections-presidentielles-et-legislatives-reportees-en-juillet-2027-1752855.html"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "mexique",
+   "type": "crise",
+   "titre": "Mexique : guerre des cartels",
+   "court": "Mexique",
+   "lieu": "Sinaloa",
+   "lat": 24.8,
+   "lon": -107.4,
+   "depuis": "2006",
+   "statut": "Forte tension avec Washington",
+   "resume": "L'État mexicain affronte les cartels de la drogue. Les États-Unis accentuent la pression pour intervenir davantage.",
+   "camps": [],
+   "pays": [
+    "MEX",
+    "USA"
+   ],
+   "mots_cles": [
+    "sinaloa",
+    "cjng$",
+    "mexico cartel",
+    "mexican cartel",
+    "mexique cartel",
+    "mexicain cartel"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-11-27",
+     "texte": "Mexico et Washington affichent une lutte commune contre les cartels, sur fond de pression de Donald Trump.",
+     "sources": [
+      {
+       "nom": "France 24 (en anglais)",
+       "url": "https://www.france24.com/en/live-news/20261127-mexico-us-combat-cartels-together-as-trump-pressure-looms-large"
+      }
+     ],
+     "origine": "initial"
+    },
+    {
+     "date": "2026-11-21",
+     "texte": "Le baron de la drogue « El Chapo Isidro », recherché par le FBI, est arrêté au Mexique.",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261121-le-baron-de-la-drogue-el-chapo-isidro-recherch%C3%A9-par-le-fb0-a-%C3%A9t%C3%A9-arr%C3%AAt%C3%A9-au-mexique"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "chine-japon",
+   "type": "crise",
+   "titre": "Bras de fer Chine–Japon",
+   "court": "Chine–Japon",
+   "lieu": "Îles Senkaku / Diaoyu",
+   "lat": 26.2,
+   "lon": 124.2,
+   "depuis": "2025-11",
+   "statut": "Face-à-face en mer et dans les airs",
+   "resume": "Les relations se sont fortement dégradées depuis les propos de la Première ministre japonaise sur Taïwan, en novembre 2025.",
+   "camps": [
+    {
+     "nom": "Chine",
+     "pays": [
+      "CHN"
+     ]
+    },
+    {
+     "nom": "Japon",
+     "pays": [
+      "JPN"
+     ]
+    }
+   ],
+   "pays": [
+    "CHN",
+    "JPN"
+   ],
+   "mots_cles": [
+    "china japan",
+    "chine japon",
+    "senkaku",
+    "diaoyu",
+    "beijing tokyo",
+    "pekin tokyo"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-12-03",
+     "texte": "Après des patrouilles aériennes chinoises, le Japon dit rester vigilant.",
+     "sources": [
+      {
+       "nom": "Boursorama",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/le-japon-dit-rester-vigilant-apres-des-patrouilles-aeriennes-chinoises-868f6475f70009a1972048fc3d7046a5"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "taiwan",
+   "type": "crise",
+   "titre": "Tension dans le détroit de Taïwan",
+   "court": "Taïwan",
+   "lieu": "Détroit de Taïwan",
+   "lat": 23.6,
+   "lon": 120.3,
+   "depuis": "1949",
+   "statut": "Pression chinoise permanente",
+   "resume": "La Chine revendique Taïwan, qui se gouverne de façon autonome. Les États-Unis soutiennent militairement l'île.",
+   "camps": [
+    {
+     "nom": "Chine",
+     "pays": [
+      "CHN"
+     ]
+    },
+    {
+     "nom": "Taïwan",
+     "pays": [
+      "TWN"
+     ]
+    }
+   ],
+   "pays": [
+    "CHN",
+    "TWN",
+    "USA"
+   ],
+   "mots_cles": [
+    "taiwan"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-11-29",
+     "texte": "Après les élections locales taïwanaises, la Chine juge la « réunification » irréversible.",
+     "sources": [
+      {
+       "nom": "Boursorama",
+       "url": "https://www.boursorama.com/actualite-economique/actualites/la-chine-juge-la-reunification-irreversible-apres-les-elections-taiwanaises-92c9915e36481a6098ab79e04ff89648"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "coree",
+   "type": "crise",
+   "titre": "Péninsule coréenne sous tension",
+   "court": "Corée",
+   "lieu": "Zone démilitarisée",
+   "lat": 38.1,
+   "lon": 127.1,
+   "depuis": "2026-09-21",
+   "statut": "Incidents frontaliers et tirs de missiles",
+   "resume": "Les deux Corées restent techniquement en guerre depuis l'armistice de 1953. La tension est remontée en septembre 2026 après des explosions de mines.",
+   "camps": [
+    {
+     "nom": "Corée du Nord",
+     "pays": [
+      "PRK"
+     ]
+    },
+    {
+     "nom": "Corée du Sud",
+     "pays": [
+      "KOR"
+     ]
+    }
+   ],
+   "pays": [
+    "PRK",
+    "KOR"
+   ],
+   "mots_cles": [
+    "north_korea",
+    "coree_du_nord",
+    "pyongyang",
+    "kim_jong"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-10-14",
+     "texte": "La Corée du Nord annonce des essais de missiles de croisière tirés depuis des sous-marins.",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/asie-pacifique/20261014-pyongyang-coree-nord-procede-essais-tir-de-missiles-croisiere-depuis-sous-marins-kcna-kim-jong-un-mer-japon"
+      }
+     ],
+     "origine": "initial"
+    },
+    {
+     "date": "2026-09-29",
+     "texte": "Après des explosions de mines en zone démilitarisée, Séoul dénonce une violation de l'armistice et exige des excuses.",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/info-en-continu/20260929-s%C3%A9oul-d%C3%A9nonce-une-violation-de-l-armistice-apr%C3%A8s-l-explosion-de-mines-en-zone-d%C3%A9militaris%C3%A9e"
+      },
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/asie-pacifique/20260930-apr%C3%A8s-des-explosions-dans-la-dmz-la-cor%C3%A9e-du-sud-exige-des-excuses-de-pyongyang"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "estonie",
+   "type": "crise",
+   "titre": "L'Estonie ferme sa frontière avec la Russie",
+   "court": "Estonie",
+   "lieu": "Narva",
+   "lat": 59.4,
+   "lon": 28.0,
+   "depuis": "2026-11-30",
+   "statut": "Frontière terrestre fermée",
+   "resume": "Tallinn ferme ses points de passage terrestres après un projet de sabotage qu'elle attribue à la Russie.",
+   "camps": [
+    {
+     "nom": "Estonie",
+     "pays": [
+      "EST"
+     ]
+    },
+    {
+     "nom": "Russie",
+     "pays": [
+      "RUS"
+     ]
+    }
+   ],
+   "pays": [
+    "EST",
+    "RUS"
+   ],
+   "mots_cles": [
+    "estoni",
+    "narva"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-11-30",
+     "texte": "L'Estonie ferme sa frontière terrestre avec la Russie ; Moscou dénonce un « nouveau rideau de fer ».",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/europe/estonie/lestonie-ferme-sa-frontiere-terrestre-avec-la-russie-apres-un-sabotage-moscou-denonce-un-nouveau-rideau-de-fer-f34a56b8-ecbe-11f1-8e4e-f44a9b15a834"
+      }
+     ],
+     "origine": "initial"
+    },
+    {
+     "date": "2026-11-15",
+     "texte": "Tallinn accuse Moscou d'une tentative de sabotage et décide de fermer la frontière.",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261115-estonie-accuse-russie-tentative-sabotage-et-d%C3%A9cide-de-fermer-fronti%C3%A8re"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "libye",
+   "type": "crise",
+   "titre": "Des navires russes frappés au large de la Libye",
+   "court": "Benghazi",
+   "lieu": "Benghazi",
+   "lat": 32.1,
+   "lon": 20.0,
+   "depuis": "2026-11-22",
+   "statut": "Incident isolé à suivre",
+   "resume": "La guerre russo-ukrainienne a débordé en Méditerranée avec une attaque de drones au large de Benghazi, fief du camp Haftar.",
+   "camps": [
+    {
+     "nom": "Ukraine",
+     "pays": [
+      "UKR"
+     ]
+    },
+    {
+     "nom": "Russie",
+     "pays": [
+      "RUS"
+     ]
+    }
+   ],
+   "pays": [
+    "LBY",
+    "UKR",
+    "RUS"
+   ],
+   "mots_cles": [
+    "libya",
+    "libye",
+    "benghazi",
+    "haftar"
+   ],
+   "sauf": [],
+   "duree": "ponctuel",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-11-23",
+     "texte": "Volodymyr Zelensky revendique l'attaque de drones contre deux navires russes au large de la Libye.",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/deux-navires-russes-attaques-par-l-ukraine-au-large-de-la-libye-l-operation-dont-s-est-felicitee-volodymyr-zelensky-filmee-par-des-drones_8296136.html"
+      },
+      {
+       "nom": "Toute l'Europe",
+       "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/guerre-en-ukraine-kiev-revendique-des-frappes-contre-deux-navires-russes-en-libye/"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "syrie",
+   "type": "crise",
+   "titre": "Sud de la Syrie : incursions israéliennes",
+   "court": "Syrie",
+   "lieu": "Province de Deraa",
+   "lat": 32.8,
+   "lon": 36.5,
+   "depuis": "2024-12",
+   "statut": "Opérations israéliennes répétées",
+   "resume": "Depuis la chute de Bachar al-Assad, l'armée israélienne opère dans le sud syrien.",
+   "camps": [
+    {
+     "nom": "Israël",
+     "pays": [
+      "ISR"
+     ]
+    },
+    {
+     "nom": "Syrie",
+     "pays": [
+      "SYR"
+     ]
+    }
+   ],
+   "pays": [
+    "SYR",
+    "ISR"
+   ],
+   "mots_cles": [
+    "syria",
+    "syrie",
+    "syrien"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-06-29",
+     "texte": "La Syrie condamne des incursions israéliennes après des tensions près du Golan.",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20260629-syrie-condamne-incursions-israel-apr%C3%A8s-tensions-golan-deraa"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "cuba",
+   "type": "crise",
+   "titre": "Cuba sous pression américaine",
+   "court": "Cuba",
+   "lieu": "La Havane",
+   "lat": 22.3,
+   "lon": -79.8,
+   "depuis": "2026-01",
+   "statut": "Pression sur le carburant, menaces",
+   "resume": "Washington a durci sa pression sur La Havane depuis janvier 2026, aggravant la crise énergétique et économique de l'île.",
+   "camps": [
+    {
+     "nom": "États-Unis",
+     "pays": [
+      "USA"
+     ]
+    },
+    {
+     "nom": "Cuba",
+     "pays": [
+      "CUB"
+     ]
+    }
+   ],
+   "pays": [
+    "CUB",
+    "USA"
+   ],
+   "mots_cles": [
+    "cuba",
+    "havana",
+    "la_havane"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-10-12",
+     "texte": "La Havane rejette les accusations de Washington sur des cargaisons de carburant interceptées ; les États-Unis menacent depuis janvier de sanctionner les fournisseurs de l'île.",
+     "sources": [
+      {
+       "nom": "AFP · Connaissance des Énergies",
+       "url": "https://www.connaissancedesenergies.org/afp/cuba-nie-tout-lien-avec-90-cargaisons-de-carburant-interceptees-aux-etats-unis-261012"
+      }
+     ],
+     "origine": "initial"
+    },
+    {
+     "date": "2026-01-30",
+     "texte": "Cuba dénonce une nouvelle escalade après les menaces américaines sur son approvisionnement en pétrole.",
+     "sources": [
+      {
+       "nom": "AFP · Connaissance des Énergies",
+       "url": "https://www.connaissancedesenergies.org/afp/cuba-denonce-une-nouvelle-escalade-suite-aux-menaces-americaines-sur-le-petrole-260130"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "venezuela",
+   "type": "politique",
+   "titre": "Venezuela : la transition après Maduro",
+   "court": "Venezuela",
+   "lieu": "Caracas",
+   "lat": 10.4,
+   "lon": -66.9,
+   "depuis": "2026-01-03",
+   "statut": "Pouvoir intérimaire, calendrier électoral flou",
+   "resume": "Nicolás Maduro a été capturé par les forces américaines en janvier 2026. Le pays est dirigé par un pouvoir intérimaire sous forte influence de Washington.",
+   "camps": [],
+   "pays": [
+    "VEN",
+    "USA"
+   ],
+   "mots_cles": [
+    "venezuel",
+    "caracas",
+    "machado"
+   ],
+   "sauf": [],
+   "duree": "durable",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-10-25",
+     "texte": "La prix Nobel de la paix María Corina Machado rentre au Venezuela après près d'un an d'exil.",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261025-la-prix-nobel-maria-corina-machado-de-retour-au-venezuela-apr%C3%A8s-pr%C3%A8s-d-un-an-d-exil"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "sommet-shenzhen",
+   "type": "politique",
+   "titre": "Sommet Trump–Xi–Poutine à Shenzhen",
+   "court": "Shenzhen",
+   "lieu": "Shenzhen",
+   "lat": 22.6,
+   "lon": 113.4,
+   "depuis": "2026-11-19",
+   "statut": "Déclaration commune adoptée",
+   "resume": "En marge du sommet de l'APEC, les dirigeants américain, chinois et russe ont adopté une déclaration en faveur de la paix.",
+   "camps": [],
+   "pays": [
+    "USA",
+    "CHN",
+    "RUS"
+   ],
+   "mots_cles": [
+    "shenzhen",
+    "trump xi putin",
+    "trump xi poutine"
+   ],
+   "sauf": [],
+   "duree": "ponctuel",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-11-19",
+     "texte": "Donald Trump, Vladimir Poutine et Xi Jinping adoptent une « déclaration en faveur de la paix ».",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/info-en-continu/20261118-xi-trump-et-poutine-r%C3%A9unis-pour-un-sommet-in%C3%A9dit-face-%C3%A0-des-crises-multiples"
+      },
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/asie-pacifique/20261119-ce-qu-il-faut-retenir-du-sommet-in%C3%A9dit-entre-donald-trump-xi-jinping-et-vladimir-poutine"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  },
+  {
+   "id": "bougainville",
+   "type": "politique",
+   "titre": "Bougainville : indépendance refusée",
+   "court": "Bougainville",
+   "lieu": "Bougainville (Papouasie-Nouvelle-Guinée)",
+   "lat": -6.2,
+   "lon": 155.3,
+   "depuis": "2026-12",
+   "statut": "Bras de fer institutionnel",
+   "resume": "Les habitants de Bougainville avaient voté massivement pour l'indépendance en 2019. Le Parlement national, qui avait le dernier mot, l'a rejetée.",
+   "camps": [],
+   "pays": [
+    "PNG"
+   ],
+   "mots_cles": [
+    "bougainville"
+   ],
+   "sauf": [],
+   "duree": "ponctuel",
+   "origine": "initial",
+   "archivee": false,
+   "evenements": [
+    {
+     "date": "2026-12-02",
+     "texte": "La Papouasie-Nouvelle-Guinée rejette l'indépendance de l'île de Bougainville.",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/info-en-continu/20261202-la-papouasie-nouvelle-guin%C3%A9e-rejette-l-ind%C3%A9pendance-de-l-%C3%AEle-de-bougainville"
+      },
+      {
+       "nom": "Outre-mer La 1ère",
+       "url": "https://la1ere.franceinfo.fr/nouvellecaledonie/la-papouasie-nouvelle-guinee-dit-non-a-l-independance-de-bougainville-1763813.html"
+      }
+     ],
+     "origine": "initial"
+    }
+   ],
+   "depeches": []
+  }
+ ],
+ "alliances": [
+  {
+   "id": "la-mecque",
+   "nom": "Accord de défense de La Mecque",
+   "nature": "Défense mutuelle",
+   "depuis": "2026-08-07",
+   "membres": [
+    "SAU",
+    "TUR",
+    "PAK"
+   ],
+   "resume": "L'Arabie saoudite, la Turquie et le Pakistan se lient par un accord de défense commun.",
+   "sources": [
+    {
+     "nom": "Universalis",
+     "url": "https://www.universalis.fr/evenement/5-21-aout-2026-accord-trilateral-de-defense/"
+    },
+    {
+     "nom": "IRIS",
+     "url": "https://www.iris-france.org/arabie-saoudite-pakistan-turquie-un-accord-tripartite-pour-quoi-faire/"
+    }
+   ],
+   "origine": "initial",
+   "lieu": "La Mecque",
+   "lat": 21.4,
+   "lon": 39.8,
+   "court": "Pacte de La Mecque"
+  },
+  {
+   "id": "turquie-qatar",
+   "nom": "Défense mutuelle Turquie–Qatar",
+   "nature": "Défense mutuelle",
+   "depuis": "2026-11-13",
+   "membres": [
+    "TUR",
+    "QAT"
+   ],
+   "resume": "Ankara et Doha signent un accord de défense mutuelle.",
+   "sources": [
+    {
+     "nom": "Euronews",
+     "url": "https://fr.euronews.com/2026/11/14/le-qatar-et-la-turquie-signent-un-accord-de-defense-mutuelle"
+    },
+    {
+     "nom": "France 24 (en anglais)",
+     "url": "https://www.france24.com/en/middle-east/20261113-turkey-and-qatar-pledge-unified-stance-against-attacks-in-mutual-defence-pact"
+    }
+   ],
+   "origine": "initial",
+   "lieu": "Ankara",
+   "lat": 39.9,
+   "lon": 32.9,
+   "court": "Turquie–Qatar"
+  },
+  {
+   "id": "philippines-australie",
+   "nom": "Pacte Philippines–Australie",
+   "nature": "Coopération de défense",
+   "depuis": "2026-11-15",
+   "membres": [
+    "PHL",
+    "AUS"
+   ],
+   "resume": "Les deux pays signent un accord de défense, sur fond de pression chinoise.",
+   "sources": [
+    {
+     "nom": "Boursorama",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/les-philippines-et-l-australie-signent-un-accord-de-defense-9550a07129bc38ae1cbd994ede900aed"
+    }
+   ],
+   "origine": "initial",
+   "lieu": "Manille",
+   "lat": 14.6,
+   "lon": 121.0,
+   "court": "Philippines–Australie"
+  },
+  {
+   "id": "arctique",
+   "nom": "Accord de sécurité sur le Groenland",
+   "nature": "Sécurité et bases militaires",
+   "depuis": "2026-09-22",
+   "membres": [
+    "USA",
+    "DNK",
+    "GRL"
+   ],
+   "resume": "Accord à trois qui élargit la présence militaire américaine au Groenland, ratifié ensuite par le Danemark.",
+   "sources": [
+    {
+     "nom": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261119-le-danemark-ratifie-l-accord-de-s%C3%A9curit%C3%A9-avec-les-%C3%A9tats-unis-et-le-groenland"
+    }
+   ],
+   "origine": "initial",
+   "lieu": "Groenland",
+   "lat": 70.5,
+   "lon": -42.0,
+   "court": "Pacte arctique"
+  },
+  {
+   "id": "otan",
+   "nom": "OTAN",
+   "nature": "Défense mutuelle",
+   "depuis": "1949-04-04",
+   "membres": [
+    "ALB",
+    "BEL",
+    "BGR",
+    "CAN",
+    "HRV",
+    "CZE",
+    "DNK",
+    "EST",
+    "FIN",
+    "FRA",
+    "DEU",
+    "GRC",
+    "HUN",
+    "ISL",
+    "ITA",
+    "LVA",
+    "LTU",
+    "LUX",
+    "MNE",
+    "NLD",
+    "MKD",
+    "NOR",
+    "POL",
+    "PRT",
+    "ROU",
+    "SVK",
+    "SVN",
+    "ESP",
+    "SWE",
+    "TUR",
+    "GBR",
+    "USA"
+   ],
+   "resume": "Alliance de 32 États d'Europe et d'Amérique du Nord. L'article 5 prévoit l'assistance à tout membre attaqué.",
+   "sources": [],
+   "origine": "initial",
+   "court": "OTAN"
+  },
+  {
+   "id": "russie-coree",
+   "nom": "Russie–Corée du Nord",
+   "nature": "Défense mutuelle",
+   "depuis": "2024-06-19",
+   "membres": [
+    "RUS",
+    "PRK"
+   ],
+   "resume": "Traité de partenariat stratégique global avec clause d'assistance. La Corée du Nord a envoyé des troupes combattre aux côtés de la Russie.",
+   "sources": [],
+   "origine": "initial",
+   "court": "Russie–Corée du Nord"
+  },
+  {
+   "id": "aes",
+   "nom": "Alliance des États du Sahel",
+   "nature": "Confédération et défense commune",
+   "depuis": "2023-09-16",
+   "membres": [
+    "MLI",
+    "BFA",
+    "NER"
+   ],
+   "resume": "Les juntes du Mali, du Burkina Faso et du Niger, sorties de la CEDEAO, mutualisent leur défense.",
+   "sources": [],
+   "origine": "initial",
+   "court": "Alliance des États du Sahel"
+  },
+  {
+   "id": "aukus",
+   "nom": "AUKUS",
+   "nature": "Coopération militaire",
+   "depuis": "2021-09-15",
+   "membres": [
+    "AUS",
+    "GBR",
+    "USA"
+   ],
+   "resume": "Partenariat sur les sous-marins à propulsion nucléaire et les technologies militaires, tourné vers l'Indo-Pacifique.",
+   "sources": [],
+   "origine": "initial",
+   "court": "AUKUS"
+  },
+  {
+   "id": "otsc",
+   "nom": "OTSC",
+   "nature": "Défense collective",
+   "depuis": "2002",
+   "membres": [
+    "RUS",
+    "BLR",
+    "KAZ",
+    "KGZ",
+    "TJK"
+   ],
+   "resume": "Organisation de sécurité emmenée par Moscou. L'Arménie a gelé sa participation.",
+   "sources": [],
+   "origine": "initial",
+   "court": "OTSC"
+  },
+  {
+   "id": "usa-asie",
+   "nom": "Traités des États-Unis en Asie",
+   "nature": "Traités de défense bilatéraux",
+   "depuis": "1951",
+   "membres": [
+    "USA",
+    "JPN",
+    "KOR",
+    "PHL"
+   ],
+   "resume": "Washington est lié séparément au Japon, à la Corée du Sud et aux Philippines.",
+   "sources": [],
+   "origine": "initial",
+   "court": "Traités des États-Unis en Asie"
+  },
+  {
+   "id": "russie-chine",
+   "nom": "Partenariat Russie–Chine",
+   "nature": "Partenariat stratégique, sans défense mutuelle",
+   "depuis": "2022-02-04",
+   "membres": [
+    "RUS",
+    "CHN"
+   ],
+   "resume": "Rapprochement politique, économique et militaire affiché comme « sans limites » en 2022.",
+   "sources": [],
+   "origine": "initial",
+   "court": "Partenariat Russie–Chine"
+  },
+  {
+   "id": "russie-iran",
+   "nom": "Partenariat Russie–Iran",
+   "nature": "Partenariat stratégique, sans défense mutuelle",
+   "depuis": "2025-01-17",
+   "membres": [
+    "RUS",
+    "IRN"
+   ],
+   "resume": "Traité de partenariat stratégique global, sans clause de défense mutuelle.",
+   "sources": [],
+   "origine": "initial",
+   "court": "Partenariat Russie–Iran"
+  }
+ ]
+}

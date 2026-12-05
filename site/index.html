@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Carte du monde des guerres, tensions et alliances, avec sources.">
+<style>:root{color-scheme:light;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Vigie Monde</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap">
+<style>
+/* Mise en page : carte en grand, registre à droite ; empilés sur téléphone */
+:root{
+  --bg:#e8edec; --panel:#ffffff; --sea:#d6e3e9; --land:#f5f5f0; --coast:#a7b7bf; --grat:#c5d5dc;
+  --ink:#12232d; --muted:#53666f; --rule:#d8e0e2; --accent:#0f5f74;
+  --guerre:#c2263f; --crise:#b87400; --alliance:#007f66; --politique:#2563c4;
+  --campA:#efc3ca; --campB:#c2d4f1; --impl:#e4ddbf; --pacte:#bde1d7;
+  --f:"Barlow",system-ui,sans-serif; --fc:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0b141a; --panel:#121f28; --sea:#0d1a23; --land:#1c2d38; --coast:#456070; --grat:#182c38;
+  --ink:#e8eef1; --muted:#9cb0ba; --rule:#263a46; --accent:#74c5d9;
+  --guerre:#ee5a68; --crise:#c78c14; --alliance:#1fae8e; --politique:#5a97ec;
+  --campA:#63303c; --campB:#284a76; --impl:#4d4930; --pacte:#175044; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0b141a; --panel:#121f28; --sea:#0d1a23; --land:#1c2d38; --coast:#456070; --grat:#182c38;
+  --ink:#e8eef1; --muted:#9cb0ba; --rule:#263a46; --accent:#74c5d9;
+  --guerre:#ee5a68; --crise:#c78c14; --alliance:#1fae8e; --politique:#5a97ec;
+  --campA:#63303c; --campB:#284a76; --impl:#4d4930; --pacte:#175044; color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font:14.5px/1.45 var(--f)}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.app{display:flex;flex-direction:column;height:100%;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:10px 14px;gap:10px}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
+h1{margin:0;font:700 26px/1 var(--fc);letter-spacing:.09em;text-transform:uppercase}
+#etat{margin:0;color:var(--muted);font-size:13px;display:flex;align-items:center;gap:7px;min-width:0}
+#etat i{width:8px;height:8px;border-radius:50%;background:var(--muted);flex:none}
+#etat.ok i{background:var(--alliance)} #etat.vieux i{background:var(--crise)}
+#q{margin-left:auto;width:min(280px,100%);padding:7px 11px;border:1px solid var(--rule);border-radius:4px;background:var(--panel)}
+main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:12px}
+.zone{display:flex;flex-direction:column;gap:8px;min-width:0;min-height:0}
+.filtres{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chip{display:flex;align-items:center;gap:7px;padding:5px 11px;border:1px solid var(--rule);border-radius:4px;background:var(--panel);font:600 14px var(--fc);letter-spacing:.03em;white-space:nowrap}
+.chip[aria-pressed="false"]{opacity:.45;background:transparent}
+.chip b{font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
+.carte{position:relative;flex:1;min-height:0;border:1px solid var(--rule);border-radius:6px;overflow:hidden;background:var(--bg)}
+#svg{display:block;width:100%;height:100%;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+#svg.glisse{cursor:grabbing}
+.legende{position:absolute;left:12px;top:8px;right:12px;margin:0;font:500 13px var(--fc);color:var(--muted);pointer-events:none;text-shadow:0 0 4px var(--bg),0 0 4px var(--bg)}
+.sphere{fill:var(--sea)}
+.grat{fill:none;stroke:var(--grat);stroke-width:1;vector-effect:non-scaling-stroke}
+#terres path{fill:var(--land);stroke:var(--coast);stroke-width:.7;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+#terres path:hover{filter:brightness(.95)}
+#terres path.campA{fill:var(--campA)} #terres path.campB{fill:var(--campB)} #terres path.impl{fill:var(--impl)} #terres path.pacte{fill:var(--pacte)}
+.lien{fill:none;stroke-width:1.4;pointer-events:none;opacity:.6}
+.lien.h{stroke:var(--guerre);stroke-dasharray:5 4} .lien.a{stroke:var(--alliance)}
+.lien.fort{opacity:1;stroke-width:2.2} .lien.pale{opacity:.15}
+.rappel{stroke:var(--muted);stroke-width:1;pointer-events:none}
+.ancre{fill:var(--muted);pointer-events:none}
+.m{cursor:pointer;outline:none}
+.m .forme{stroke:var(--panel);stroke-width:1.8;stroke-linejoin:round}
+.guerre{--c:var(--guerre)} .crise{--c:var(--crise)} .alliance{--c:var(--alliance)} .politique{--c:var(--politique)}
+.m .forme{fill:var(--c)}
+.m .halo{fill:none;stroke:var(--c);stroke-width:1.5;opacity:0;pointer-events:none}
+.m.frais .halo{animation:onde 2.6s ease-out infinite}
+@keyframes onde{0%{r:8px;opacity:.9}80%,100%{r:21px;opacity:0}}
+@media (prefers-reduced-motion:reduce){.m.frais .halo{animation:none;r:12.5px;opacity:.55}}
+.m .sel{fill:none;stroke:var(--ink);stroke-width:2;display:none}
+.m.actif .sel{display:block} .m:focus-visible .sel{display:block}
+.etq{font:600 13px var(--fc);fill:var(--ink);stroke:var(--panel);stroke-width:3.5px;paint-order:stroke;stroke-linejoin:round;cursor:pointer;letter-spacing:.02em}
+.etq tspan.an{fill:var(--muted);font-weight:500}
+.outils{position:absolute;right:10px;bottom:10px;display:flex;flex-direction:column;gap:5px}
+.outils button,.bas button{border:1px solid var(--rule);background:var(--panel);border-radius:4px}
+.outils button{width:34px;height:34px;font:600 19px var(--fc)}
+.bas{position:absolute;left:10px;bottom:10px;right:54px;display:flex;flex-wrap:wrap;gap:5px}
+.bas button{padding:3px 9px;font:500 13px var(--fc);letter-spacing:.03em}
+.bas button[aria-pressed="true"]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+#bulle{position:absolute;z-index:3;pointer-events:none;max-width:260px;padding:8px 11px;background:var(--ink);color:var(--panel);border-radius:4px;font-size:13px;line-height:1.35}
+#bulle strong{display:block;font:600 15px var(--fc)}
+aside{display:flex;flex-direction:column;min-height:0;min-width:0;background:var(--panel);border:1px solid var(--rule);border-radius:6px}
+.onglets{display:flex;border-bottom:1px solid var(--rule)}
+.onglets button{flex:1;padding:10px 4px;border:0;border-bottom:3px solid transparent;background:none;font:600 14px var(--fc);letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.onglets button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+#contenu{flex:1;overflow-y:auto;padding:4px 16px 18px}
+h2{margin:6px 0 8px;font:700 23px/1.12 var(--fc);text-wrap:balance}
+h3{margin:20px 0 6px;font:600 13px var(--fc);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.ligne{display:grid;grid-template-columns:18px minmax(0,1fr);gap:10px;width:100%;text-align:left;padding:10px 0;border:0;border-bottom:1px solid var(--rule);background:none}
+.ligne:hover .t{text-decoration:underline}
+.ico{width:16px;height:16px;margin-top:2px}
+.ico *{fill:var(--c)}
+.t{display:block;font:600 16.5px/1.2 var(--fc)}
+.d{display:block;color:var(--muted);font-size:12.8px}
+.tag{display:inline-block;padding:0 6px;border:1px solid currentColor;border-radius:3px;font:600 11px/1.55 var(--fc);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);vertical-align:1px}
+.tag.neuf{color:var(--accent)}
+.retour{margin:8px 0 6px;padding:3px 10px;border:1px solid var(--rule);border-radius:4px;background:none;font:600 13px var(--fc)}
+.type{display:flex;align-items:center;gap:7px;font:600 13px var(--fc);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.depuis{margin:0 0 8px;font:500 15px var(--fc);font-variant-numeric:tabular-nums}
+.statut{margin:0 0 10px;font-weight:600}
+p{margin:0 0 8px}
+.camps{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.camp{padding:8px 10px;border-radius:4px;min-width:0;background:var(--campA)}
+.camp:nth-child(2){background:var(--campB)}
+.camp b{display:block;font:600 14.5px/1.2 var(--fc)}
+.pays{display:flex;flex-wrap:wrap;gap:5px}
+.pays button{padding:2px 9px;border:1px solid var(--rule);border-radius:20px;background:none;font-size:13px}
+.pays button:hover{border-color:var(--ink)}
+ol{list-style:none;margin:0;padding:0}
+ol li{padding:9px 0;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}
+time{font:600 13px var(--fc);letter-spacing:.04em;color:var(--muted);font-variant-numeric:tabular-nums;margin-right:6px}
+.sources{font-size:12.5px;color:var(--muted)}
+a{color:var(--accent)}
+.note{margin-top:16px;font-size:12.5px;color:var(--muted)}
+.vide{padding:20px 0;color:var(--muted)}
+@media (max-width:860px){
+  html,body{height:auto}
+  .app{height:auto}
+  #q{margin-left:0;width:100%}
+  main{display:flex;flex-direction:column}
+  .filtres{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}
+  .carte{flex:none;height:min(62vh,520px);min-height:340px}
+  #contenu{overflow:visible}
+}
+</style>
+
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1>Vigie Monde</h1>
+    <p id="etat" role="status"><i></i><span>Chargement de la carte…</span></p>
+    <input id="q" type="search" placeholder="Chercher un pays, un conflit…" aria-label="Chercher un pays ou un conflit">
+  </header>
+  <main>
+    <div class="zone">
+      <div class="filtres" id="filtres"></div>
+      <div class="carte" id="carte">
+        <svg id="svg" aria-label="Carte du monde des situations géopolitiques">
+          <g id="monde"><path class="sphere" id="sphere"/><path class="grat" id="grat"/><g id="terres" transform="scale(.1)"></g></g>
+          <g id="liens"></g><g id="rappels"></g><g id="marqueurs"></g><g id="etiquettes"></g>
+        </svg>
+        <p class="legende">L'année indique le début de la situation. Touchez un point ou un pays.</p>
+        <div id="bulle" hidden></div>
+        <div class="bas" id="regions"></div>
+        <div class="outils"><button data-z="1.6" aria-label="Zoomer">+</button><button data-z=".625" aria-label="Dézoomer">−</button><button data-z="0" aria-label="Revoir le monde entier">⟲</button></div>
+      </div>
+    </div>
+    <aside id="panneau">
+      <div class="onglets" role="tablist">
+        <button role="tab" data-o="situations">Situations</button>
+        <button role="tab" data-o="alliances">Alliances</button>
+        <button role="tab" data-o="fil">Fil d'actu</button>
+      </div>
+      <div id="contenu"></div>
+    </aside>
+  </main>
+</div>
+
+<script src="world.js"></script>
+<script src="data.js"></script>
+<script>
+(function(){
+"use strict";
+const $ = s => document.querySelector(s);
+const NS = "http://www.w3.org/2000/svg";
+if(!window.WORLD || !window.VIGIE_DATA){ $("#etat span").textContent = "Fichiers de la carte introuvables : world.js et data.js doivent être à côté de index.html."; return; }
+
+const TYPES = {
+  guerre:{nom:"Guerre", pl:"Guerres"},
+  crise:{nom:"Tension", pl:"Tensions et crises"},
+  alliance:{nom:"Nouvelle alliance", pl:"Nouvelles alliances"},
+  politique:{nom:"Politique et diplomatie", pl:"Politique"}
+};
+const FORMES = {
+  guerre:'<circle class="forme" r="7.6"/>',
+  crise:'<path class="forme" d="M0-9.6L9.4 6.8H-9.4z"/>',
+  alliance:'<path class="forme" d="M0-9.4L8.1-4.7V4.7L0 9.4L-8.1 4.7V-4.7z"/>',
+  politique:'<rect class="forme" x="-7" y="-7" width="14" height="14" rx="1.5"/>'
+};
+const ico = t => '<svg class="ico '+t+'" viewBox="-10 -10 20 20" aria-hidden="true">'+FORMES[t]+'</svg>';
+const CAP = {RUS:[55.75,37.6],USA:[38.9,-77],CHN:[39.9,116.4],UKR:[50.45,30.5],IRN:[35.7,51.4],ISR:[31.8,35],SAU:[24.7,46.7],YEM:[15.35,44.2],ETH:[9,38.7],ERI:[15.3,38.9],COD:[-1.7,29.1],RWA:[-1.95,30.1],PAK:[33.7,73.1],AFG:[34.5,69.2],JPN:[35.7,139.7],TWN:[25,121.5],PRK:[39,125.75],KOR:[37.55,127],EST:[59.4,24.75],SYR:[33.5,36.3],CUB:[23.1,-82.4],TUR:[39.9,32.85],QAT:[25.3,51.5],PHL:[14.6,121],AUS:[-35.3,149.1],DNK:[55.7,12.6],GRL:[64.2,-51.7],PSE:[31.4,34.4],LBN:[33.9,35.5],MLI:[12.65,-8],CAN:[45.4,-75.7],FRA:[48.85,2.35],GBR:[51.5,-.1],NOR:[59.9,10.75]};
+const REGIONS = {Monde:null, Europe:[-12,35,45,70], "Moyen-Orient":[26,11,64,41], Afrique:[-19,-34,52,36], Asie:[62,-9,148,52], "Amériques":[-125,-42,-38,68]};
+
+/* ---------- données géographiques ---------- */
+const K = WORLD.k;
+function proj(lon,lat){
+  const l=lon*Math.PI/180, p=lat*Math.PI/180, p2=p*p, p4=p2*p2;
+  return [1000+K*l*(.8707-.131979*p2+p4*(-.013791+p4*(.003971*p2-.001529*p4))),
+          520-K*p*(1.007226+p2*(.015085+p4*(-.044475+.028874*p2-.005916*p4)))];
+}
+const pays = {};
+WORLD.c.forEach(([code,a2,en,lon,lat,d])=>pays[code]={code,a2,en,lon,lat,d});
+let dn=null; try{ dn=new Intl.DisplayNames(["fr"],{type:"region"}); }catch(e){}
+const SURNOMS={COD:"RD Congo",COG:"Congo-Brazzaville",MMR:"Birmanie",PSE:"Palestine",XKX:"Kosovo",SOL:"Somaliland",SIA:"Glacier de Siachen",PAT:"Champ de glace de Patagonie",BRT:"Bir Tawil"};
+function nomPays(c){ if(SURNOMS[c])return SURNOMS[c]; const p=pays[c]; if(!p)return c; if(dn&&p.a2){try{return dn.of(p.a2)}catch(e){}} return p.en; }
+const ancre = c => CAP[c] ? proj(CAP[c][1],CAP[c][0]) : proj(pays[c].lon,pays[c].lat);
+
+/* ---------- utilitaires ---------- */
+const esc = s => String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norme = s => String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const MOIS=["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."];
+function fdate(d){ const p=String(d||"").slice(0,10).split("-"); if(p.length<2)return p[0]; const m=MOIS[+p[1]-1]||""; return p[2]?(+p[2])+" "+m+" "+p[0]:m+" "+p[0]; }
+function duree(d){
+  const p=String(d).split("-").map(Number); if(p.length<2)return "";
+  const a=new Date(p[0],p[1]-1,p[2]||1), n=new Date();
+  const jours=Math.floor((n-a)/864e5); if(p[2]&&jours<45)return jours<=1?"depuis peu":jours+" jours";
+  let m=(n.getFullYear()-a.getFullYear())*12+n.getMonth()-a.getMonth(); if(p[2]&&n.getDate()<p[2])m--;
+  if(m<1)return "moins d'un mois"; const y=Math.floor(m/12), r=m%12;
+  return [y?y+(y>1?" ans":" an"):"", r?r+" mois":""].filter(Boolean).join(" et ");
+}
+const depuis = s => "Depuis "+(String(s).length>7?"le "+fdate(s):fdate(s))+(duree(s)?" · "+duree(s):"");
+const lienSrc = l => (l||[]).filter(x=>/^https:\/\//.test(x.url)).map(x=>'<a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.nom)+'</a>').join(" · ");
+
+/* ---------- état ---------- */
+let D=null, ref=0, sel=null, onglet="situations", recherche="";
+const actifs={guerre:true,crise:true,alliance:true,politique:true};
+let liensOn=true;
+const derniere = s => [...(s.evenements||[]),...(s.depeches||[])].reduce((m,e)=>e.date>m?e.date:m,"");
+const frais = d => d && d.length>=10 && ref-Date.parse(d.slice(0,10))<3.5*864e5;
+const alliancesRecentes = () => D.alliances.filter(a=>a.lat!=null && ref-Date.parse((a.depuis+"-01-01").slice(0,10))<183*864e5);
+const situations = () => D.situations.filter(s=>!s.archivee);
+function points(){
+  const l=situations().map(s=>({cle:"s-"+s.id,type:TYPES[s.type]?s.type:"crise",lat:s.lat,lon:s.lon,court:s.court,an:String(s.depuis).slice(0,4),titre:s.titre,info:depuis(s.depuis),statut:s.statut,d:derniere(s),obj:s}));
+  alliancesRecentes().forEach(a=>l.push({cle:"a-"+a.id,type:"alliance",lat:a.lat,lon:a.lon,court:a.court||a.nom,an:String(a.depuis).slice(0,4),titre:a.nom,info:depuis(a.depuis),statut:a.nature,d:a.depuis,obj:a}));
+  return l;
+}
+
+/* ---------- carte ---------- */
+const svg=$("#svg"), carte=$("#carte");
+const V={s:1,x:0,y:0};
+let W=0,H=0,base=1;
+const BORD=(()=>{ const g=[]; for(let a=-57;a<=84;a+=3)g.push(proj(-180,a)); for(let a=84;a>=-57;a-=3)g.push(proj(180,a)); return g; })();
+const chemin = pts => "M"+pts.map(p=>p[0].toFixed(1)+" "+p[1].toFixed(1)).join("L");
+$("#sphere").setAttribute("d",chemin(BORD)+"Z");
+(function(){ let d=""; for(let lo=-150;lo<=150;lo+=30){const q=[];for(let a=-57;a<=84;a+=3)q.push(proj(lo,a));d+=chemin(q);} for(let a=-30;a<=60;a+=30){const q=[];for(let lo=-180;lo<=180;lo+=6)q.push(proj(lo,a));d+=chemin(q);} $("#grat").setAttribute("d",d); })();
+const formesPays={};
+Object.values(pays).forEach(p=>{ const e=document.createElementNS(NS,"path"); e.setAttribute("d",p.d); e.dataset.code=p.code; $("#terres").appendChild(e); formesPays[p.code]=e; });
+const Y0=proj(0,84)[1], Y1=proj(0,-57)[1];
+function boite(b){ const q=[]; for(let i=0;i<=8;i++)for(let j=0;j<=8;j++)q.push(proj(b[0]+(b[2]-b[0])*i/8,b[1]+(b[3]-b[1])*j/8)); return etendue(q); }
+function etendue(q){ const x=q.map(p=>p[0]),y=q.map(p=>p[1]); return [Math.min(...x),Math.min(...y),Math.max(...x),Math.max(...y)]; }
+function borne(){
+  V.s=Math.max(base*.85,Math.min(base*22,V.s));
+  const cx=Math.max(0,Math.min(2000,(W/2-V.x)/V.s)), cy=Math.max(Y0,Math.min(Y1,(H/2-V.y)/V.s));
+  V.x=W/2-cx*V.s; V.y=H/2-cy*V.s;
+}
+function cadre(b,marge=20,max=22){
+  V.s=Math.min((W-2*marge)/Math.max(1,b[2]-b[0]),(H-2*marge)/Math.max(1,b[3]-b[1]),base*max);
+  V.x=W/2-V.s*(b[0]+b[2])/2; V.y=H/2-V.s*(b[1]+b[3])/2; borne(); dessine();
+}
+function monde(){
+  if(W/H<1.1){ V.s=Math.max(base,H*.96/(Y1-Y0)); const c=proj(35,22); V.x=W/2-c[0]*V.s; V.y=H/2-c[1]*V.s; borne(); dessine(); }
+  else cadre([0,Y0,2000,Y1],6);
+}
+function zoom(f,px=W/2,py=H/2){ const s=V.s; V.s=Math.max(base*.85,Math.min(base*22,s*f)); const k=V.s/s; V.x=px-(px-V.x)*k; V.y=py-(py-V.y)*k; borne(); dessine(); }
+function taille(){ const r=carte.getBoundingClientRect(); const premier=!W; if(!r.width||!r.height)return; const cx=(W/2-V.x)/V.s, cy=(H/2-V.y)/V.s, rel=V.s/base; W=r.width; H=r.height; base=Math.min(W/2000,H/(Y1-Y0)); if(premier)monde(); else{ V.s=base*rel; V.x=W/2-cx*V.s; V.y=H/2-cy*V.s; borne(); dessine(); } }
+
+let prevu=0;
+function dessine(){ if(!prevu)prevu=requestAnimationFrame(()=>{prevu=0;peint();}); }
+function el(nom,attrs,parent){ const e=document.createElementNS(NS,nom); for(const k in attrs)e.setAttribute(k,attrs[k]); if(parent)parent.appendChild(e); return e; }
+const ecran = p => [V.x+p[0]*V.s, V.y+p[1]*V.s];
+const croise=(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1];
+
+function peint(){
+  if(!D)return;
+  $("#monde").setAttribute("transform","translate("+V.x+" "+V.y+") scale("+V.s+")");
+  const gl=$("#liens"), gr=$("#rappels"), gm=$("#marqueurs"), ge=$("#etiquettes");
+  const focus=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.cle:null;
+  gl.textContent=gr.textContent=gm.textContent=ge.textContent="";
+  const arc=(a,b,cls)=>{ const p=ecran(a),q=ecran(b),dx=q[0]-p[0],dy=q[1]-p[1]; if(Math.hypot(dx,dy)<14)return; el("path",{class:"lien "+cls,d:"M"+p+"Q"+[(p[0]+q[0])/2+dy*.18,(p[1]+q[1])/2-dx*.18]+" "+q},gl); };
+  const force = cle => !sel||sel.startsWith("p-") ? "" : sel===cle ? " fort" : " pale";
+  situations().forEach(s=>{
+    const cle="s-"+s.id, c=s.camps||[];
+    if(c.length<2||!actifs[s.type]||!(sel===cle||(liensOn&&s.type!=="politique")))return;
+    c[0].pays.slice(0,3).forEach(a=>c[1].pays.slice(0,3).forEach(b=>{ if(a!==b&&pays[a]&&pays[b])arc(ancre(a),ancre(b),"h"+force(cle)); }));
+  });
+  const pactes=D.alliances.filter(a=>sel==="a-"+a.id||(liensOn&&actifs.alliance&&alliancesRecentes().includes(a)));
+  pactes.forEach(a=>{
+    const m=a.membres.filter(c=>pays[c]);
+    const paires = m.length<=4 ? m.flatMap((x,i)=>m.slice(i+1).map(y=>[x,y])) : (sel==="a-"+a.id? m.slice(1).map(y=>[m[0],y]) : []);
+    if(m.length<=8) paires.forEach(([x,y])=>arc(ancre(x),ancre(y),"a"+force("a-"+a.id)));
+  });
+
+  const l=points().filter(p=>actifs[p.type]||p.cle===sel);
+  l.forEach(p=>{ p.o=ecran(proj(p.lon,p.lat)); p.p=p.o.slice(); });
+  for(let n=0;n<60;n++){
+    for(let i=0;i<l.length;i++)for(let j=i+1;j<l.length;j++){
+      const a=l[i].p,b=l[j].p; let dx=b[0]-a[0],dy=b[1]-a[1],d=Math.hypot(dx,dy);
+      if(d<19){ if(d<.01){dx=1;dy=(j%3)-1;d=Math.hypot(dx,dy);} const k=(19-d)/d/2; a[0]-=dx*k;a[1]-=dy*k;b[0]+=dx*k;b[1]+=dy*k; }
+    }
+    if(n<45)l.forEach(p=>{p.p[0]+=(p.o[0]-p.p[0])*.04;p.p[1]+=(p.o[1]-p.p[1])*.04;});
+  }
+  const pris=l.map(p=>[p.p[0]-9,p.p[1]-9,p.p[0]+9,p.p[1]+9]);
+  l.forEach(p=>{
+    if(Math.hypot(p.p[0]-p.o[0],p.p[1]-p.o[1])>5){ el("line",{class:"rappel",x1:p.o[0],y1:p.o[1],x2:p.p[0],y2:p.p[1]},gr); el("circle",{class:"ancre",cx:p.o[0],cy:p.o[1],r:2},gr); }
+    const g=el("g",{class:"m "+p.type+(frais(p.d)?" frais":"")+(sel===p.cle?" actif":""),transform:"translate("+p.p+")",tabindex:0,role:"button","aria-label":p.titre+". "+p.info,"data-cle":p.cle},gm);
+    g.innerHTML='<circle class="halo" r="8"/><circle class="sel" r="13.5"/>'+FORMES[p.type]+'<circle r="12" fill="transparent"/>';
+    if(focus===p.cle)g.focus({preventScroll:true});
+  });
+  const rang={guerre:0,alliance:1,crise:2,politique:3};
+  l.slice().sort((a,b)=>(b.cle===sel)-(a.cle===sel)||rang[a.type]-rang[b.type]||(b.d>a.d?1:-1)).forEach(p=>{
+    const [x,y]=p.p; if(x<-20||y<-20||x>W+20||y>H+20)return;
+    const t=el("text",{class:"etq","data-cle":p.cle},ge);
+    t.textContent=p.court; el("tspan",{class:"an",dx:4},t).textContent=p.an;
+    const w=t.getComputedTextLength()+2;
+    const essais=[[x+12,y+4.5],[x-12-w,y+4.5],[x-w/2,y-13],[x-w/2,y+23]];
+    let ok=essais.find(([a,b])=>{const r=[a,b-11,a+w,b+3]; return a>2&&a+w<W-2&&b>12&&b<H-4&&!pris.some(q=>croise(r,q));});
+    if(!ok&&p.cle===sel)ok=essais[0];
+    if(!ok){t.remove();return;}
+    t.setAttribute("x",ok[0]); t.setAttribute("y",ok[1]); pris.push([ok[0],ok[1]-11,ok[0]+w,ok[1]+3]);
+  });
+}
+
+function colore(){
+  const c={};
+  if(sel){
+    const id=sel.slice(2);
+    if(sel[0]==="s"){ const s=D.situations.find(s=>s.id===id); if(s){ s.pays.forEach(p=>c[p]="impl"); const k=s.camps||[]; if(k.length>1){ k[0].pays.forEach(p=>c[p]="campA"); k[1].pays.forEach(p=>c[p]=c[p]==="campA"?"impl":"campB"); } } }
+    else if(sel[0]==="a"){ const a=D.alliances.find(a=>a.id===id); if(a)a.membres.forEach(p=>c[p]="pacte"); }
+    else { const f=fiche(id); f.allies.forEach(p=>c[p]="pacte"); f.faces.forEach(x=>x.camp.pays.forEach(p=>c[p]="campA")); c[id]="impl"; }
+  }
+  for(const k in formesPays)formesPays[k].setAttribute("class",c[k]||"");
+}
+function fiche(code){
+  const sit=situations().filter(s=>s.pays.includes(code)||(s.camps||[]).some(k=>k.pays.includes(code)));
+  const al=D.alliances.filter(a=>a.membres.includes(code));
+  const allies=new Set(al.flatMap(a=>a.membres)); allies.delete(code);
+  const faces=[];
+  sit.forEach(s=>{const k=s.camps||[]; const i=k.findIndex(x=>x.pays.includes(code)); if(i>-1&&k.length>1){const o=k[1-i]; if(o&&!o.pays.includes(code))faces.push({s,camp:o});}});
+  return {sit,al,allies,faces};
+}
+
+/* ---------- panneau ---------- */
+const ligne=(cle,type,titre,sous,extra)=>'<button class="ligne" data-aller="'+esc(cle)+'">'+ico(type)+'<span><span class="t">'+esc(titre)+'</span><span class="d">'+esc(sous)+'</span>'+(extra||"")+'</span></button>';
+const ligneS=s=>{const d=derniere(s); return ligne("s-"+s.id,s.type,s.titre,depuis(s.depuis),'<span class="d">'+(frais(d)?'<span class="tag neuf">actu récente</span> ':'')+(s.origine==="ia"?'<span class="tag">ajouté par IA</span> ':'')+esc(s.statut||"")+'</span>');};
+const ligneA=a=>ligne("a-"+a.id,"alliance",a.nom,a.nature+" · "+fdate(a.depuis),a.origine==="ia"?'<span class="d"><span class="tag">ajouté par IA</span></span>':"");
+const puces=l=>'<div class="pays">'+l.filter(c=>pays[c]).map(c=>'<button data-aller="p-'+c+'">'+esc(nomPays(c))+'</button>').join("")+'</div>';
+const tagOrigine=e=>e.origine==="ia"?' <span class="tag">résumé IA, non relu</span>':e.origine==="titre"?' <span class="tag">titre automatique</span>':"";
+const evt=(e,s)=>'<li><time>'+esc(fdate(e.date))+'</time>'+(s?'<button class="retour" style="margin:0" data-aller="s-'+esc(s.id)+'">'+esc(s.court)+'</button>':'')+'<div>'+esc(e.texte)+'</div><div class="sources">'+lienSrc(e.sources)+tagOrigine(e)+'</div></li>';
+const parDate=(a,b)=>a.date<b.date?1:a.date>b.date?-1:0;
+
+function vue(){
+  document.querySelectorAll(".onglets button").forEach(b=>b.setAttribute("aria-selected",String(!sel&&!recherche&&b.dataset.o===onglet)));
+  const c=$("#contenu"); let h="";
+  const retour='<button class="retour" data-aller="">← Retour à la liste</button>';
+  const id=sel&&sel.slice(2);
+  const s=sel&&sel[0]==="s"&&D.situations.find(x=>x.id===id);
+  const a=sel&&sel[0]==="a"&&D.alliances.find(x=>x.id===id);
+  if(s){
+    const camps=s.camps||[];
+    h=retour+'<div class="type">'+ico(s.type)+esc(TYPES[s.type]?TYPES[s.type].nom:s.type)+'</div><h2>'+esc(s.titre)+'</h2><p class="depuis">'+esc(depuis(s.depuis))+' · '+esc(s.lieu)+'</p><p class="statut">'+esc(s.statut||"")+(s.statut_ia?' <span class="tag">statut mis à jour par IA</span> <span class="sources">'+lienSrc(s.statut_sources)+'</span>':'')+'</p><p>'+esc(s.resume)+'</p>'
+      +(camps.length>1?'<h3>Qui contre qui</h3><div class="camps">'+camps.slice(0,2).map(k=>'<div class="camp"><b>'+esc(k.nom)+'</b></div>').join("")+'</div>':'')
+      +'<h3>Pays concernés</h3>'+puces(s.pays)
+      +'<h3>Chronologie</h3><ol>'+((s.evenements||[]).slice().sort(parDate).map(e=>evt(e)).join("")||'<li>Aucun fait daté pour le moment.</li>')+'</ol>'
+      +((s.depeches||[]).length?'<h3>Dernières dépêches repérées</h3><ol>'+s.depeches.slice().sort(parDate).map(e=>evt(e)).join("")+'</ol><p class="note">Titres rapprochés automatiquement par mots-clés ; certains peuvent être hors sujet.</p>':'')
+      +(s.origine==="ia"?'<p class="note">Cette fiche a été créée automatiquement à partir d\'au moins deux médias. Personne ne l\'a relue.</p>':'');
+  } else if(a){
+    h=retour+'<div class="type">'+ico("alliance")+'Alliance</div><h2>'+esc(a.nom)+'</h2><p class="depuis">'+esc(depuis(a.depuis))+'</p><p class="statut">'+esc(a.nature)+'</p><p>'+esc(a.resume)+'</p><h3>Membres ('+a.membres.length+')</h3>'+puces(a.membres)+'<h3>Sources</h3><p class="sources">'+(lienSrc(a.sources)||"Traité antérieur à l'ouverture de la carte, sans lien joint.")+'</p>';
+  } else if(sel&&sel[0]==="p"&&pays[id]){
+    const f=fiche(id);
+    h=retour+'<div class="type">Fiche pays</div><h2>'+esc(nomPays(id))+'</h2>'
+      +'<h3>Dans l\'actualité</h3>'+(f.sit.map(ligneS).join("")||'<p>Aucune situation suivie sur la carte.</p>')
+      +'<h3>Face à</h3>'+(f.faces.length?'<ol>'+f.faces.map(x=>'<li><b>'+esc(x.camp.nom)+'</b><div><button class="retour" style="margin:2px 0 0" data-aller="s-'+esc(x.s.id)+'">'+esc(x.s.titre)+'</button></div></li>').join("")+'</ol>':'<p>Aucun affrontement direct suivi.</p>')
+      +'<h3>Alliances et partenariats</h3>'+(f.al.map(ligneA).join("")||'<p>Aucune alliance répertoriée ici. La liste n\'est pas exhaustive.</p>');
+  } else if(recherche){
+    const q=norme(recherche);
+    const ps=Object.keys(pays).filter(k=>norme(nomPays(k)).includes(q)).slice(0,12);
+    const dans=o=>norme([o.titre,o.nom,o.court,o.lieu,o.resume,...(o.pays||o.membres||[]).map(nomPays),...(o.camps||[]).map(k=>k.nom)].join(" ")).includes(q);
+    const ls=situations().filter(dans), la=D.alliances.filter(dans);
+    h=(ps.length?'<h3>Pays</h3>'+puces(ps):'')+(ls.length?'<h3>Situations</h3>'+ls.map(ligneS).join(""):'')+(la.length?'<h3>Alliances</h3>'+la.map(ligneA).join(""):'');
+    if(!h)h='<p class="vide">Rien ne correspond à « '+esc(recherche)+' ». Essayez un nom de pays.</p>';
+  } else if(onglet==="situations"){
+    ["guerre","crise","politique"].filter(t=>actifs[t]).forEach(t=>{ const l=situations().filter(s=>s.type===t).sort((a,b)=>derniere(b).localeCompare(derniere(a))); if(l.length)h+='<h3>'+TYPES[t].pl+'</h3>'+l.map(ligneS).join(""); });
+    h=h||'<p class="vide">Tous les filtres de situations sont désactivés. Réactivez-en un au-dessus de la carte.</p>';
+  } else if(onglet==="alliances"){
+    const r=alliancesRecentes(), tri=(a,b)=>b.depuis.localeCompare(a.depuis);
+    h='<h3>Conclues depuis six mois</h3>'+(r.sort(tri).map(ligneA).join("")||'<p>Aucune.</p>')+'<h3>En vigueur auparavant</h3>'+D.alliances.filter(a=>!r.includes(a)).sort(tri).map(ligneA).join("")+'<p class="note">Touchez un pays sur la carte pour voir ses alliés et ses adversaires.</p>';
+  } else {
+    const tout=situations().flatMap(s=>[...(s.evenements||[]),...(s.depeches||[])].map(e=>({e,s}))).sort((a,b)=>parDate(a.e,b.e)).slice(0,60);
+    h='<ol>'+tout.map(x=>evt(x.e,x.s)).join("")+'</ol>';
+  }
+  c.innerHTML=h;
+}
+
+function filtres(){
+  const n=t=>t==="alliance"?alliancesRecentes().length:situations().filter(s=>s.type===t).length;
+  $("#filtres").innerHTML=Object.keys(TYPES).map(t=>'<button class="chip" data-f="'+t+'" aria-pressed="'+actifs[t]+'">'+ico(t)+TYPES[t].pl+' <b>'+n(t)+'</b></button>').join("")+'<button class="chip" data-f="liens" aria-pressed="'+liensOn+'"><svg width="20" height="8" aria-hidden="true"><line x1="0" y1="4" x2="20" y2="4" stroke="currentColor" stroke-width="2" stroke-dasharray="5 3"/></svg>Liens</button>';
+}
+$("#regions").innerHTML=Object.keys(REGIONS).map(r=>'<button data-r="'+r+'">'+r+'</button>').join("");
+
+function choisir(cle,deplacer){
+  sel=cle||null; if(sel){recherche="";$("#q").value="";}
+  try{history.replaceState(null,"",sel?"#"+sel:location.pathname+location.search)}catch(e){}
+  colore(); vue(); $("#contenu").scrollTop=0;
+  if(sel&&deplacer){
+    const p=points().find(p=>p.cle===sel);
+    if(p){ const q=proj(p.lon,p.lat); V.s=Math.max(V.s,base*(W<600?5:2.8)); V.x=W/2-q[0]*V.s; V.y=H/2-q[1]*V.s; borne(); }
+    else if(sel[0]==="a"){ const a=D.alliances.find(a=>"a-"+a.id===sel); if(a){cadre(etendue(a.membres.filter(c=>pays[c]).map(ancre)),50,5);return;} }
+    else if(sel[0]==="p"&&pays[sel.slice(2)]){ const q=ancre(sel.slice(2)); V.x=W/2-q[0]*V.s; V.y=H/2-q[1]*V.s; borne(); }
+  }
+  dessine();
+}
+const mobile=()=>matchMedia("(max-width:860px)").matches;
+
+/* ---------- interactions ---------- */
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-aller],[data-f],[data-r],[data-z],[data-o]"); if(!b)return;
+  const d=b.dataset;
+  if(d.aller!==undefined){ choisir(d.aller,true); if(mobile()&&d.aller)carte.scrollIntoView({block:"start"}); }
+  else if(d.f){ if(d.f==="liens")liensOn=!liensOn; else actifs[d.f]=!actifs[d.f]; filtres(); vue(); dessine(); }
+  else if(d.r){ REGIONS[d.r]?cadre(boite(REGIONS[d.r]),14):monde(); }
+  else if(d.z!==undefined){ +d.z?zoom(+d.z):monde(); }
+  else if(d.o){ onglet=d.o; recherche=""; $("#q").value=""; choisir(null); }
+});
+const doigts=new Map(); let depart=null, bouge=0;
+const local=e=>{const r=svg.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top];};
+svg.addEventListener("pointerdown",e=>{ doigts.set(e.pointerId,local(e)); if(doigts.size===1){depart=e.target;bouge=0;} else bouge=99; $("#bulle").hidden=true; });
+window.addEventListener("pointermove",e=>{
+  if(!doigts.has(e.pointerId))return;
+  const avant=[...doigts.values()].map(p=>p.slice()), old=doigts.get(e.pointerId), p=local(e);
+  doigts.set(e.pointerId,p); bouge+=Math.hypot(p[0]-old[0],p[1]-old[1]);
+  if(bouge<5)return; svg.classList.add("glisse");
+  if(doigts.size===1){ V.x+=p[0]-old[0]; V.y+=p[1]-old[1]; borne(); dessine(); }
+  else if(doigts.size===2){ const ap=[...doigts.values()], d=q=>Math.hypot(q[0][0]-q[1][0],q[0][1]-q[1][1]), m=q=>[(q[0][0]+q[1][0])/2,(q[0][1]+q[1][1])/2]; const m0=m(avant),m1=m(ap); V.x+=m1[0]-m0[0]; V.y+=m1[1]-m0[1]; zoom(d(ap)/Math.max(1,d(avant)),m1[0],m1[1]); }
+});
+function fin(e,annule){
+  if(!doigts.delete(e.pointerId)||doigts.size)return; svg.classList.remove("glisse");
+  if(annule||bouge>=6||!depart)return;
+  const m=depart.closest("[data-cle]"), c=depart.dataset&&depart.dataset.code;
+  if(m){ choisir(m.dataset.cle,false); if(mobile())$("#panneau").scrollIntoView({behavior:"smooth",block:"start"}); }
+  else if(c){ choisir("p-"+c,false); }
+  else if(sel)choisir(null);
+}
+window.addEventListener("pointerup",e=>fin(e,false));
+window.addEventListener("pointercancel",e=>fin(e,true));
+svg.addEventListener("wheel",e=>{ e.preventDefault(); const p=local(e); zoom(Math.exp(-e.deltaY*(e.deltaMode?.05:.0016)),p[0],p[1]); },{passive:false});
+svg.addEventListener("dblclick",e=>{ const p=local(e); zoom(1.8,p[0],p[1]); });
+svg.addEventListener("keydown",e=>{ const m=e.target.closest("[data-cle]"); if(m&&(e.key==="Enter"||e.key===" ")){e.preventDefault();choisir(m.dataset.cle,false);} });
+svg.addEventListener("pointermove",e=>{
+  const b=$("#bulle"); if(e.pointerType==="touch"||doigts.size){b.hidden=true;return;}
+  const m=e.target.closest("[data-cle]"), c=e.target.dataset&&e.target.dataset.code; let h="";
+  if(m){ const p=points().find(p=>p.cle===m.dataset.cle); if(p)h='<strong>'+esc(p.titre)+'</strong>'+esc(p.info)+'<br>'+esc(p.statut||""); }
+  else if(c)h='<strong>'+esc(nomPays(c))+'</strong>Voir alliés et adversaires';
+  if(!h){b.hidden=true;return;}
+  b.innerHTML=h; b.hidden=false; const [x,y]=local(e);
+  b.style.left=Math.max(4,Math.min(x+14,W-b.offsetWidth-6))+"px"; b.style.top=(y+b.offsetHeight+24>H?y-b.offsetHeight-12:y+16)+"px";
+});
+svg.addEventListener("pointerleave",()=>$("#bulle").hidden=true);
+$("#q").addEventListener("input",e=>{ recherche=e.target.value.trim(); if(sel){sel=null;colore();dessine();} vue(); });
+document.addEventListener("keydown",e=>{ if(e.key==="Escape"&&(sel||recherche)){recherche="";$("#q").value="";choisir(null);} });
+
+/* ---------- chargement ---------- */
+function etat(){
+  const m=D.meta||{}, e=$("#etat"), v=m.verification;
+  if(!v){ e.className=""; e.lastElementChild.textContent="Données relevées le "+fdate(m.genere)+" · pas encore actualisées automatiquement"; return; }
+  const min=Math.max(0,Math.round((Date.now()-Date.parse(v))/6e4));
+  const il=min<60?min+" min":min<2880?Math.round(min/60)+" h":Math.round(min/1440)+" jours";
+  const vieux=min>360; e.className=vieux?"vieux":"ok";
+  e.lastElementChild.textContent=(vieux?"Mise à jour en retard : dernière vérification il y a "+il:"Vérifié il y a "+il)+" · "+(m.mode==="ia"?"analyse par IA":"sans IA, dépêches par mots-clés")+" · "+m.sources_ok+"/"+m.sources_total+" sources";
+}
+function installer(d){
+  if(!d||!Array.isArray(d.situations)||!Array.isArray(d.alliances))return;
+  D=d; ref=Date.parse(d.meta.verification||d.meta.genere);
+  if(sel&&!points().some(p=>p.cle===sel)&&!(sel[0]==="a"&&D.alliances.some(a=>"a-"+a.id===sel))&&!(sel[0]==="p"&&pays[sel.slice(2)]))sel=null;
+  etat(); filtres(); colore(); vue(); dessine();
+}
+async function rafraichir(){
+  try{ const r=await fetch("data.json",{cache:"no-store"}); if(!r.ok)return; const d=await r.json();
+    if(!D||(d.meta.verification||d.meta.genere)!==(D.meta.verification||D.meta.genere))installer(d); else etat();
+  }catch(e){ if(D)etat(); }
+}
+installer(window.VIGIE_DATA);
+new ResizeObserver(taille).observe(carte); taille();
+const h=location.hash.slice(1); if(/^[sap]-[A-Za-z0-9-]+$/.test(h))choisir(h,true);
+window.addEventListener("hashchange",()=>{const h=location.hash.slice(1); if(h!==(sel||""))choisir(/^[sap]-[A-Za-z0-9-]+$/.test(h)?h:null,true);});
+if(location.protocol!=="file:"){ rafraichir(); setInterval(rafraichir,5*60e3); }
+setInterval(etat,60e3);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(dessine);
+})();
+</script>
+</body>
+</html>
