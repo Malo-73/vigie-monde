@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere": "2026-12-05T17:02:48+00:00",
-  "verification": "2026-12-05T17:02:48+00:00",
+  "genere": "2026-12-05T17:59:30+00:00",
+  "verification": "2026-12-05T17:59:30+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,6 +88,42 @@
    "depeches": [
     {
      "date": "2026-12-05",
+     "heure": "17:52",
+     "texte": "Un drone russe s'écrase au pied d'un sapin de Noël à Zaporijjia en Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-russe-s-ecrase-au-pied-d-un-sapin-de-noel-a-zaporijjia-en-ukraine_8316450.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "17:41",
+     "texte": "Des frappes russes font au moins douze morts en Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/europe/des-frappes-russes-font-au-moins-douze-morts-en-ukraine-20261205_7QSI4MPXRNHVDL3YDKXQNWTTF4/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "17:05",
+     "texte": "Des frappes russes font au moins huit morts en Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-font-au-moins-huit-morts-en-ukraine_8316234.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
      "heure": "16:20",
      "texte": "Les images des frappes russes qui ont fait au moins huit morts en Ukraine",
      "origine": "titre",
@@ -119,42 +155,6 @@
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/ukraine-russie-jour-1746-point-conflit-ukrainien-poutine-aujourdhui-20261205"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "15:00",
-     "texte": "Sur le front ukrainien, des agentes du renseignement sauvent des soldats : « Nous savons presque toujours où les bombes russes vont tomber »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/05/sur-le-front-ukrainien-des-agentes-du-renseignement-sauvent-des-soldats-nous-savons-presque-toujours-ou-les-bombes-russes-vont-tomber_6818569_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "13:43",
-     "texte": "EN DIRECT, guerre en Ukraine : « La sécurité de l’Estonie, c’est la sécurité de la France », dit Jean-Noël Barrot",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-le-nombre-de-visas-de-touristes-delivres-par-la-france-aux-ressortissants-russes-va-baisser-de-50-en-2027-par-rapport-a-2025_6816226_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "12:04",
-     "texte": "Guerre en Ukraine : L’UE évoque des « crimes de guerre » après les frappes russes contre les civils",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4268043-20261205-guerre-ukraine-ue-evoque-crimes-guerre-apres-frappes-russes-contre-civils?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -469,6 +469,18 @@
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-05",
+     "heure": "17:51",
+     "texte": "Liban: le chef du Hezbollah hausse le ton contre le gouvernement et appelle à «un combat pour l'existence»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261205-liban-le-chef-du-hezbollah-hausse-le-ton-contre-le-gouvernement-et-appelle-%C3%A0-un-combat-pour-l-existence"
+      }
+     ]
+    },
     {
      "date": "2026-12-05",
      "heure": "15:30",
@@ -1556,6 +1568,18 @@
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-05",
+     "heure": "17:28",
+     "texte": "Menace russe : la France participe à des exercices militaires en Estonie sous mandat de l'Otan",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-menace-russe-la-france-participe-%C3%A0-des-exercices-militaires-en-estonie-sous-mandat-de-l-otan"
+      }
+     ]
+    },
     {
      "date": "2026-12-05",
      "heure": "13:43",
