@@ -1,10 +1,10 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-04T12:34:16+01:00",
-  "verification": null,
-  "mode": "initial",
-  "sources_ok": 0,
-  "sources_total": 0
+  "genere": "2026-12-05T16:02:39+00:00",
+  "verification": "2026-12-05T16:02:39+00:00",
+  "mode": "mots-cles",
+  "sources_ok": 10,
+  "sources_total": 10
  },
  "situations": [
   {
@@ -85,7 +85,80 @@ window.VIGIE_DATA={
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-05",
+     "heure": "15:57",
+     "texte": "Guerre en Ukraine : ce qu’il faut retenir de la situation du samedi 5 décembre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1746-point-conflit-ukrainien-poutine-aujourdhui-20261205"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "15:00",
+     "texte": "Sur le front ukrainien, des agentes du renseignement sauvent des soldats : « Nous savons presque toujours où les bombes russes vont tomber »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/05/sur-le-front-ukrainien-des-agentes-du-renseignement-sauvent-des-soldats-nous-savons-presque-toujours-ou-les-bombes-russes-vont-tomber_6818569_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "13:43",
+     "texte": "EN DIRECT, guerre en Ukraine : « La sécurité de l’Estonie, c’est la sécurité de la France », dit Jean-Noël Barrot",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-le-nombre-de-visas-de-touristes-delivres-par-la-france-aux-ressortissants-russes-va-baisser-de-50-en-2027-par-rapport-a-2025_6816226_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "12:04",
+     "texte": "Guerre en Ukraine : L’UE évoque des « crimes de guerre » après les frappes russes contre les civils",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4268043-20261205-guerre-ukraine-ue-evoque-crimes-guerre-apres-frappes-russes-contre-civils?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "11:53",
+     "texte": "«Nous reprendrons dès que possible, notre musique est notre arme» : après une frappe russe meurtrière, l’Opéra national d’Ukraine ferme ses portes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/nous-reprendrons-des-que-possible-notre-musique-est-notre-arme-apres-une-frappe-russe-meurtriere-l-opera-national-d-ukraine-ferme-ses-portes-20261203"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "11:37",
+     "texte": "L'UE affirme que les attaques russes \"systématiques\" contre des civils ukrainiens pourraient constituer des \"crimes de guerre\"",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ue-affirme-que-les-attaques-russes-systematiques-contre-des-civils-ukrainiens-pourraient-constituer-des-crimes-de-guerre_8316087.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "iran",
@@ -153,7 +226,80 @@ window.VIGIE_DATA={
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-05",
+     "heure": "10:13",
+     "texte": "Trois pétroliers attaqués au sud du détroit d’Ormuz, plusieurs blessés parmi les membres de l’équipage",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/iran/un-petrolier-en-feu-au-sud-du-detroit-dormuz-apres-une-attaque-plusieurs-blesses-parmi-les-membres-de-lequipage-ec2d2402-f086-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "08:05",
+     "texte": "Un avion de chasse américain F16 se crashe près de l’Iran, le pilote secouru",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/un-avion-de-chasse-americain-f16-se-crashe-pres-de-liran-le-pilote-secouru-20261205_47LQBSCFVFA5LPYYPKWXINYX3Y/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "08:00",
+     "texte": "L’armée iranienne affirme que le crash du F-16 américain, dont le pilote a été secouru, a été causé par le tir d’un « autre avion de chasse américain »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/05/l-armee-iranienne-affirme-que-le-crash-du-f-16-americain-dont-le-pilote-a-ete-secouru-a-ete-cause-par-un-tir-d-un-autre-avion-de-chasse-americain_6818365_3211.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "07:23",
+     "texte": "Donald Trump annonce qu’un pilote américain de F-16 a été secouru aux abords du détroit d’Ormuz, près de l’Iran",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/iran/donald-trump-annonce-qu-un-pilote-americain-de-f-16-a-ete-secouru-pres-de-l-iran_8315841.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "06:22",
+     "texte": "Un pilote américain de F-16 secouru après un crash près de l'Iran",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/monde/20261205-un-pilote-am%C3%A9ricain-de-f-16-secouru-apr%C3%A8s-un-crash-pr%C3%A8s-de-l-iran"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "01:56",
+     "texte": "Guerre en Iran : Trump affirme qu’un pilote de F-16 a été secouru dans le détroit d’Ormuz",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/etats-unis/4268018-20261205-guerre-iran-trump-affirme-pilote-f-16-secouru-detroit-ormuz?at_medium=display&at_campaign=149"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "gaza",
@@ -217,7 +363,44 @@ window.VIGIE_DATA={
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-04",
+     "heure": "12:00",
+     "texte": "Gaza : les cas de méningite quadruplent, les nourrissons en première ligne",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159952"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "heure": "04:25",
+     "texte": "«On a de l’espoir parce qu’on n’a pas le choix» : de Gaza à Rennes, les retrouvailles incomplètes de la famille Al-Belbeisi",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/on-a-de-lespoir-parce-quon-na-pas-le-choix-de-gaza-a-rennes-les-retrouvailles-incompletes-de-la-famille-al-belbeisi-20261204_5DYEJSRZJ5CMTLWP4JWGDACI7Y/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "heure": "16:24",
+     "texte": "«L’enseignement est devenu un luxe» : à Gaza, les frappes israéliennes mettent à l’arrêt le système scolaire",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/lenseignement-est-devenu-un-luxe-a-gaza-les-frappes-israeliennes-mettent-a-larret-le-systeme-scolaire-20261203_X6Y3MYEZMVGE3AVNM2ZDDD5TOU/"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "liban",
@@ -285,7 +468,44 @@ window.VIGIE_DATA={
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-05",
+     "heure": "15:30",
+     "texte": "Au Liban, le Hezbollah mobilise ses partisans et durcit le ton contre les autorités",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/05/au-liban-le-hezbollah-mobilise-ses-partisans-et-durcit-le-ton-contre-les-autorites_6818571_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "08:02",
+     "texte": "«Nous devons protéger notre récit»: au Liban, le combat pour sauver les archives des destructions israéliennes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261205-nous-devons-prot%C3%A9ger-notre-r%C3%A9cit-au-liban-le-combat-pour-sauver-les-archives-des-destructions-isra%C3%A9liennes"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "heure": "13:00",
+     "texte": "Liban : pourquoi le départ de la Finul provoque de vives inquiétudes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/liban-pourquoi-le-depart-de-la-finul-provoque-de-vives-inquietudes-20261204"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "yemen",
@@ -348,7 +568,44 @@ window.VIGIE_DATA={
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-05",
+     "heure": "15:55",
+     "texte": "Les houthistes du Yémen menacent de frapper la tour Al-Faisaliah et le siège d’Aramco à Riyad",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/05/les-houthistes-du-yemen-menacent-de-frapper-la-tour-al-faisaliah-et-le-siege-d-aramco-a-riyad_6818572_6325529.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "15:43",
+     "texte": "Menacés, les Houthis du Yémen laissent craindre des frappes sur un gratte-ciel à Riyad et le QG d’Aramco",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/yemen/4268061-20261205-menaces-houthis-yemen-laissent-craindre-frappes-gratte-ciel-riyad-qg-aramco?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "heure": "12:00",
+     "texte": "Yémen : un premier convoi humanitaire de l’ONU se dirige vers Taëz encerclée",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159960"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "soudan",
@@ -429,7 +686,44 @@ window.VIGIE_DATA={
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-04",
+     "heure": "20:00",
+     "texte": "«Partout où je regardais, je voyais mes enfants morts» : dans la région soudanaise du Nil Bleu, les civils fuient les drones tueurs des rebelles",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/partout-ou-je-regardais-je-voyais-mes-enfants-morts-dans-la-region-soudanaise-du-nil-bleu-les-civils-fuient-les-drones-tueurs-des-rebelles-20261204"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "heure": "17:29",
+     "texte": "Pourquoi les Emirats claquent la porte de la médiation internationale sur le Soudan",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/afrique/pourquoi-les-emirats-claquent-la-porte-de-la-mediation-internationale-sur-le-soudan-20261204_E6M23EYOOVFYXKH5Q2YE5A3INI/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "heure": "15:45",
+     "texte": "«Un incident involontaire pourrait déclencher un conflit ouvert» : le Soudan accuse l’Éthiopie de servir de base arrière aux rebelles des FSR",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/un-incident-involontaire-pourrait-declencher-un-conflit-ouvert-le-soudan-accuse-l-ethiopie-de-servir-de-base-arriere-aux-rebelles-des-fsr-20261204"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "ethiopie",
@@ -484,7 +778,32 @@ window.VIGIE_DATA={
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-05",
+     "heure": "10:59",
+     "texte": "Éthiopie : Abiy Ahmed pourrait rester au pouvoir jusqu'en 2039",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-%C3%A9thiopie-abiy-ahmed-pourrait-rester-au-pouvoir-jusqu-en-2039"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "heure": "15:45",
+     "texte": "«Un incident involontaire pourrait déclencher un conflit ouvert» : le Soudan accuse l’Éthiopie de servir de base arrière aux rebelles des FSR",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/un-incident-involontaire-pourrait-declencher-un-conflit-ouvert-le-soudan-accuse-l-ethiopie-de-servir-de-base-arriere-aux-rebelles-des-fsr-20261204"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rdc",
@@ -541,7 +860,20 @@ window.VIGIE_DATA={
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-05",
+     "heure": "10:56",
+     "texte": "RD Congo - Rwanda : un an après, que reste-t-il de l'accord de paix ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-rd-congo-rwanda-un-an-apr%C3%A8s-que-reste-t-il-de-l-accord-de-paix"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "sahel",
@@ -612,7 +944,20 @@ window.VIGIE_DATA={
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-05",
+     "heure": "08:22",
+     "texte": "« Si le Burkina ne leur convient pas… » : les étudiants burkinabés de retour au pays rappelés à l’ordre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/si-le-burkina-ne-leur-convient-pas-les-etudiants-burkinabes-de-retour-au-pays-rappeles-a-l-ordre-20261204"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "birmanie",
@@ -1122,7 +1467,32 @@ window.VIGIE_DATA={
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-05",
+     "heure": "14:03",
+     "texte": "En faisant inscrire le taekwondo au patrimoine culturel immatériel de l'Unesco, Pyongyang devance Séoul",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261205-en-faisant-inscrire-le-taekwondo-au-patrimoine-culturel-immat%C3%A9riel-de-l-unesco-pyongyang-devance-s%C3%A9oul"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "heure": "20:00",
+     "texte": "Kim Jong-un : une escapade chinoise en grande pompe",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/coree-du-nord/kim-jong-un/kim-jong-un-une-escapade-chinoise-en-grande-pompe_8315316.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "estonie",
@@ -1185,7 +1555,32 @@ window.VIGIE_DATA={
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-05",
+     "heure": "13:43",
+     "texte": "EN DIRECT, guerre en Ukraine : « La sécurité de l’Estonie, c’est la sécurité de la France », dit Jean-Noël Barrot",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-le-nombre-de-visas-de-touristes-delivres-par-la-france-aux-ressortissants-russes-va-baisser-de-50-en-2027-par-rapport-a-2025_6816226_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "05:59",
+     "texte": "Après la fermeture des frontières de l'Estonie, il ne reste que six points de passages terrestres entre l'Union européenne et la Russie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/union-europeenne/apres-la-fermeture-des-frontieres-de-l-estonie-il-ne-reste-que-six-points-de-passages-terrestres-entre-l-union-europeenne-et-la-russie_8311152.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "libye",
@@ -1244,7 +1639,20 @@ window.VIGIE_DATA={
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-04",
+     "heure": "16:40",
+     "texte": "Guerre en Ukraine : la Libye, otage de l’escalade entre Kiev et Moscou",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/guerre-en-ukraine-la-libye-otage-de-l-escalade-entre-kiev-et-moscou-20261204"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "syrie",
@@ -1297,7 +1705,44 @@ window.VIGIE_DATA={
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-04",
+     "heure": "20:26",
+     "texte": "Guerre au Moyen-Orient : six morts en Syrie… Le bilan du vendredi 4 décembre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-279-moyen-orient-bilan-resume-aujourdhui-20261204"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "heure": "17:01",
+     "texte": "Attaques chimiques en Syrie : un ex-général du régime Assad mis en examen en France pour complicité de crimes contre l’humanité",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/un-ancien-haut-grade-syrien-du-regime-assad-arrete-au-liban-a-la-demande-de-la-france-20261130_T63J3EYINNCRPHN37SMDGU74TA/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "heure": "16:03",
+     "texte": "« Elle a porté le mal à un niveau inédit» : Khadija Dare, la «diabolique» djihadiste britannique de Daech arrêtée en Syrie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/elle-a-porte-le-mal-a-un-niveau-inedit-khadija-dare-la-diabolique-djihadiste-britannique-de-daech-arretee-en-syrie-20261203"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "cuba",
@@ -1361,7 +1806,20 @@ window.VIGIE_DATA={
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-04",
+     "heure": "17:34",
+     "texte": "Cuba : Un avion lâche des tracts appelant à l’indépendance dans le ciel de La Havane, colère du président",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4267974-20261204-cuba-avion-lache-tracts-appelant-independance-ciel-havane-colere-president?at_medium=display&at_campaign=149"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "venezuela",
