@@ -1,9 +1,9 @@
 {
  "meta": {
-  "genere": "2026-12-05T16:11:10+00:00",
-  "verification": "2026-12-05T16:11:10+00:00",
+  "genere": "2026-12-05T17:02:48+00:00",
+  "verification": "2026-12-05T17:02:48+00:00",
   "mode": "mots-cles",
-  "sources_ok": 9,
+  "sources_ok": 10,
   "sources_total": 10
  },
  "situations": [
@@ -88,6 +88,30 @@
    "depeches": [
     {
      "date": "2026-12-05",
+     "heure": "16:20",
+     "texte": "Les images des frappes russes qui ont fait au moins huit morts en Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/video/2026/12/05/guerre-en-ukraine-les-images-des-nouvelles-frappes-russes-qui-ont-fait-au-moins-huit-morts-dans-le-pays_6818576_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "16:14",
+     "texte": "Guerre en Ukraine : Moscou accentue la déstabilisation",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-guerre-en-ukraine-moscou-accentue-la-d%C3%A9stabilisation"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
      "heure": "15:57",
      "texte": "Guerre en Ukraine : ce qu’il faut retenir de la situation du samedi 5 décembre",
      "origine": "titre",
@@ -131,30 +155,6 @@
       {
        "nom": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/ukraine/4268043-20261205-guerre-ukraine-ue-evoque-crimes-guerre-apres-frappes-russes-contre-civils?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "11:53",
-     "texte": "«Nous reprendrons dès que possible, notre musique est notre arme» : après une frappe russe meurtrière, l’Opéra national d’Ukraine ferme ses portes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/nous-reprendrons-des-que-possible-notre-musique-est-notre-arme-apres-une-frappe-russe-meurtriere-l-opera-national-d-ukraine-ferme-ses-portes-20261203"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "11:37",
-     "texte": "L'UE affirme que les attaques russes \"systématiques\" contre des civils ukrainiens pourraient constituer des \"crimes de guerre\"",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ue-affirme-que-les-attaques-russes-systematiques-contre-des-civils-ukrainiens-pourraient-constituer-des-crimes-de-guerre_8316087.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -229,6 +229,30 @@
    "depeches": [
     {
      "date": "2026-12-05",
+     "heure": "16:32",
+     "texte": "Un pilote américain de F-16 secouru après un crash près de l'Iran",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-un-pilote-am%C3%A9ricain-de-f-16-secouru-apr%C3%A8s-un-crash-pr%C3%A8s-de-l-iran"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "16:30",
+     "texte": "Le pilote du F-16 américain tombé près de l'Iran est sain et sauf, dit l'armée l'US",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-le-pilote-du-f-16-am%C3%A9ricain-tomb%C3%A9-pr%C3%A8s-de-l-iran-est-sain-et-sauf-dit-l-arm%C3%A9e-l-us"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
      "heure": "10:13",
      "texte": "Trois pétroliers attaqués au sud du détroit d’Ormuz, plusieurs blessés parmi les membres de l’équipage",
      "origine": "titre",
@@ -272,30 +296,6 @@
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/iran/donald-trump-annonce-qu-un-pilote-americain-de-f-16-a-ete-secouru-pres-de-l-iran_8315841.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "06:22",
-     "texte": "Un pilote américain de F-16 secouru après un crash près de l'Iran",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/monde/20261205-un-pilote-am%C3%A9ricain-de-f-16-secouru-apr%C3%A8s-un-crash-pr%C3%A8s-de-l-iran"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "01:56",
-     "texte": "Guerre en Iran : Trump affirme qu’un pilote de F-16 a été secouru dans le détroit d’Ormuz",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4268018-20261205-guerre-iran-trump-affirme-pilote-f-16-secouru-detroit-ormuz?at_medium=display&at_campaign=149"
       }
      ]
     }
