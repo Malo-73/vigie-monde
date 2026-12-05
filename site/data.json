@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere": "2026-12-05T17:59:30+00:00",
-  "verification": "2026-12-05T17:59:30+00:00",
+  "genere": "2026-12-05T22:43:27+00:00",
+  "verification": "2026-12-05T22:43:27+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,6 +88,42 @@
    "depeches": [
     {
      "date": "2026-12-05",
+     "heure": "21:51",
+     "texte": "EN DIRECT, guerre en Ukraine : les dernières informations",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "19:09",
+     "texte": "En Ukraine, une frappe russe près d'un sapin de Noël fait cinq blessés à Zaporijjia",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-une-frappe-russe-pres-d-un-sapin-de-noel-fait-cinq-blesses-a-zaporijjia_8316492.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "heure": "18:28",
+     "texte": "Guerre en Ukraine : L’Europe accuse la Russie de crimes de guerre, une trêve localisée autour d’une centrale nucléaire",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4268074-20261205-guerre-ukraine-europe-accuse-russie-crimes-guerre-treve-localisee-autour-centrale-nucleaire?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
      "heure": "17:52",
      "texte": "Un drone russe s'écrase au pied d'un sapin de Noël à Zaporijjia en Ukraine",
      "origine": "titre",
@@ -119,42 +155,6 @@
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-font-au-moins-huit-morts-en-ukraine_8316234.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "16:20",
-     "texte": "Les images des frappes russes qui ont fait au moins huit morts en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/video/2026/12/05/guerre-en-ukraine-les-images-des-nouvelles-frappes-russes-qui-ont-fait-au-moins-huit-morts-dans-le-pays_6818576_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "16:14",
-     "texte": "Guerre en Ukraine : Moscou accentue la déstabilisation",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-guerre-en-ukraine-moscou-accentue-la-d%C3%A9stabilisation"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "15:57",
-     "texte": "Guerre en Ukraine : ce qu’il faut retenir de la situation du samedi 5 décembre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1746-point-conflit-ukrainien-poutine-aujourdhui-20261205"
       }
      ]
     }
@@ -364,6 +364,18 @@
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-05",
+     "heure": "12:00",
+     "texte": "Reportage à Gaza : les déplacés du conflit à la merci de la pluie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159955"
+      }
+     ]
+    },
     {
      "date": "2026-12-04",
      "heure": "12:00",
@@ -873,6 +885,18 @@
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-05",
+     "heure": "18:32",
+     "texte": "Un an après l'accord de paix entre le Rwanda et la RDC, les combats se poursuivent dans l'Est",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261205-un-an-apr%C3%A8s-l-accord-de-paix-entre-le-rwanda-et-la-rdc-les-combats-se-poursuivent-dans-l-est"
+      }
+     ]
+    },
     {
      "date": "2026-12-05",
      "heure": "10:56",
@@ -1831,6 +1855,18 @@
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-05",
+     "heure": "20:00",
+     "texte": "« Ce sera toujours mieux qu’ici » : à Cuba, le prix exorbitant de la résistance aux sanctions de Donald Trump",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/ce-sera-toujours-mieux-qu-ici-a-cuba-le-prix-exorbitant-de-la-resistance-aux-sanctions-de-donald-trump-20261205"
+      }
+     ]
+    },
     {
      "date": "2026-12-04",
      "heure": "17:34",
