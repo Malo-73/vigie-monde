@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-05T22:43:27+00:00",
-  "verification": "2026-12-05T22:43:27+00:00",
+  "genere": "2026-12-06T03:59:30+00:00",
+  "verification": "2026-12-06T03:59:30+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,6 +88,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-05",
+     "heure": "23:00",
+     "texte": "L'impossible défense sol-air de l'Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/lignes-de-d%C3%A9fense/20261205-l-impossible-d%C3%A9fense-sol-air-de-l-ukraine"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
      "heure": "21:51",
      "texte": "EN DIRECT, guerre en Ukraine : les dernières informations",
      "origine": "titre",
@@ -143,18 +155,6 @@ window.VIGIE_DATA={
       {
        "nom": "Libération",
        "url": "https://www.liberation.fr/international/europe/des-frappes-russes-font-au-moins-douze-morts-en-ukraine-20261205_7QSI4MPXRNHVDL3YDKXQNWTTF4/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "17:05",
-     "texte": "Des frappes russes font au moins huit morts en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-font-au-moins-huit-morts-en-ukraine_8316234.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -228,6 +228,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-06",
+     "heure": "03:45",
+     "texte": "Guerre au Moyen-Orient : cinq pétroliers touchés près d’Ormuz, les Houthis menacent Riyad… Les dernières infos",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-cinq-petroliers-touches-pres-dormuz-les-houthis-menacent-riyad-les-dernieres-infos-95afd80a-f120-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-05",
      "heure": "16:32",
      "texte": "Un pilote américain de F-16 secouru après un crash près de l'Iran",
@@ -284,18 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/05/l-armee-iranienne-affirme-que-le-crash-du-f-16-americain-dont-le-pilote-a-ete-secouru-a-ete-cause-par-un-tir-d-un-autre-avion-de-chasse-americain_6818365_3211.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "07:23",
-     "texte": "Donald Trump annonce qu’un pilote américain de F-16 a été secouru aux abords du détroit d’Ormuz, près de l’Iran",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/iran/donald-trump-annonce-qu-un-pilote-americain-de-f-16-a-ete-secouru-pres-de-l-iran_8315841.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -594,6 +594,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-06",
+     "heure": "03:45",
+     "texte": "Guerre au Moyen-Orient : cinq pétroliers touchés près d’Ormuz, les Houthis menacent Riyad… Les dernières infos",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-cinq-petroliers-touches-pres-dormuz-les-houthis-menacent-riyad-les-dernieres-infos-95afd80a-f120-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-05",
      "heure": "15:55",
      "texte": "Les houthistes du Yémen menacent de frapper la tour Al-Faisaliah et le siège d’Aramco à Riyad",
@@ -886,6 +898,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-06",
+     "heure": "03:48",
+     "texte": "RDC: le chef de l'État procède à une réorganisation du haut commandement des FARDC",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261206-rdc-le-chef-de-l-%C3%A9tat-proc%C3%A8de-%C3%A0-une-r%C3%A9organisation-du-haut-commandement-des-fardc"
+      }
+     ]
+    },
+    {
      "date": "2026-12-05",
      "heure": "18:32",
      "texte": "Un an après l'accord de paix entre le Rwanda et la RDC, les combats se poursuivent dans l'Est",
@@ -981,6 +1005,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-06",
+     "heure": "03:49",
+     "texte": "Burkina Faso: le gouvernement reprend la main sur la filière coton",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261206-burkina-faso-le-gouvernement-reprend-la-main-sur-la-fili%C3%A8re-coton"
+      }
+     ]
+    },
     {
      "date": "2026-12-05",
      "heure": "08:22",
