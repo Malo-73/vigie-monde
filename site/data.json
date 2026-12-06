@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere": "2026-12-06T03:59:30+00:00",
-  "verification": "2026-12-06T03:59:30+00:00",
+  "genere": "2026-12-06T13:37:56+00:00",
+  "verification": "2026-12-06T13:37:56+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -87,6 +87,42 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-06",
+     "heure": "09:42",
+     "texte": "EN DIRECT, guerre en Ukraine : « L’armée ukrainienne figure désormais sans aucun doute parmi les meilleures du monde », affirme Volodymyr Zelensky",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-les-succes-russes-n-existent-que-dans-les-rapports-qui-se-trouvent-sur-le-bureau-de-poutine-declare-volodymyr-zelensky_6818765_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "08:06",
+     "texte": "Ukraine: aucun répit pour les civils, les attaques russes se succèdent",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/europe/20261206-ukraine-aucun-r%C3%A9pit-pour-les-civils-ukrainiens-les-attaques-russes-se-succ%C3%A8dent"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "06:19",
+     "texte": "Soutien à l'Ukraine, union des droites, politique migratoire... Marine Le Pen chez Giorgia Meloni, pour tenter de minimiser leurs divergences",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/politique/front-national/soutien-a-l-ukraine-union-des-droites-politique-migratoire-marine-le-pen-chez-giorgia-meloni-pour-tenter-de-minimiser-leurs-divergences_8316525.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
      "date": "2026-12-05",
      "heure": "23:00",
      "texte": "L'impossible défense sol-air de l'Ukraine",
@@ -101,7 +137,7 @@
     {
      "date": "2026-12-05",
      "heure": "21:51",
-     "texte": "EN DIRECT, guerre en Ukraine : les dernières informations",
+     "texte": "Les informations sur la guerre en Ukraine, du 29 novembre au 5 décembre.",
      "origine": "titre",
      "sources": [
       {
@@ -119,42 +155,6 @@
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-une-frappe-russe-pres-d-un-sapin-de-noel-fait-cinq-blesses-a-zaporijjia_8316492.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "18:28",
-     "texte": "Guerre en Ukraine : L’Europe accuse la Russie de crimes de guerre, une trêve localisée autour d’une centrale nucléaire",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4268074-20261205-guerre-ukraine-europe-accuse-russie-crimes-guerre-treve-localisee-autour-centrale-nucleaire?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "17:52",
-     "texte": "Un drone russe s'écrase au pied d'un sapin de Noël à Zaporijjia en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-russe-s-ecrase-au-pied-d-un-sapin-de-noel-a-zaporijjia-en-ukraine_8316450.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "17:41",
-     "texte": "Des frappes russes font au moins douze morts en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/europe/des-frappes-russes-font-au-moins-douze-morts-en-ukraine-20261205_7QSI4MPXRNHVDL3YDKXQNWTTF4/"
       }
      ]
     }
@@ -229,6 +229,30 @@
    "depeches": [
     {
      "date": "2026-12-06",
+     "heure": "13:07",
+     "texte": "Forum de Doha: «Ni guerre ni paix» dans le détroit d'Ormuz",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261206-forum-de-doha-ni-guerre-ni-paix-dans-le-d%C3%A9troit-d-ormuz"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "07:41",
+     "texte": "Taraneh, Sevda, Najmeh… de plus en plus d'Iraniennes condamnées à mort pour motifs politiques",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261206-taraneh-sevda-najmeh-plus-plus-iraniennes-condamn%C3%A9es-mort-pour-motifs-politiques"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
      "heure": "03:45",
      "texte": "Guerre au Moyen-Orient : cinq pétroliers touchés près d’Ormuz, les Houthis menacent Riyad… Les dernières infos",
      "origine": "titre",
@@ -272,30 +296,6 @@
       {
        "nom": "Ouest-France",
        "url": "https://www.ouest-france.fr/monde/iran/un-petrolier-en-feu-au-sud-du-detroit-dormuz-apres-une-attaque-plusieurs-blesses-parmi-les-membres-de-lequipage-ec2d2402-f086-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "08:05",
-     "texte": "Un avion de chasse américain F16 se crashe près de l’Iran, le pilote secouru",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/un-avion-de-chasse-americain-f16-se-crashe-pres-de-liran-le-pilote-secouru-20261205_47LQBSCFVFA5LPYYPKWXINYX3Y/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "08:00",
-     "texte": "L’armée iranienne affirme que le crash du F-16 américain, dont le pilote a été secouru, a été causé par le tir d’un « autre avion de chasse américain »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/05/l-armee-iranienne-affirme-que-le-crash-du-f-16-americain-dont-le-pilote-a-ete-secouru-a-ete-cause-par-un-tir-d-un-autre-avion-de-chasse-americain_6818365_3211.html"
       }
      ]
     }
@@ -365,50 +365,74 @@
    ],
    "depeches": [
     {
-     "date": "2026-12-05",
-     "heure": "12:00",
-     "texte": "Reportage à Gaza : les déplacés du conflit à la merci de la pluie",
+     "date": "2026-12-06",
+     "heure": "11:56",
+     "texte": "Gaza : Un chef militaire du Hamas et cinq personnes tués, dont deux enfants, par une frappe israélienne",
      "origine": "titre",
      "sources": [
       {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159955"
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4268132-20261206-gaza-chef-militaire-hamas-cinq-personnes-tues-frappe-israelienne?at_medium=display&at_campaign=149"
       }
      ]
     },
     {
-     "date": "2026-12-04",
-     "heure": "12:00",
-     "texte": "Gaza : les cas de méningite quadruplent, les nourrissons en première ligne",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159952"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "heure": "04:25",
-     "texte": "«On a de l’espoir parce qu’on n’a pas le choix» : de Gaza à Rennes, les retrouvailles incomplètes de la famille Al-Belbeisi",
+     "date": "2026-12-06",
+     "heure": "10:34",
+     "texte": "Israël annonce avoir tué, entre autres, Nafaz Sabih, le chef militaire du Hamas",
      "origine": "titre",
      "sources": [
       {
        "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/on-a-de-lespoir-parce-quon-na-pas-le-choix-de-gaza-a-rennes-les-retrouvailles-incompletes-de-la-famille-al-belbeisi-20261204_5DYEJSRZJ5CMTLWP4JWGDACI7Y/"
+       "url": "https://www.liberation.fr/international/moyen-orient/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-20261206_ZVGNTIXDZ5HZHDDIWK4JADLUPY/"
       }
      ]
     },
     {
-     "date": "2026-12-03",
-     "heure": "16:24",
-     "texte": "«L’enseignement est devenu un luxe» : à Gaza, les frappes israéliennes mettent à l’arrêt le système scolaire",
+     "date": "2026-12-06",
+     "heure": "07:32",
+     "texte": "Gaza : un bombardement israélien tue cinq Palestiniens et Nafiz Sobahe, chef militaire du Hamas",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/lenseignement-est-devenu-un-luxe-a-gaza-les-frappes-israeliennes-mettent-a-larret-le-systeme-scolaire-20261203_X6Y3MYEZMVGE3AVNM2ZDDD5TOU/"
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/06/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-a-gaza_6818789_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "06:33",
+     "texte": "Israël annonce avoir tué le chef militaire du Hamas dans la bande de Gaza",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/palestine/gaza/israel-annonce-avoir-tue-le-chef-militaire-du-hamas-a-gaza_8316819.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "06:21",
+     "texte": "Israël annonce avoir tué le chef militaire du Hamas à Gaza",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261206-isra%C3%ABl-annonce-avoir-tu%C3%A9-le-chef-militaire-du-hamas-%C3%A0-gaza"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "06:14",
+     "texte": "En direct : Israël annonce avoir tué le chef militaire du Hamas dans une frappe à Gaza",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261206-en-direct-israel-annonce-avoir-tue-chef-militaire-hamas-dans-frappe-gaza-guerre"
       }
      ]
     }
@@ -482,6 +506,54 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-06",
+     "heure": "13:03",
+     "texte": "Le président libanais avertit des conséquences d’une escalade des tensions après les manifestations du Hezbollah",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4268141-20261206-president-libanais-avertit-consequences-escalade-tensions-apres-manifestations-hezbollah?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "12:36",
+     "texte": "« Le temps de l’Avent est un peu étrange cette année » : journal de bord d’un prêtre dans un Liban en guerre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/religion/le-temps-de-l-avent-est-un-peu-etrange-cette-annee-journal-de-bord-dun-pretre-dans-un-liban-en-guerre-20261206"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "11:08",
+     "texte": "Liban : le Hezbollah assure qu'il continuera à manifester contre les autorités",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-liban-le-hezbollah-assure-qu-il-continuera-%C3%A0-manifester-contre-les-autorit%C3%A9s"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "08:33",
+     "texte": "Liban : pourquoi une mère ne peut toujours pas donner sa nationalité à ses enfants",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261206-liban-pourquoi-une-m%C3%A8re-ne-peut-toujours-pas-donner-sa-nationalit%C3%A9-%C3%A0-ses-enfants"
+      }
+     ]
+    },
+    {
      "date": "2026-12-05",
      "heure": "17:51",
      "texte": "Liban: le chef du Hezbollah hausse le ton contre le gouvernement et appelle à «un combat pour l'existence»",
@@ -502,30 +574,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/05/au-liban-le-hezbollah-mobilise-ses-partisans-et-durcit-le-ton-contre-les-autorites_6818571_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "08:02",
-     "texte": "«Nous devons protéger notre récit»: au Liban, le combat pour sauver les archives des destructions israéliennes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261205-nous-devons-prot%C3%A9ger-notre-r%C3%A9cit-au-liban-le-combat-pour-sauver-les-archives-des-destructions-isra%C3%A9liennes"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "heure": "13:00",
-     "texte": "Liban : pourquoi le départ de la Finul provoque de vives inquiétudes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/liban-pourquoi-le-depart-de-la-finul-provoque-de-vives-inquietudes-20261204"
       }
      ]
     }
@@ -593,6 +641,18 @@
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-06",
+     "heure": "06:00",
+     "texte": "« Le Yémen est une affaire de famille pour la dynastie saoudienne »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/un-si-proche-orient/article/2026/12/06/le-yemen-est-une-affaire-de-famille-pour-la-dynastie-saoudienne_6818783_6116995.html"
+      }
+     ]
+    },
     {
      "date": "2026-12-06",
      "heure": "03:45",
@@ -899,6 +959,54 @@
    "depeches": [
     {
      "date": "2026-12-06",
+     "heure": "12:06",
+     "texte": "RDC: l'escalade de la violence rend «presque impossible» la lutte contre Ebola, dit l’OMS",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261206-rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola-dit-l-oms"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "11:57",
+     "texte": "En République démocratique du Congo, l’escalade de la violence rend « presque impossible » la lutte contre Ebola",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sante/virus-ebola/en-republique-democratique-du-congo-lescalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola-4d7629de-f163-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "11:39",
+     "texte": "En RDC, l’OMS alerte sur l’impossibilité de contenir Ebola face à l’intensification des violences armées",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/06/en-rdc-l-oms-alerte-sur-l-impossibilite-de-contenir-ebola-face-a-l-intensification-des-violences-armees_6818805_3212.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "10:42",
+     "texte": "L'escalade de la violence en RDC rend \"presque impossible\" la lutte contre Ebola, selon l'OMS",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-escalade-de-la-violence-en-rdc-rend-presque-impossible-la-lutte-contre-ebola-selon-l-oms_8316981.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
      "heure": "03:48",
      "texte": "RDC: le chef de l'État procède à une réorganisation du haut commandement des FARDC",
      "origine": "titre",
@@ -918,18 +1026,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261205-un-an-apr%C3%A8s-l-accord-de-paix-entre-le-rwanda-et-la-rdc-les-combats-se-poursuivent-dans-l-est"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "10:56",
-     "texte": "RD Congo - Rwanda : un an après, que reste-t-il de l'accord de paix ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-rd-congo-rwanda-un-an-apr%C3%A8s-que-reste-t-il-de-l-accord-de-paix"
       }
      ]
     }
@@ -1629,6 +1725,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-06",
+     "heure": "11:41",
+     "texte": "Estonie : l'Otan s'entraîne à faire face à une éventuelle guerre avec la Russie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-estonie-l-otan-s-entra%C3%AEne-%C3%A0-faire-face-%C3%A0-une-%C3%A9ventuelle-guerre-avec-la-russie"
+      }
+     ]
+    },
+    {
      "date": "2026-12-05",
      "heure": "17:28",
      "texte": "Menace russe : la France participe à des exercices militaires en Estonie sous mandat de l'Otan",
@@ -1955,7 +2063,32 @@
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-06",
+     "heure": "12:25",
+     "texte": "Venezuela : le convoi de l'opposante Machado caillassé, Rodriguez appelle au calme",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-venezuela-le-convoi-de-l-opposante-machado-caillass%C3%A9-rodriguez-appelle-au-calme"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "05:20",
+     "texte": "Venezuela : le convoi de l’opposante Maria Corina Machado, qui prône des élections libres, caillassé",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/06/venezuela-le-convoi-de-l-opposante-maria-corina-machado-qui-prone-des-elections-libres-caillasse_6818778_3210.html"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "sommet-shenzhen",
