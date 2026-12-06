@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere": "2026-12-06T13:37:56+00:00",
-  "verification": "2026-12-06T13:37:56+00:00",
+  "genere": "2026-12-06T21:55:55+00:00",
+  "verification": "2026-12-06T21:55:55+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,73 +88,73 @@
    "depeches": [
     {
      "date": "2026-12-06",
-     "heure": "09:42",
-     "texte": "EN DIRECT, guerre en Ukraine : « L’armée ukrainienne figure désormais sans aucun doute parmi les meilleures du monde », affirme Volodymyr Zelensky",
+     "heure": "21:30",
+     "texte": "Guerre en Ukraine : le soutien de la France à Kiev fait débat à l'approche de la présidentielle",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-les-succes-russes-n-existent-que-dans-les-rapports-qui-se-trouvent-sur-le-bureau-de-poutine-declare-volodymyr-zelensky_6818765_3210.html"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-le-soutien-de-la-france-a-kiev-fait-debat-a-l-approche-de-la-presidentielle_8317512.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
      "date": "2026-12-06",
-     "heure": "08:06",
-     "texte": "Ukraine: aucun répit pour les civils, les attaques russes se succèdent",
+     "heure": "19:10",
+     "texte": "EN DIRECT, guerre en Ukraine : le front est « stabilisé », il n’y a donc pas de raisons de faire des « concessions » à la Russie, selon le chef de l’armée ukrainienne",
      "origine": "titre",
      "sources": [
       {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/europe/20261206-ukraine-aucun-r%C3%A9pit-pour-les-civils-ukrainiens-les-attaques-russes-se-succ%C3%A8dent"
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-le-front-est-stabilise-il-n-y-a-donc-pas-de-raisons-de-faire-des-concessions-a-la-russie-selon-le-chef-de-l-armee-ukrainienne_6818765_3210.html"
       }
      ]
     },
     {
      "date": "2026-12-06",
-     "heure": "06:19",
-     "texte": "Soutien à l'Ukraine, union des droites, politique migratoire... Marine Le Pen chez Giorgia Meloni, pour tenter de minimiser leurs divergences",
+     "heure": "18:52",
+     "texte": "En Ukraine, le front \"stabilisé\", pas de raisons de faire de \"concessions\" à la Russie, selon le chef de l'armée",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/politique/front-national/soutien-a-l-ukraine-union-des-droites-politique-migratoire-marine-le-pen-chez-giorgia-meloni-pour-tenter-de-minimiser-leurs-divergences_8316525.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-front-stabilise-pas-de-raisons-de-faire-de-concessions-a-la-russie-selon-le-chef-de-l-armee_8317440.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-05",
-     "heure": "23:00",
-     "texte": "L'impossible défense sol-air de l'Ukraine",
+     "date": "2026-12-06",
+     "heure": "17:37",
+     "texte": "Guerre en Ukraine : Zelensky en visite au Royaume-Uni, Kiev réclame plus de pression américaine sur Poutine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4268160-20261206-guerre-ukraine-zelensky-visite-royaume-uni-kiev-reclame-plus-pression-americaine-poutine?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "16:35",
+     "texte": "États-Unis: à rebours de Trump, le directeur de la CIA affirme que la Russie n'est pas près de mettre fin à la guerre en Ukraine",
      "origine": "titre",
      "sources": [
       {
        "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/lignes-de-d%C3%A9fense/20261205-l-impossible-d%C3%A9fense-sol-air-de-l-ukraine"
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261206-%C3%A9tats-unis-%C3%A0-rebours-de-trump-le-directeur-de-la-cia-affirme-que-la-russie-n-est-pas-pr%C3%A8s-de-mettre-fin-%C3%A0-la-guerre-en-ukraine"
       }
      ]
     },
     {
-     "date": "2026-12-05",
-     "heure": "21:51",
-     "texte": "Les informations sur la guerre en Ukraine, du 29 novembre au 5 décembre.",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "19:09",
-     "texte": "En Ukraine, une frappe russe près d'un sapin de Noël fait cinq blessés à Zaporijjia",
+     "date": "2026-12-06",
+     "heure": "16:20",
+     "texte": "La Méditerranée, nouveau front pour la guerre en Ukraine ?",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-une-frappe-russe-pres-d-un-sapin-de-noel-fait-cinq-blesses-a-zaporijjia_8316492.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/la-mediterranee-nouveau-front-pour-la-guerre-en-ukraine_8272832.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -229,6 +229,54 @@
    "depeches": [
     {
      "date": "2026-12-06",
+     "heure": "21:36",
+     "texte": "Guerre au Moyen-Orient : le F-16 tombé près de l’Iran a été « incorrectement ciblé » par un autre avion américain, annonce l’armée",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/proche-orient/guerre-au-moyen-orient-lavion-f-16-tombe-pres-de-liran-a-ete-incorrectement-cible-par-un-autre-avion-americain-annonce-larmee-440334a6-f1b2-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "17:05",
+     "texte": "« Je n’ai rien à me reprocher, à part dire la vérité » : Sepideh Gholian, la militante iranienne qui refuse le silence",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/je-n-ai-rien-a-me-reprocher-a-part-dire-la-verite-sepideh-gholian-la-militante-iranienne-qui-refuse-le-silence-20261204"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "15:14",
+     "texte": "Les femmes iraniennes peuvent désormais obtenir le permis moto",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4268150-20261206-femmes-iraniennes-peuvent-desormais-obtenir-permis-moto?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "14:04",
+     "texte": "En Iran, les femmes peuvent désormais obtenir le permis moto",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/en-iran-les-femmes-peuvent-desormais-obtenir-le-permis-moto-20261206_7ADAXI2A2VCU5KAVOXYEXJQUH4/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
      "heure": "13:07",
      "texte": "Forum de Doha: «Ni guerre ni paix» dans le détroit d'Ormuz",
      "origine": "titre",
@@ -248,54 +296,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/moyen-orient/20261206-taraneh-sevda-najmeh-plus-plus-iraniennes-condamn%C3%A9es-mort-pour-motifs-politiques"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "03:45",
-     "texte": "Guerre au Moyen-Orient : cinq pétroliers touchés près d’Ormuz, les Houthis menacent Riyad… Les dernières infos",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-cinq-petroliers-touches-pres-dormuz-les-houthis-menacent-riyad-les-dernieres-infos-95afd80a-f120-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "16:32",
-     "texte": "Un pilote américain de F-16 secouru après un crash près de l'Iran",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-un-pilote-am%C3%A9ricain-de-f-16-secouru-apr%C3%A8s-un-crash-pr%C3%A8s-de-l-iran"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "16:30",
-     "texte": "Le pilote du F-16 américain tombé près de l'Iran est sain et sauf, dit l'armée l'US",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-le-pilote-du-f-16-am%C3%A9ricain-tomb%C3%A9-pr%C3%A8s-de-l-iran-est-sain-et-sauf-dit-l-arm%C3%A9e-l-us"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "10:13",
-     "texte": "Trois pétroliers attaqués au sud du détroit d’Ormuz, plusieurs blessés parmi les membres de l’équipage",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/iran/un-petrolier-en-feu-au-sud-du-detroit-dormuz-apres-une-attaque-plusieurs-blesses-parmi-les-membres-de-lequipage-ec2d2402-f086-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -366,6 +366,18 @@
    "depeches": [
     {
      "date": "2026-12-06",
+     "heure": "14:37",
+     "texte": "Le chef de la branche armée du Hamas tué dans une frappe israélienne à Gaza",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-le-chef-de-la-branche-arm%C3%A9e-du-hamas-tu%C3%A9-dans-une-frappe-isra%C3%A9lienne-%C3%A0-gaza"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
      "heure": "11:56",
      "texte": "Gaza : Un chef militaire du Hamas et cinq personnes tués, dont deux enfants, par une frappe israélienne",
      "origine": "titre",
@@ -421,18 +433,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/moyen-orient/20261206-isra%C3%ABl-annonce-avoir-tu%C3%A9-le-chef-militaire-du-hamas-%C3%A0-gaza"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "06:14",
-     "texte": "En direct : Israël annonce avoir tué le chef militaire du Hamas dans une frappe à Gaza",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261206-en-direct-israel-annonce-avoir-tue-chef-militaire-hamas-dans-frappe-gaza-guerre"
       }
      ]
     }
@@ -507,8 +507,44 @@
    "depeches": [
     {
      "date": "2026-12-06",
+     "heure": "21:27",
+     "texte": "Liban : Des partisans du Hezbollah manifestent en bloquant la route de l’aéroport de Beyrouth",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4268179-20261206-liban-partisans-hezbollah-manifestent-bloquant-route-aeroport-beyrouth?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "19:01",
+     "texte": "Liban: nouveaux affrontements avec le Hezbollah, le président dénonce une atteinte «à la sécurité de l’État»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261206-liban-nouveaux-affrontements-avec-le-hezbollah-le-pr%C3%A9sident-d%C3%A9nonce-une-atteinte-%C3%A0-la-s%C3%A9curit%C3%A9-de-l-%C3%A9tat"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "15:14",
+     "texte": "Planqués au Liban, des anciens caciques du régime Assad craignent d’être débusqués",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/planques-au-liban-des-anciens-caciques-du-regime-assad-craignent-detre-debusques-20261206_VXWYNLRLSBBVXEQQSRXODI4Z6M/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
      "heure": "13:03",
-     "texte": "Le président libanais avertit des conséquences d’une escalade des tensions après les manifestations du Hezbollah",
+     "texte": "Liban : Le président avertit des conséquences d’une escalade des tensions après les manifestations du Hezbollah",
      "origine": "titre",
      "sources": [
       {
@@ -538,42 +574,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-liban-le-hezbollah-assure-qu-il-continuera-%C3%A0-manifester-contre-les-autorit%C3%A9s"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "08:33",
-     "texte": "Liban : pourquoi une mère ne peut toujours pas donner sa nationalité à ses enfants",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261206-liban-pourquoi-une-m%C3%A8re-ne-peut-toujours-pas-donner-sa-nationalit%C3%A9-%C3%A0-ses-enfants"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "17:51",
-     "texte": "Liban: le chef du Hezbollah hausse le ton contre le gouvernement et appelle à «un combat pour l'existence»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261205-liban-le-chef-du-hezbollah-hausse-le-ton-contre-le-gouvernement-et-appelle-%C3%A0-un-combat-pour-l-existence"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "15:30",
-     "texte": "Au Liban, le Hezbollah mobilise ses partisans et durcit le ton contre les autorités",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/05/au-liban-le-hezbollah-mobilise-ses-partisans-et-durcit-le-ton-contre-les-autorites_6818571_3210.html"
       }
      ]
     }
@@ -643,6 +643,42 @@
    "depeches": [
     {
      "date": "2026-12-06",
+     "heure": "18:25",
+     "texte": "En Arabie saoudite, l’emblématique tour Al-Faisaliah de Riyad endommagée par une attaque de drone houthie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/moyen-orient/en-arabie-saoudite-l-emblematique-tour-al-faisaliah-de-riyad-endommagee-par-une-attaque-de-drone-houthie_8317431.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "16:49",
+     "texte": "A Riyad, l’emblématique tour Al-Faisaliah touchée par un projectile après avoir été visée par les houthistes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/06/a-riyad-l-emblematique-tour-al-faisaliah-visee-par-les-houthistes-et-touchee-par-un-missile_6818840_6325529.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "15:57",
+     "texte": "Arabie saoudite: au lendemain d'une alerte des Houthis, l’iconique tour Al Faisaliah à Riyad touchée par un projectile",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261206-arabie-saoudite-au-lendemain-d-une-alerte-des-houthis-l-iconique-tour-al-faisaliah-de-riyad-touch%C3%A9e-par-un-projectile"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
      "heure": "06:00",
      "texte": "« Le Yémen est une affaire de famille pour la dynastie saoudienne »",
      "origine": "titre",
@@ -674,30 +710,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/05/les-houthistes-du-yemen-menacent-de-frapper-la-tour-al-faisaliah-et-le-siege-d-aramco-a-riyad_6818572_6325529.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "15:43",
-     "texte": "Menacés, les Houthis du Yémen laissent craindre des frappes sur un gratte-ciel à Riyad et le QG d’Aramco",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/yemen/4268061-20261205-menaces-houthis-yemen-laissent-craindre-frappes-gratte-ciel-riyad-qg-aramco?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "heure": "12:00",
-     "texte": "Yémen : un premier convoi humanitaire de l’ONU se dirige vers Taëz encerclée",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159960"
       }
      ]
     }
@@ -959,6 +971,18 @@
    "depeches": [
     {
      "date": "2026-12-06",
+     "heure": "17:56",
+     "texte": "L'escalade de la violence en RDC rend \"presque impossible\" la lutte contre Ebola, selon l'OMS",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-escalade-de-la-violence-en-rdc-rend-presque-impossible-la-lutte-contre-ebola-selon-l-oms_8316981.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
      "heure": "12:06",
      "texte": "RDC: l'escalade de la violence rend «presque impossible» la lutte contre Ebola, dit l’OMS",
      "origine": "titre",
@@ -990,18 +1014,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/afrique/article/2026/12/06/en-rdc-l-oms-alerte-sur-l-impossibilite-de-contenir-ebola-face-a-l-intensification-des-violences-armees_6818805_3212.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "10:42",
-     "texte": "L'escalade de la violence en RDC rend \"presque impossible\" la lutte contre Ebola, selon l'OMS",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-escalade-de-la-violence-en-rdc-rend-presque-impossible-la-lutte-contre-ebola-selon-l-oms_8316981.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
@@ -1404,7 +1416,20 @@
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-06",
+     "heure": "20:31",
+     "texte": "\"C'est notre président maintenant\" : en Haïti, Nayib Bukele acclamé par les habitants de Port-au-Prince après l'envoi de soldats salvadoriens face aux gangs",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/c-est-notre-president-maintenant-en-haiti-nayib-bukele-acclame-par-les-habitants-de-port-au-prince-apres-l-envoi-de-soldats-salvadoriens-face-aux-gangs_8317491.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "mexique",
@@ -1636,6 +1661,18 @@
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-06",
+     "heure": "16:55",
+     "texte": "Ce que l'on sait des accusations contre la journaliste Anne-Isabelle Tollet, soupçonnée d'avoir inventé sa participation à un marathon en Corée du Nord",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/coree-du-nord/ce-que-l-on-sait-des-accusations-contre-la-journaliste-anne-isabelle-tollet-soupconnee-d-avoir-invente-sa-participation-a-un-marathon-en-coree-du-nord_8316963.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
     {
      "date": "2026-12-05",
      "heure": "14:03",
@@ -1899,6 +1936,42 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-06",
+     "heure": "17:25",
+     "texte": "« Je ne reconnais plus mon quartier, ni mon pays » : en Syrie, la paix n’arrête pas le départ des chrétiens",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/religion/je-ne-reconnais-plus-mon-quartier-ni-mon-pays-en-syrie-la-paix-n-arrete-pas-le-depart-des-chretiens-20261206"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "14:36",
+     "texte": "Syrie : deux ans après la chute de Bachar al-Assad, la quête des disparus continue",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-syrie-deux-ans-apr%C3%A8s-la-chute-de-bachar-al-assad-la-qu%C3%AAte-des-disparus-continue"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "13:58",
+     "texte": "TEMOIGNAGE. \"Je suis triste pour mon pays\" : deux ans après la chute de Bachar Al-Assad en Syrie, les Alaouites toujours marqués par les massacres de mars 2025",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/syrie/reportage-je-suis-triste-pour-mon-pays-deux-ans-apres-la-chute-de-bachar-al-assad-en-syrie-les-alaouites-toujours-marques-par-les-massacres-de-mars-2025_8316837.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
      "date": "2026-12-04",
      "heure": "20:26",
      "texte": "Guerre au Moyen-Orient : six morts en Syrie… Le bilan du vendredi 4 décembre",
@@ -2064,6 +2137,18 @@
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-06",
+     "heure": "15:05",
+     "texte": "Venezuela : la Vierge de Coromoto, sainte patronne de la nation, au cœur des tensions politiques",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/venezuela-la-vierge-de-coromoto-sainte-patronne-de-la-nation-au-cour-des-tensions-politiques-20261206"
+      }
+     ]
+    },
     {
      "date": "2026-12-06",
      "heure": "12:25",
