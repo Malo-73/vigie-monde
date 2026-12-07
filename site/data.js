@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-07T03:34:17+00:00",
-  "verification": "2026-12-07T03:34:17+00:00",
+  "genere": "2026-12-07T15:34:34+00:00",
+  "verification": "2026-12-07T15:34:34+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -87,74 +87,74 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
-     "date": "2026-12-06",
-     "heure": "21:30",
-     "texte": "Guerre en Ukraine : le soutien de la France à Kiev fait débat à l'approche de la présidentielle",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-le-soutien-de-la-france-a-kiev-fait-debat-a-l-approche-de-la-presidentielle_8317512.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "19:10",
-     "texte": "EN DIRECT, guerre en Ukraine : le front est « stabilisé », il n’y a donc pas de raisons de faire des « concessions » à la Russie, selon le chef de l’armée ukrainienne",
+     "date": "2026-12-07",
+     "heure": "14:51",
+     "texte": "« Bloqué dans le noir, tu ne sais jamais ce qu’il y a en face de toi » : en Ukraine, dans la région de Kharkiv, la bataille souterraine",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-le-front-est-stabilise-il-n-y-a-donc-pas-de-raisons-de-faire-des-concessions-a-la-russie-selon-le-chef-de-l-armee-ukrainienne_6818765_3210.html"
+       "url": "https://www.lemonde.fr/international/article/2026/12/07/bloque-dans-le-noir-tu-ne-sais-jamais-ce-qu-il-y-a-en-face-de-toi-en-ukraine-dans-la-region-de-kharkiv-la-bataille-souterraine_6819126_3210.html"
       }
      ]
     },
     {
-     "date": "2026-12-06",
-     "heure": "18:52",
-     "texte": "En Ukraine, le front \"stabilisé\", pas de raisons de faire de \"concessions\" à la Russie, selon le chef de l'armée",
+     "date": "2026-12-07",
+     "heure": "14:13",
+     "texte": "Ukraine, Gaza : pourquoi Léon XIV dit que ces guerres nous concernent",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/religion/ukraine-gaza-pourquoi-leon-xiv-dit-que-ces-guerres-nous-concernent-20261207"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "14:11",
+     "texte": "Guerre en Ukraine : au Zimbabwe, les recrutements de la Russie inquiètent le gouvernement",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/afrique/guerre-en-ukraine-au-zimbabwe-les-recrutements-de-la-russie-inquietent-le-gouvernement-20261207_A6IFVBIRZFAILOT6TD3KGQXVLM/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "13:46",
+     "texte": "Guerre en Ukraine : le front « stabilisé » ; Volodymyr Zelensky tance Donald Trump",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1748-point-conflit-ukrainien-poutine-aujourdhui-20261207"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "11:59",
+     "texte": "Guerre en Ukraine : \"La position de la Russie n'a jamais été aussi faible depuis des années\", affirme Volodymyr Zelensky",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-front-stabilise-pas-de-raisons-de-faire-de-concessions-a-la-russie-selon-le-chef-de-l-armee_8317440.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-la-position-de-la-russie-n-a-jamais-ete-aussi-faible-depuis-des-annees-affirme-volodymyr-zelensky_8318256.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-06",
-     "heure": "17:37",
-     "texte": "Guerre en Ukraine : Zelensky en visite au Royaume-Uni, Kiev réclame plus de pression américaine sur Poutine",
+     "date": "2026-12-07",
+     "heure": "11:58",
+     "texte": "EN DIRECT, guerre en Ukraine : le Royaume-Uni annonce une nouvelle livraison de missiles Storm Shadow à l’Ukraine",
      "origine": "titre",
      "sources": [
       {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4268160-20261206-guerre-ukraine-zelensky-visite-royaume-uni-kiev-reclame-plus-pression-americaine-poutine?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "16:35",
-     "texte": "États-Unis: à rebours de Trump, le directeur de la CIA affirme que la Russie n'est pas près de mettre fin à la guerre en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261206-%C3%A9tats-unis-%C3%A0-rebours-de-trump-le-directeur-de-la-cia-affirme-que-la-russie-n-est-pas-pr%C3%A8s-de-mettre-fin-%C3%A0-la-guerre-en-ukraine"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "16:20",
-     "texte": "La Méditerranée, nouveau front pour la guerre en Ukraine ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/la-mediterranee-nouveau-front-pour-la-guerre-en-ukraine_8272832.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-a-londres-volodymyr-zelensky-appelle-la-communaute-internationale-a-accentuer-la-pression-sur-moscou_6818765_3210.html"
       }
      ]
     }
@@ -229,6 +229,54 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-07",
+     "heure": "14:27",
+     "texte": "Au Qatar, l’Iran affiche son assurance malgré les menaces d’une nouvelle guerre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/07/au-qatar-l-iran-affiche-son-assurance-malgre-les-menaces-d-une-nouvelle-guerre_6819122_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "14:09",
+     "texte": "Yémen : les houthistes accusent l’Arabie saoudite de nouvelles frappes, au lendemain d’une attaque du mouvement pro-iranien sur Riyad",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/07/yemen-les-houthistes-accuse-l-arabie-saoudite-de-nouvelles-frappes-au-lendemain-d-une-attaque-du-mouvement-pro-iranien-sur-riyad_6819120_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "10:45",
+     "texte": "Israël : Gadi Eisenkot soutiendrait des frappes israélo-américaines contre l’Iran, assure son parti",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/07/israel-gadi-eisenkot-soutiendrait-des-frappes-israelo-americaines-contre-l-iran-assure-son-parti_6819101_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "08:33",
+     "texte": "Le F-16 qui s’est crashé près de l’Iran semble avoir été ciblé par erreur par un autre avion américain, admet l’armée",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/un-avion-de-chasse-americain-f16-se-crashe-pres-de-liran-le-pilote-secouru-20261205_47LQBSCFVFA5LPYYPKWXINYX3Y/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
      "heure": "00:33",
      "texte": "Forum de Doha: fin d'un weekend de débats marqués par l'impossible médiation entre l'Iran et les États-Unis",
      "origine": "titre",
@@ -248,54 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/06/crash-d-un-f-16-pres-de-l-iran-l-avion-de-chasse-a-ete-cible-par-erreur-par-un-autre-appareil-americain_6818893_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "21:36",
-     "texte": "Guerre au Moyen-Orient : le F-16 tombé près de l’Iran a été « incorrectement ciblé » par un autre avion américain, annonce l’armée",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/proche-orient/guerre-au-moyen-orient-lavion-f-16-tombe-pres-de-liran-a-ete-incorrectement-cible-par-un-autre-avion-americain-annonce-larmee-440334a6-f1b2-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "17:05",
-     "texte": "« Je n’ai rien à me reprocher, à part dire la vérité » : Sepideh Gholian, la militante iranienne qui refuse le silence",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/je-n-ai-rien-a-me-reprocher-a-part-dire-la-verite-sepideh-gholian-la-militante-iranienne-qui-refuse-le-silence-20261204"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "15:14",
-     "texte": "Les femmes iraniennes peuvent désormais obtenir le permis moto",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4268150-20261206-femmes-iraniennes-peuvent-desormais-obtenir-permis-moto?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "14:04",
-     "texte": "En Iran, les femmes peuvent désormais obtenir le permis moto",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/en-iran-les-femmes-peuvent-desormais-obtenir-le-permis-moto-20261206_7ADAXI2A2VCU5KAVOXYEXJQUH4/"
       }
      ]
     }
@@ -366,6 +366,54 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-07",
+     "heure": "14:13",
+     "texte": "Ukraine, Gaza : pourquoi Léon XIV dit que ces guerres nous concernent",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/religion/ukraine-gaza-pourquoi-leon-xiv-dit-que-ces-guerres-nous-concernent-20261207"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "10:56",
+     "texte": "« Naza », le documentaire sur les méthodes de l’armée israélienne à Gaza, mis en ligne gratuitement",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/culture/naza-le-documentaire-sur-les-methodes-de-l-armee-israelienne-a-gaza-mis-en-ligne-gratuitement-20261207"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "10:55",
+     "texte": "Plaidoyer accablant contre la guerre à Gaza, le documentaire israélien \"Naza\" enfin disponible",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261207-plaidoyer-accablant-contre-guerre-gaza-documentaire-israel-naza-enfin-disponible"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "08:25",
+     "texte": "Le documentaire « Naza » sur les frappes israéliennes à Gaza disponible en streaming gratuit",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/07/le-documentaire-naza-sur-les-frappes-israeliennes-a-gaza-disponible-en-streaming-gratuit_6819085_6325529.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
      "heure": "00:28",
      "texte": "Gaza : le documentaire israélien « NAZA », controversé en Israël, disponible gratuitement en ligne",
      "origine": "titre",
@@ -385,54 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-le-chef-de-la-branche-arm%C3%A9e-du-hamas-tu%C3%A9-dans-une-frappe-isra%C3%A9lienne-%C3%A0-gaza"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "11:56",
-     "texte": "Gaza : Un chef militaire du Hamas et cinq personnes tués, dont deux enfants, par une frappe israélienne",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4268132-20261206-gaza-chef-militaire-hamas-cinq-personnes-tues-frappe-israelienne?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "10:34",
-     "texte": "Israël annonce avoir tué, entre autres, Nafaz Sabih, le chef militaire du Hamas",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-20261206_ZVGNTIXDZ5HZHDDIWK4JADLUPY/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "07:32",
-     "texte": "Gaza : un bombardement israélien tue cinq Palestiniens et Nafiz Sobahe, chef militaire du Hamas",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/06/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-a-gaza_6818789_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "06:33",
-     "texte": "Israël annonce avoir tué le chef militaire du Hamas dans la bande de Gaza",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/palestine/gaza/israel-annonce-avoir-tue-le-chef-militaire-du-hamas-a-gaza_8316819.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -506,6 +506,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-07",
+     "heure": "10:34",
+     "texte": "Au Liban, les manifestations pro-Hezbollah se poursuivent sur fond de tensions",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-au-liban-les-manifestations-pro-hezbollah-se-poursuivent-sur-fond-de-tensions"
+      }
+     ]
+    },
+    {
      "date": "2026-12-06",
      "heure": "23:19",
      "texte": "Au Liban, des partisans du Hezbollah bloquent l’accès à l’aéroport international lors d’une nouvelle journée de mobilisation",
@@ -562,18 +574,6 @@ window.VIGIE_DATA={
       {
        "nom": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/4268141-20261206-president-libanais-avertit-consequences-escalade-tensions-apres-manifestations-hezbollah?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "12:36",
-     "texte": "« Le temps de l’Avent est un peu étrange cette année » : journal de bord d’un prêtre dans un Liban en guerre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/religion/le-temps-de-l-avent-est-un-peu-etrange-cette-annee-journal-de-bord-dun-pretre-dans-un-liban-en-guerre-20261206"
       }
      ]
     }
@@ -642,6 +642,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-07",
+     "heure": "14:09",
+     "texte": "Yémen : les houthistes accusent l’Arabie saoudite de nouvelles frappes, au lendemain d’une attaque du mouvement pro-iranien sur Riyad",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/07/yemen-les-houthistes-accuse-l-arabie-saoudite-de-nouvelles-frappes-au-lendemain-d-une-attaque-du-mouvement-pro-iranien-sur-riyad_6819120_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "07:45",
+     "texte": "Arabie Saoudite : une tour emblématique de Riyad endommagée par une attaque des Houthis",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/arabie-saoudite-une-tour-emblematique-de-riyad-endommagee-par-une-attaque-des-houthis-20261207_BP4M3HLI5ZD67A6FM5HYP7CXBY/"
+      }
+     ]
+    },
+    {
      "date": "2026-12-06",
      "heure": "18:25",
      "texte": "En Arabie saoudite, l’emblématique tour Al-Faisaliah de Riyad endommagée par une attaque de drone houthie",
@@ -686,30 +710,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/un-si-proche-orient/article/2026/12/06/le-yemen-est-une-affaire-de-famille-pour-la-dynastie-saoudienne_6818783_6116995.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "03:45",
-     "texte": "Guerre au Moyen-Orient : cinq pétroliers touchés près d’Ormuz, les Houthis menacent Riyad… Les dernières infos",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-cinq-petroliers-touches-pres-dormuz-les-houthis-menacent-riyad-les-dernieres-infos-95afd80a-f120-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "15:55",
-     "texte": "Les houthistes du Yémen menacent de frapper la tour Al-Faisaliah et le siège d’Aramco à Riyad",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/05/les-houthistes-du-yemen-menacent-de-frapper-la-tour-al-faisaliah-et-le-siege-d-aramco-a-riyad_6818572_6325529.html"
       }
      ]
     }
@@ -970,6 +970,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-07",
+     "heure": "13:34",
+     "texte": "RDC : Treize des 15 Français détenus pour des soupçons d’activités minières illicites sont libérés",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4268421-20261207-rdc-treize-15-francais-detenus-soupcons-activites-minieres-illicites-liberes?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
      "date": "2026-12-06",
      "heure": "17:56",
      "texte": "L'escalade de la violence en RDC rend \"presque impossible\" la lutte contre Ebola, selon l'OMS",
@@ -1026,18 +1038,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261206-rdc-le-chef-de-l-%C3%A9tat-proc%C3%A8de-%C3%A0-une-r%C3%A9organisation-du-haut-commandement-des-fardc"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "18:32",
-     "texte": "Un an après l'accord de paix entre le Rwanda et la RDC, les combats se poursuivent dans l'Est",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261205-un-an-apr%C3%A8s-l-accord-de-paix-entre-le-rwanda-et-la-rdc-les-combats-se-poursuivent-dans-l-est"
       }
      ]
     }
@@ -1113,6 +1113,30 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-07",
+     "heure": "12:16",
+     "texte": "Sahel : neuf pays européens souhaitent renouer la coopération avec l'AES",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-sahel-neuf-pays-europ%C3%A9ens-souhaitent-renouer-la-coop%C3%A9ration-avec-l-aes"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "12:03",
+     "texte": "Neuf pays européens veulent relancer le dialogue avec les régimes militaires du Sahel",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-neuf-pays-europ%C3%A9ens-veulent-relancer-le-dialogue-avec-les-r%C3%A9gimes-militaires-du-sahel"
+      }
+     ]
+    },
     {
      "date": "2026-12-06",
      "heure": "03:49",
@@ -1191,6 +1215,30 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-07",
+     "heure": "13:23",
+     "texte": "Malaisie: 1 450 migrants renvoyés en Birmanie, malgré les alertes des ONG",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261207-malaisie-1-450-migrants-renvoy%C3%A9s-en-birmanie-malgr%C3%A9-les-alertes-des-ong"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "11:00",
+     "texte": "« La Cour internationale de justice reconnaît le génocide des Rohingya : pourquoi l’Europe refuse-t-elle de le nommer ? »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/idees/article/2026/12/07/la-cour-internationale-de-justice-reconnait-le-genocide-des-rohingya-pourquoi-l-europe-refuse-t-elle-de-le-nommer_6819104_3232.html"
+      }
+     ]
+    },
     {
      "date": "2026-12-07",
      "heure": "02:34",
@@ -1616,7 +1664,20 @@ window.VIGIE_DATA={
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-07",
+     "heure": "09:30",
+     "texte": "« GTA VI » : « Comment le soleil à douze rayons de Taïwan a-t-il pu se retrouver sur le Centre auto d’Emilio ? »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/07/gta-vi-comment-le-soleil-a-douze-rayons-de-taiwan-a-t-il-pu-se-retrouver-sur-le-centre-auto-d-emilio_6819094_3234.html"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "coree",
@@ -2097,6 +2158,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-07",
+     "heure": "07:30",
+     "texte": "Cuba : Le pilote d’avion qui avait lancé des tracts pour l’indépendance s’est écrasé aux États-Unis",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/etats-unis/4268334-20261207-cuba-pilote-avion-lance-tracts-independance-ecrase-etats-unis?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
     {
      "date": "2026-12-05",
      "heure": "20:00",
