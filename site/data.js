@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-06T21:55:55+00:00",
-  "verification": "2026-12-06T21:55:55+00:00",
+  "genere": "2026-12-07T03:34:17+00:00",
+  "verification": "2026-12-07T03:34:17+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -228,6 +228,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-07",
+     "heure": "00:33",
+     "texte": "Forum de Doha: fin d'un weekend de débats marqués par l'impossible médiation entre l'Iran et les États-Unis",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261207-forum-de-doha-fin-d-un-weekend-de-d%C3%A9bats-marqu%C3%A9s-par-l-impossible-m%C3%A9diation-entre-l-iran-et-les-%C3%A9tats-unis"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "heure": "22:33",
+     "texte": "Crash d’un F-16 près de l’Iran : l’avion de chasse a été ciblé par erreur par un autre appareil américain, annoncent les Etats-Unis",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/06/crash-d-un-f-16-pres-de-l-iran-l-avion-de-chasse-a-ete-cible-par-erreur-par-un-autre-appareil-americain_6818893_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-06",
      "heure": "21:36",
      "texte": "Guerre au Moyen-Orient : le F-16 tombé près de l’Iran a été « incorrectement ciblé » par un autre avion américain, annonce l’armée",
@@ -272,30 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "Libération",
        "url": "https://www.liberation.fr/international/moyen-orient/en-iran-les-femmes-peuvent-desormais-obtenir-le-permis-moto-20261206_7ADAXI2A2VCU5KAVOXYEXJQUH4/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "13:07",
-     "texte": "Forum de Doha: «Ni guerre ni paix» dans le détroit d'Ormuz",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261206-forum-de-doha-ni-guerre-ni-paix-dans-le-d%C3%A9troit-d-ormuz"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "07:41",
-     "texte": "Taraneh, Sevda, Najmeh… de plus en plus d'Iraniennes condamnées à mort pour motifs politiques",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261206-taraneh-sevda-najmeh-plus-plus-iraniennes-condamn%C3%A9es-mort-pour-motifs-politiques"
       }
      ]
     }
@@ -365,6 +365,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-07",
+     "heure": "00:28",
+     "texte": "Gaza : le documentaire israélien « NAZA », controversé en Israël, disponible gratuitement en ligne",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/israel/gaza-le-documentaire-israelien-naza-controverse-en-israel-disponible-gratuitement-en-ligne-b71297b2-f1ca-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-06",
      "heure": "14:37",
      "texte": "Le chef de la branche armée du Hamas tué dans une frappe israélienne à Gaza",
@@ -421,18 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/palestine/gaza/israel-annonce-avoir-tue-le-chef-militaire-du-hamas-a-gaza_8316819.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "06:21",
-     "texte": "Israël annonce avoir tué le chef militaire du Hamas à Gaza",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261206-isra%C3%ABl-annonce-avoir-tu%C3%A9-le-chef-militaire-du-hamas-%C3%A0-gaza"
       }
      ]
     }
@@ -507,6 +507,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-06",
+     "heure": "23:19",
+     "texte": "Au Liban, des partisans du Hezbollah bloquent l’accès à l’aéroport international lors d’une nouvelle journée de mobilisation",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/07/au-liban-des-partisans-du-hezbollah-bloquent-l-acces-a-l-aeroport-international-lors-d-une-nouvelle-journee-de-mobilisation_6818926_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
      "heure": "21:27",
      "texte": "Liban : Des partisans du Hezbollah manifestent en bloquant la route de l’aéroport de Beyrouth",
      "origine": "titre",
@@ -562,18 +574,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/religion/le-temps-de-l-avent-est-un-peu-etrange-cette-annee-journal-de-bord-dun-pretre-dans-un-liban-en-guerre-20261206"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "11:08",
-     "texte": "Liban : le Hezbollah assure qu'il continuera à manifester contre les autorités",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-liban-le-hezbollah-assure-qu-il-continuera-%C3%A0-manifester-contre-les-autorit%C3%A9s"
       }
      ]
     }
@@ -668,7 +668,7 @@ window.VIGIE_DATA={
     {
      "date": "2026-12-06",
      "heure": "15:57",
-     "texte": "Arabie saoudite: au lendemain d'une alerte des Houthis, l’iconique tour Al Faisaliah à Riyad touchée par un projectile",
+     "texte": "Arabie saoudite: l’iconique tour Al Faisaliah à Riyad touchée par un projectile houthi, une centrale électrique attaquée",
      "origine": "titre",
      "sources": [
       {
@@ -1190,7 +1190,32 @@ window.VIGIE_DATA={
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-07",
+     "heure": "02:34",
+     "texte": "La Malaisie entame une nouvelle vague d’expulsions de migrants vers la Birmanie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/malaisie/la-malaisie-entame-une-nouvelle-vague-dexpulsions-de-migrants-vers-la-birmanie-c164989e-f1e5-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "02:23",
+     "texte": "La Malaisie démarre une nouvelle vague de renvoi de migrants vers la Birmanie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/asie-pacifique/20261207-la-malaisie-d%C3%A9marre-une-nouvelle-vague-de-renvoi-de-migrants-vers-la-birmanie"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "afpak",
@@ -1937,6 +1962,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-06",
+     "heure": "23:00",
+     "texte": "Syrie: les espoirs déçus des révolutionnaires de 2011",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261206-syrie-les-espoirs-d%C3%A9%C3%A7us-des-r%C3%A9volutionnaires-de-2011"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
      "heure": "17:25",
      "texte": "« Je ne reconnais plus mon quartier, ni mon pays » : en Syrie, la paix n’arrête pas le départ des chrétiens",
      "origine": "titre",
@@ -1992,18 +2029,6 @@ window.VIGIE_DATA={
       {
        "nom": "Libération",
        "url": "https://www.liberation.fr/international/moyen-orient/un-ancien-haut-grade-syrien-du-regime-assad-arrete-au-liban-a-la-demande-de-la-france-20261130_T63J3EYINNCRPHN37SMDGU74TA/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "heure": "16:03",
-     "texte": "« Elle a porté le mal à un niveau inédit» : Khadija Dare, la «diabolique» djihadiste britannique de Daech arrêtée en Syrie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/elle-a-porte-le-mal-a-un-niveau-inedit-khadija-dare-la-diabolique-djihadiste-britannique-de-daech-arretee-en-syrie-20261203"
       }
      ]
     }
