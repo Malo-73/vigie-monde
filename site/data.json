@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere": "2026-12-07T15:34:34+00:00",
-  "verification": "2026-12-07T15:34:34+00:00",
+  "genere": "2026-12-08T05:07:00+00:00",
+  "verification": "2026-12-08T05:07:00+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -87,74 +87,74 @@
    ],
    "depeches": [
     {
-     "date": "2026-12-07",
-     "heure": "14:51",
-     "texte": "« Bloqué dans le noir, tu ne sais jamais ce qu’il y a en face de toi » : en Ukraine, dans la région de Kharkiv, la bataille souterraine",
+     "date": "2026-12-08",
+     "heure": "04:12",
+     "texte": "Guerre en Ukraine : Zelensky juge la Russie affaiblie, Trump menace de réduire l’aide à l’Ukraine… Le point sur la nuit",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/07/bloque-dans-le-noir-tu-ne-sais-jamais-ce-qu-il-y-a-en-face-de-toi-en-ukraine-dans-la-region-de-kharkiv-la-bataille-souterraine_6819126_3210.html"
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-zelensky-juge-la-russie-affaiblie-trump-menace-de-reduire-laide-a-lukraine-le-point-sur-la-nuit-ef045b96-f2b6-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     },
     {
-     "date": "2026-12-07",
-     "heure": "14:13",
-     "texte": "Ukraine, Gaza : pourquoi Léon XIV dit que ces guerres nous concernent",
+     "date": "2026-12-08",
+     "heure": "04:02",
+     "texte": "Guerre en Ukraine : Offensives, frappes en profondeur… Kiev reprend des couleurs face à la Russie sur le front",
      "origine": "titre",
      "sources": [
       {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/religion/ukraine-gaza-pourquoi-leon-xiv-dit-que-ces-guerres-nous-concernent-20261207"
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4268478-20261208-guerre-ukraine-offensives-frappes-profondeur-kiev-reprend-couleurs-face-russie-front?at_medium=display&at_campaign=149"
       }
      ]
     },
     {
-     "date": "2026-12-07",
-     "heure": "14:11",
-     "texte": "Guerre en Ukraine : au Zimbabwe, les recrutements de la Russie inquiètent le gouvernement",
+     "date": "2026-12-08",
+     "heure": "03:48",
+     "texte": "En direct : Donald Trump menace de réduire l’aide à l’Ukraine en cas de \"shutdown\"",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/afrique/guerre-en-ukraine-au-zimbabwe-les-recrutements-de-la-russie-inquietent-le-gouvernement-20261207_A6IFVBIRZFAILOT6TD3KGQXVLM/"
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261208-en-direct-ukraine-russie-donald-trump-menace-de-reduire-aide-zelensky-poutine"
       }
      ]
     },
     {
-     "date": "2026-12-07",
-     "heure": "13:46",
-     "texte": "Guerre en Ukraine : le front « stabilisé » ; Volodymyr Zelensky tance Donald Trump",
+     "date": "2026-12-08",
+     "heure": "03:44",
+     "texte": "EN DIRECT Guerre en Ukraine : Zelensky juge que Washington peut obtenir de la Russie la fin du conflit…",
      "origine": "titre",
      "sources": [
       {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1748-point-conflit-ukrainien-poutine-aujourdhui-20261207"
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4268559-20261208-direct-guerre-ukraine-zelensky-juge-washington-peut-obtenir-russie-fin-conflit?at_medium=display&at_campaign=149"
       }
      ]
     },
     {
-     "date": "2026-12-07",
-     "heure": "11:59",
-     "texte": "Guerre en Ukraine : \"La position de la Russie n'a jamais été aussi faible depuis des années\", affirme Volodymyr Zelensky",
+     "date": "2026-12-08",
+     "heure": "01:50",
+     "texte": "Otan, aide à l’Ukraine… Trump menace en cas de « shutdown » aux États-Unis",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-la-position-de-la-russie-n-a-jamais-ete-aussi-faible-depuis-des-annees-affirme-volodymyr-zelensky_8318256.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/etats-unis/4268555-20261208-otan-aide-ukraine-trump-menace-cas-shutdown-etats-unis?at_medium=display&at_campaign=149"
       }
      ]
     },
     {
-     "date": "2026-12-07",
-     "heure": "11:58",
-     "texte": "EN DIRECT, guerre en Ukraine : le Royaume-Uni annonce une nouvelle livraison de missiles Storm Shadow à l’Ukraine",
+     "date": "2026-12-08",
+     "heure": "00:13",
+     "texte": "L'Allemagne va fournir des renseignements à l'Ukraine pour mieux frapper les cibles militaires en Russie",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-a-londres-volodymyr-zelensky-appelle-la-communaute-internationale-a-accentuer-la-pression-sur-moscou_6818765_3210.html"
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/europe/20261208-l-allemagne-va-fournir-des-renseignements-%C3%A0-l-ukraine-pour-mieux-frapper-les-cibles-militaires-en-russie"
       }
      ]
     }
@@ -228,6 +228,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-08",
+     "heure": "02:59",
+     "texte": "Un homme battu à mort lors d’une descente de police dans une fête mixte en Iran",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4268538-20261208-homme-battu-mort-lors-descente-police-fete-mixte-iran?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "17:21",
+     "texte": "Guerre entre l’Iran et les Etats-Unis : «Il faut un règlement définitif du conflit»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/guerre-entre-liran-et-les-etats-unis-il-faut-un-reglement-definitif-du-conflit-20261207_NLJQVAUUYREPXJLCIJWBS2TMJY/"
+      }
+     ]
+    },
+    {
      "date": "2026-12-07",
      "heure": "14:27",
      "texte": "Au Qatar, l’Iran affiche son assurance malgré les menaces d’une nouvelle guerre",
@@ -253,6 +277,18 @@
     },
     {
      "date": "2026-12-07",
+     "heure": "12:00",
+     "texte": "Nucléaire iranien : le Conseil de sécurité toujours enlisé dans la querelle des sanctions",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159966"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
      "heure": "10:45",
      "texte": "Israël : Gadi Eisenkot soutiendrait des frappes israélo-américaines contre l’Iran, assure son parti",
      "origine": "titre",
@@ -260,42 +296,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/07/israel-gadi-eisenkot-soutiendrait-des-frappes-israelo-americaines-contre-l-iran-assure-son-parti_6819101_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "08:33",
-     "texte": "Le F-16 qui s’est crashé près de l’Iran semble avoir été ciblé par erreur par un autre avion américain, admet l’armée",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/un-avion-de-chasse-americain-f16-se-crashe-pres-de-liran-le-pilote-secouru-20261205_47LQBSCFVFA5LPYYPKWXINYX3Y/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "00:33",
-     "texte": "Forum de Doha: fin d'un weekend de débats marqués par l'impossible médiation entre l'Iran et les États-Unis",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261207-forum-de-doha-fin-d-un-weekend-de-d%C3%A9bats-marqu%C3%A9s-par-l-impossible-m%C3%A9diation-entre-l-iran-et-les-%C3%A9tats-unis"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "22:33",
-     "texte": "Crash d’un F-16 près de l’Iran : l’avion de chasse a été ciblé par erreur par un autre appareil américain, annoncent les Etats-Unis",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/06/crash-d-un-f-16-pres-de-l-iran-l-avion-de-chasse-a-ete-cible-par-erreur-par-un-autre-appareil-americain_6818893_3210.html"
       }
      ]
     }
@@ -366,6 +366,30 @@
    "depeches": [
     {
      "date": "2026-12-07",
+     "heure": "17:55",
+     "texte": "A Gaza, les inondations font des ravages dans les camps de réfugiés",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/a-gaza-les-inondations-font-des-ravages-dans-les-camps-de-refugies-20261207_MCU5MHJZPNGMXM37UJLICF4PXQ/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "15:38",
+     "texte": "«Naza», le documentaire choc sur l’armée israélienne à Gaza, est disponible gratuitement sur le site du Guardian",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/culture/20261207-naza-le-documentaire-choc-sur-l-arm%C3%A9e-isra%C3%A9lienne-%C3%A0-gaza-gratuitement-sur-le-site-du-guardian"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
      "heure": "14:13",
      "texte": "Ukraine, Gaza : pourquoi Léon XIV dit que ces guerres nous concernent",
      "origine": "titre",
@@ -409,30 +433,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/07/le-documentaire-naza-sur-les-frappes-israeliennes-a-gaza-disponible-en-streaming-gratuit_6819085_6325529.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "00:28",
-     "texte": "Gaza : le documentaire israélien « NAZA », controversé en Israël, disponible gratuitement en ligne",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/israel/gaza-le-documentaire-israelien-naza-controverse-en-israel-disponible-gratuitement-en-ligne-b71297b2-f1ca-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "14:37",
-     "texte": "Le chef de la branche armée du Hamas tué dans une frappe israélienne à Gaza",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-le-chef-de-la-branche-arm%C3%A9e-du-hamas-tu%C3%A9-dans-une-frappe-isra%C3%A9lienne-%C3%A0-gaza"
       }
      ]
     }
@@ -507,6 +507,54 @@
    "depeches": [
     {
      "date": "2026-12-07",
+     "heure": "17:42",
+     "texte": "Face au Hezbollah, l’État va-t-il céder ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261207-face-au-hezbollah-l-%C3%A9tat-va-t-il-c%C3%A9der"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "17:11",
+     "texte": "Liban : des partisans du Hezbollah bloquent la route de l’aéroport de Beyrouth",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-liban-des-partisans-du-hezbollah-bloquent-la-route-de-l-a%C3%A9roport-de-beyrouth"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "16:54",
+     "texte": "Manifestations du Hezbollah : \"La population libanaise ne sortira pas gagnante de ce bras de fer\"",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261207-liban-manifestations-du-hezbollah-la-population-libanaise-ne-sortira-pas-gagnante-de-ce-bras-de-fer"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "12:00",
+     "texte": "Liban : rentrer chez soi ne signifie pas encore pouvoir reconstruire sa vie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159967"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
      "heure": "10:34",
      "texte": "Au Liban, les manifestations pro-Hezbollah se poursuivent sur fond de tensions",
      "origine": "titre",
@@ -526,54 +574,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/07/au-liban-des-partisans-du-hezbollah-bloquent-l-acces-a-l-aeroport-international-lors-d-une-nouvelle-journee-de-mobilisation_6818926_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "21:27",
-     "texte": "Liban : Des partisans du Hezbollah manifestent en bloquant la route de l’aéroport de Beyrouth",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4268179-20261206-liban-partisans-hezbollah-manifestent-bloquant-route-aeroport-beyrouth?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "19:01",
-     "texte": "Liban: nouveaux affrontements avec le Hezbollah, le président dénonce une atteinte «à la sécurité de l’État»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261206-liban-nouveaux-affrontements-avec-le-hezbollah-le-pr%C3%A9sident-d%C3%A9nonce-une-atteinte-%C3%A0-la-s%C3%A9curit%C3%A9-de-l-%C3%A9tat"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "15:14",
-     "texte": "Planqués au Liban, des anciens caciques du régime Assad craignent d’être débusqués",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/planques-au-liban-des-anciens-caciques-du-regime-assad-craignent-detre-debusques-20261206_VXWYNLRLSBBVXEQQSRXODI4Z6M/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "13:03",
-     "texte": "Liban : Le président avertit des conséquences d’une escalade des tensions après les manifestations du Hezbollah",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4268141-20261206-president-libanais-avertit-consequences-escalade-tensions-apres-manifestations-hezbollah?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -642,9 +642,21 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-08",
+     "heure": "04:12",
+     "texte": "Guerre au Moyen-Orient : frappes saoudiennes au Yémen, nouveau gouvernement en Israël… Les dernières infos",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-frappes-saoudiennes-au-yemen-nouveau-gouvernement-en-israel-les-dernieres-infos-8585276a-f2b9-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-07",
      "heure": "14:09",
-     "texte": "Yémen : les houthistes accusent l’Arabie saoudite de nouvelles frappes, au lendemain d’une attaque du mouvement pro-iranien sur Riyad",
+     "texte": "Yémen : les houthistes accusent l’Arabie saoudite de nouvelles frappes ; une explosion entendue à Riyad dans la soirée",
      "origine": "titre",
      "sources": [
       {
@@ -698,18 +710,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/moyen-orient/20261206-arabie-saoudite-au-lendemain-d-une-alerte-des-houthis-l-iconique-tour-al-faisaliah-de-riyad-touch%C3%A9e-par-un-projectile"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "06:00",
-     "texte": "« Le Yémen est une affaire de famille pour la dynastie saoudienne »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/un-si-proche-orient/article/2026/12/06/le-yemen-est-une-affaire-de-famille-pour-la-dynastie-saoudienne_6818783_6116995.html"
       }
      ]
     }
@@ -888,6 +888,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-07",
+     "heure": "16:30",
+     "texte": "En Ethiopie, l’échec de l’offensive rebelle renforce le pouvoir du premier ministre Abiy Ahmed",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/07/en-ethiopie-l-echec-de-l-offensive-rebelle-renforce-le-pouvoir-du-premier-ministre-abiy-ahmed_6819141_3212.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-05",
      "heure": "10:59",
      "texte": "Éthiopie : Abiy Ahmed pourrait rester au pouvoir jusqu'en 2039",
@@ -971,6 +983,18 @@
    "depeches": [
     {
      "date": "2026-12-07",
+     "heure": "18:57",
+     "texte": "RDC: libération de 13 des 15 Français détenus à Kolwezi pour soupçons d’activités minières illicites",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261207-rdc-lib%C3%A9ration-de-13-des-15-fran%C3%A7ais-d%C3%A9tenus-%C3%A0-kolwezi-pour-soup%C3%A7ons-d-activit%C3%A9s-mini%C3%A8res-illicites"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
      "heure": "13:34",
      "texte": "RDC : Treize des 15 Français détenus pour des soupçons d’activités minières illicites sont libérés",
      "origine": "titre",
@@ -978,6 +1002,18 @@
       {
        "nom": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/4268421-20261207-rdc-treize-15-francais-detenus-soupcons-activites-minieres-illicites-liberes?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "12:00",
+     "texte": "Ebola en RDC : l’ONU réclame un cessez-le-feu face aux violences",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159963"
       }
      ]
     },
@@ -1014,30 +1050,6 @@
       {
        "nom": "Ouest-France",
        "url": "https://www.ouest-france.fr/sante/virus-ebola/en-republique-democratique-du-congo-lescalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola-4d7629de-f163-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "11:39",
-     "texte": "En RDC, l’OMS alerte sur l’impossibilité de contenir Ebola face à l’intensification des violences armées",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/06/en-rdc-l-oms-alerte-sur-l-impossibilite-de-contenir-ebola-face-a-l-intensification-des-violences-armees_6818805_3212.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "03:48",
-     "texte": "RDC: le chef de l'État procède à une réorganisation du haut commandement des FARDC",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261206-rdc-le-chef-de-l-%C3%A9tat-proc%C3%A8de-%C3%A0-une-r%C3%A9organisation-du-haut-commandement-des-fardc"
       }
      ]
     }
@@ -1217,6 +1229,18 @@
    "depeches": [
     {
      "date": "2026-12-07",
+     "heure": "16:17",
+     "texte": "Malgré la guerre civile, la Malaisie déterminée à expulser des Birmans dans leur pays",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/malgre-la-guerre-civile-la-malaisie-determinee-a-expulser-des-birmans-dans-leur-pays-20261207"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
      "heure": "13:23",
      "texte": "Malaisie: 1 450 migrants renvoyés en Birmanie, malgré les alertes des ONG",
      "origine": "titre",
@@ -1224,6 +1248,18 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/asie-pacifique/20261207-malaisie-1-450-migrants-renvoy%C3%A9s-en-birmanie-malgr%C3%A9-les-alertes-des-ong"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "12:00",
+     "texte": "Génocide des Rohingya : le Conseil de sécurité à l’épreuve du verdict de La Haye",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159965"
       }
      ]
     },
@@ -1491,6 +1527,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-07",
+     "heure": "19:29",
+     "texte": "En Haïti, les forces salvadoriennes défendent aussi les intérêts du président Bukele",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/en-haiti-les-forces-salvadoriennes-defendent-aussi-les-interets-du-president-bukele-20261207"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "18:13",
+     "texte": "\"Il y a des bébés ici\" : en Haïti, les inquiétudes d’un hôpital de Cité Soleil face à l’intervention salvadorienne",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261207-haiti-bebes-inquietudes-hopital-cite-soleil-fontaine-intervention-salvador"
+      }
+     ]
+    },
+    {
      "date": "2026-12-06",
      "heure": "20:31",
      "texte": "\"C'est notre président maintenant\" : en Haïti, Nayib Bukele acclamé par les habitants de Port-au-Prince après l'envoi de soldats salvadoriens face aux gangs",
@@ -1748,6 +1808,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-07",
+     "heure": "23:29",
+     "texte": "La Corée du Nord lance une application pour le financement participatif des navires de guerre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261207-la-cor%C3%A9e-du-nord-lance-une-application-pour-le-financement-participatif-des-navires-de-guerre"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "21:59",
+     "texte": "« Marathon en Corée du Nord » : Une journaliste défend la « véracité » du récit de son livre-enquête",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/coree_du_nord/4268536-20261207-marathon-coree-nord-journaliste-defend-veracite-recit-livre-enquete?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
      "date": "2026-12-06",
      "heure": "16:55",
      "texte": "Ce que l'on sait des accusations contre la journaliste Anne-Isabelle Tollet, soupçonnée d'avoir inventé sa participation à un marathon en Corée du Nord",
@@ -1956,6 +2040,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-07",
+     "heure": "21:04",
+     "texte": "Report du sommet Turquie-Afrique: Ankara n'a pas réussi à réunir les deux parties libyennes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261207-report-du-sommet-turquie-afrique-ankara-n-a-pas-r%C3%A9ussi-%C3%A0-r%C3%A9unir-les-deux-parties-libyennes"
+      }
+     ]
+    },
+    {
      "date": "2026-12-04",
      "heure": "16:40",
      "texte": "Guerre en Ukraine : la Libye, otage de l’escalade entre Kiev et Moscou",
@@ -2022,74 +2118,74 @@
    ],
    "depeches": [
     {
-     "date": "2026-12-06",
-     "heure": "23:00",
-     "texte": "Syrie: les espoirs déçus des révolutionnaires de 2011",
+     "date": "2026-12-08",
+     "heure": "05:00",
+     "texte": "REPORTAGE. « On ne tiendra pas » : deux ans après la chute de Bachar al-Assad en Syrie, les habitants reconstruisent à leurs frais",
      "origine": "titre",
      "sources": [
       {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261206-syrie-les-espoirs-d%C3%A9%C3%A7us-des-r%C3%A9volutionnaires-de-2011"
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/syrie/reportage-on-ne-tiendra-pas-deux-ans-apres-la-chute-de-bachar-al-assad-en-syrie-les-habitants-reconstruisent-a-leurs-frais-243a136e-f249-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     },
     {
-     "date": "2026-12-06",
-     "heure": "17:25",
-     "texte": "« Je ne reconnais plus mon quartier, ni mon pays » : en Syrie, la paix n’arrête pas le départ des chrétiens",
+     "date": "2026-12-08",
+     "heure": "05:00",
+     "texte": "En Syrie, les ambitions contrariées du Parlement de l’ère post-Assad, deux ans après la fuite de l’ancien dictateur",
      "origine": "titre",
      "sources": [
       {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/religion/je-ne-reconnais-plus-mon-quartier-ni-mon-pays-en-syrie-la-paix-n-arrete-pas-le-depart-des-chretiens-20261206"
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/08/en-syrie-les-ambitions-contrariees-du-parlement-de-l-ere-post-assad-deux-ans-apres-la-fuite-de-l-ancien-dictateur_6819391_3210.html"
       }
      ]
     },
     {
-     "date": "2026-12-06",
-     "heure": "14:36",
-     "texte": "Syrie : deux ans après la chute de Bachar al-Assad, la quête des disparus continue",
+     "date": "2026-12-07",
+     "heure": "23:37",
+     "texte": "Syrie : 2 ans après Assad, qu'est-ce qui a vraiment changé ?",
      "origine": "titre",
      "sources": [
       {
        "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-syrie-deux-ans-apr%C3%A8s-la-chute-de-bachar-al-assad-la-qu%C3%AAte-des-disparus-continue"
+       "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261207-syrie-2-ans-apr%C3%A8s-assad-qu-est-ce-qui-a-vraiment-chang%C3%A9"
       }
      ]
     },
     {
-     "date": "2026-12-06",
-     "heure": "13:58",
-     "texte": "TEMOIGNAGE. \"Je suis triste pour mon pays\" : deux ans après la chute de Bachar Al-Assad en Syrie, les Alaouites toujours marqués par les massacres de mars 2025",
+     "date": "2026-12-07",
+     "heure": "17:54",
+     "texte": "Chute de Bachar el-Assad: deux ans plus tard, la place de la Syrie à l’international n’est plus disputée",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/syrie/reportage-je-suis-triste-pour-mon-pays-deux-ans-apres-la-chute-de-bachar-al-assad-en-syrie-les-alaouites-toujours-marques-par-les-massacres-de-mars-2025_8316837.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261207-forum-de-doha-la-diplomatie-du-pr%C3%A9sident-ahmed-al-charaa-pour-refaire-de-la-syrie-un-%C3%A9tat-fr%C3%A9quentable"
       }
      ]
     },
     {
-     "date": "2026-12-04",
-     "heure": "20:26",
-     "texte": "Guerre au Moyen-Orient : six morts en Syrie… Le bilan du vendredi 4 décembre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-279-moyen-orient-bilan-resume-aujourdhui-20261204"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-03",
-     "heure": "17:01",
-     "texte": "Attaques chimiques en Syrie : un ex-général du régime Assad mis en examen en France pour complicité de crimes contre l’humanité",
+     "date": "2026-12-07",
+     "heure": "17:41",
+     "texte": "Dans l’après-Assad, les Syriens face à la flambée des prix et au coût de la reconstruction : «L’électricité, c’est devenu de la folie !»",
      "origine": "titre",
      "sources": [
       {
        "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/un-ancien-haut-grade-syrien-du-regime-assad-arrete-au-liban-a-la-demande-de-la-france-20261130_T63J3EYINNCRPHN37SMDGU74TA/"
+       "url": "https://www.liberation.fr/international/moyen-orient/dans-lapres-assad-les-syriens-face-a-la-flambee-des-prix-et-au-cout-de-la-reconstruction-lelectricite-cest-devenu-de-la-folie-20261207_6JZGNQWG2JH2XBG73PCNDOZLFA/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "15:49",
+     "texte": "Syrie : qui sont les responsables de l'incursion du 4 décembre au Golan?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-syrie-six-morts-sur-le-plateau-du-golan-qui-est-%C3%A0-l-origine-de-l-attaque"
       }
      ]
     }
@@ -2235,6 +2331,42 @@
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-07",
+     "heure": "21:30",
+     "texte": "Venezuela : 36 milliards de dollars de corruption attribués au couple Maduro, selon une ONG",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/venezuela-36-milliards-de-dollars-de-corruption-attribues-au-couple-maduro-selon-une-ong-20261207"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "20:31",
+     "texte": "Venezuela : le couple Maduro aurait détourné au total 36 milliards de dollars, selon une ONG",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/amerique/venezuela-le-couple-maduro-aurait-detourne-au-total-36-milliards-de-dollars-selon-une-ong-20261207_JDYJDVSKLNA5VDMZS3J447Z564/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "heure": "18:20",
+     "texte": "Venezuela : des églises vandalisées en représailles au pèlerinage de Maria Corina Machado",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/religion/venezuela-des-eglises-vandalisees-en-represailles-au-pelerinage-de-maria-corina-machado-20261207"
+      }
+     ]
+    },
     {
      "date": "2026-12-06",
      "heure": "15:05",
