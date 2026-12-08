@@ -1,9 +1,9 @@
 {
  "meta": {
-  "genere": "2026-12-08T05:07:00+00:00",
-  "verification": "2026-12-08T05:07:00+00:00",
+  "genere": "2026-12-08T16:49:39+00:00",
+  "verification": "2026-12-08T16:49:39+00:00",
   "mode": "mots-cles",
-  "sources_ok": 10,
+  "sources_ok": 9,
   "sources_total": 10
  },
  "situations": [
@@ -88,73 +88,73 @@
    "depeches": [
     {
      "date": "2026-12-08",
-     "heure": "04:12",
-     "texte": "Guerre en Ukraine : Zelensky juge la Russie affaiblie, Trump menace de réduire l’aide à l’Ukraine… Le point sur la nuit",
+     "heure": "16:45",
+     "texte": "« Ils nous testent, tout le temps » : à Kiev, les ambassades sous le feu des frappes russes",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-zelensky-juge-la-russie-affaiblie-trump-menace-de-reduire-laide-a-lukraine-le-point-sur-la-nuit-ef045b96-f2b6-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/ils-nous-testent-tout-le-temps-a-kiev-les-ambassades-sous-le-feu-des-frappes-russes-20261208"
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "heure": "04:02",
-     "texte": "Guerre en Ukraine : Offensives, frappes en profondeur… Kiev reprend des couleurs face à la Russie sur le front",
+     "heure": "13:29",
+     "texte": "EN DIRECT, guerre en Ukraine : une coalition européenne débloque 100 millions d’euros pour protéger la population civile ; les Etats-Unis menacent de mettre fin à leur aide",
      "origine": "titre",
      "sources": [
       {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4268478-20261208-guerre-ukraine-offensives-frappes-profondeur-kiev-reprend-couleurs-face-russie-front?at_medium=display&at_campaign=149"
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-une-coalition-europeenne-debloque-100-millions-d-euros-pour-proteger-la-population-civile-les-etats-unis-menacent-de-mettre-fin-a-leur-aide_6818765_3210.html"
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "heure": "03:48",
-     "texte": "En direct : Donald Trump menace de réduire l’aide à l’Ukraine en cas de \"shutdown\"",
+     "heure": "12:37",
+     "texte": "Une coalition de pays européens promet 100 millions d'euros d'aide à l'Ukraine pour sa protection civile",
      "origine": "titre",
      "sources": [
       {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261208-en-direct-ukraine-russie-donald-trump-menace-de-reduire-aide-zelensky-poutine"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-coalition-de-pays-europeens-promet-100-millions-d-euros-d-aide-a-l-ukraine-pour-sa-protection-civile_8319996.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "heure": "03:44",
-     "texte": "EN DIRECT Guerre en Ukraine : Zelensky juge que Washington peut obtenir de la Russie la fin du conflit…",
+     "heure": "10:42",
+     "texte": "Donald Trump menace de réduire l’aide à l’Ukraine, faute d’accord sur le budget fédéral américain",
      "origine": "titre",
      "sources": [
       {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4268559-20261208-direct-guerre-ukraine-zelensky-juge-washington-peut-obtenir-russie-fin-conflit?at_medium=display&at_campaign=149"
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/amerique/donald-trump-menace-de-reduire-laide-a-lukraine-faute-daccord-sur-le-budget-federal-americain-20261208_TNAFTGR27ZEFFIOHYGYXOVRL7E/"
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "heure": "01:50",
-     "texte": "Otan, aide à l’Ukraine… Trump menace en cas de « shutdown » aux États-Unis",
+     "heure": "10:29",
+     "texte": "REPORTAGE. \"Ce type de communication renforce notre marque\" : en Ukraine, les brigades armées reprennent les codes des jeux vidéo et des réseaux sociaux pour recruter",
      "origine": "titre",
      "sources": [
       {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4268555-20261208-otan-aide-ukraine-trump-menace-cas-shutdown-etats-unis?at_medium=display&at_campaign=149"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-ce-type-de-communication-renforce-notre-marque-en-ukraine-les-brigades-armees-reprennent-les-codes-des-jeux-video-et-des-reseaux-sociaux-pour-recruter_8319519.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "heure": "00:13",
-     "texte": "L'Allemagne va fournir des renseignements à l'Ukraine pour mieux frapper les cibles militaires en Russie",
+     "heure": "09:42",
+     "texte": "Guerre en Ukraine : un avion américain atterrit à Moscou ; Zelensky en Finlande",
      "origine": "titre",
      "sources": [
       {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/europe/20261208-l-allemagne-va-fournir-des-renseignements-%C3%A0-l-ukraine-pour-mieux-frapper-les-cibles-militaires-en-russie"
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1749-point-conflit-ukrainien-poutine-aujourdhui-20261208"
       }
      ]
     }
@@ -365,6 +365,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-08",
+     "heure": "14:43",
+     "texte": "Amnesty International récompense plusieurs «Ambassadeurs de la conscience» en faveur de Gaza",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/amnesty-international-recompense-plusieurs-ambassadeurs-de-la-conscience-en-faveur-de-gaza-20261208_J6UTGMDAHVHYDIWJR5YS2IAYI4/"
+      }
+     ]
+    },
+    {
      "date": "2026-12-07",
      "heure": "17:55",
      "texte": "A Gaza, les inondations font des ravages dans les camps de réfugiés",
@@ -421,18 +433,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/moyen-orient/20261207-plaidoyer-accablant-contre-guerre-gaza-documentaire-israel-naza-enfin-disponible"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "08:25",
-     "texte": "Le documentaire « Naza » sur les frappes israéliennes à Gaza disponible en streaming gratuit",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/07/le-documentaire-naza-sur-les-frappes-israeliennes-a-gaza-disponible-en-streaming-gratuit_6819085_6325529.html"
       }
      ]
     }
@@ -506,6 +506,42 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-08",
+     "heure": "16:13",
+     "texte": "Au Liban, le bras de fer avec le Hezbollah se déplace sur le terrain judiciaire",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-au-liban-le-bras-de-fer-avec-le-hezbollah-se-d%C3%A9place-sur-le-terrain-judiciaire"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "heure": "15:54",
+     "texte": "Manifestations au Liban : pourquoi le Hezbollah est engagé dans une épreuve de force avec le gouvernement",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/liban/manifestations-au-liban-pourquoi-le-hezbollah-est-engage-dans-une-epreuve-de-force-avec-le-gouvernement-2b1e2bca-f307-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "heure": "15:46",
+     "texte": "Liban : face aux protestations du Hezbollah, le président Joseph Aoun déclare « irrévocable » le renvoi de l’affaire des explosifs devant une juridiction d’exception",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/08/liban-face-aux-protestations-du-hezbollah-le-president-joseph-aoun-declare-irrevocable-le-renvoi-de-l-affaire-des-explosifs-devant-une-juridiction-d-exception_6819509_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-07",
      "heure": "17:42",
      "texte": "Face au Hezbollah, l’État va-t-il céder ?",
@@ -538,42 +574,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/moyen-orient/20261207-liban-manifestations-du-hezbollah-la-population-libanaise-ne-sortira-pas-gagnante-de-ce-bras-de-fer"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "12:00",
-     "texte": "Liban : rentrer chez soi ne signifie pas encore pouvoir reconstruire sa vie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159967"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "10:34",
-     "texte": "Au Liban, les manifestations pro-Hezbollah se poursuivent sur fond de tensions",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-au-liban-les-manifestations-pro-hezbollah-se-poursuivent-sur-fond-de-tensions"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "23:19",
-     "texte": "Au Liban, des partisans du Hezbollah bloquent l’accès à l’aéroport international lors d’une nouvelle journée de mobilisation",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/07/au-liban-des-partisans-du-hezbollah-bloquent-l-acces-a-l-aeroport-international-lors-d-une-nouvelle-journee-de-mobilisation_6818926_3210.html"
       }
      ]
     }
@@ -796,6 +796,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-08",
+     "heure": "09:00",
+     "texte": "Guerre au Soudan : Human Rights Watch documente la formation et le déploiement de mercenaires colombiens par Abou Dhabi",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/afrique/guerre-au-soudan-human-rights-watch-documente-la-formation-et-le-deploiement-de-mercenaires-colombiens-par-abou-dhabi-20261208_LNMGA62ZLFBYVBKJETPVRSWD4Y/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "heure": "04:45",
+     "texte": "Soudan: une enquête révèle que les FSR et des mercenaires s'entraînent aux Émirats arabes unis",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261208-soudan-une-enqu%C3%AAte-r%C3%A9v%C3%A8lent-que-les-fsr-et-des-mercenaires-s-entra%C3%AEnent-aux-%C3%A9mirats-arabes-unis"
+      }
+     ]
+    },
+    {
      "date": "2026-12-04",
      "heure": "20:00",
      "texte": "«Partout où je regardais, je voyais mes enfants morts» : dans la région soudanaise du Nil Bleu, les civils fuient les drones tueurs des rebelles",
@@ -982,6 +1006,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-08",
+     "heure": "00:42",
+     "texte": "Ebola en RDC: malgré sa progression, l'épidémie maîtrisée dans certaines localités",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261208-ebola-en-rdc-malgr%C3%A9-sa-progression-l-%C3%A9pid%C3%A9mie-ma%C3%AEtris%C3%A9e-dans-certaines-localit%C3%A9s"
+      }
+     ]
+    },
+    {
      "date": "2026-12-07",
      "heure": "18:57",
      "texte": "RDC: libération de 13 des 15 Français détenus à Kolwezi pour soupçons d’activités minières illicites",
@@ -1038,18 +1074,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261206-rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola-dit-l-oms"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "11:57",
-     "texte": "En République démocratique du Congo, l’escalade de la violence rend « presque impossible » la lutte contre Ebola",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/sante/virus-ebola/en-republique-democratique-du-congo-lescalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola-4d7629de-f163-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -1369,7 +1393,56 @@
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-08",
+     "heure": "14:22",
+     "texte": "Afghanistan : une cible bombardée par le Pakistan après l'attaque meurtrière contre une mine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/asie-pacifique/20261208-afghanistan-une-cible-bombard%C3%A9e-par-le-pakistan-apr%C3%A8s-l-attaque-meurtri%C3%A8re-contre-une-mine"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "heure": "10:50",
+     "texte": "Afghanistan : Plus de 30 morts après une frappe du Pakistan",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4268622-20261208-afghanistan-plus-30-morts-apres-frappe-pakistan?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "heure": "10:21",
+     "texte": "Le Pakistan annonce avoir mené un bombardement en Afghanistan et affirme avoir tué plus de 30 personnes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/08/le-pakistan-annonce-avoir-mene-un-bombardement-en-afghanistan-et-affirme-avoir-tue-plus-de-30-personnes_6819456_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "heure": "06:15",
+     "texte": "L'Afghanistan accuse le Pakistan d'avoir tué trois membres de ses forces de sécurité dans un bombardement",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261208-afghanistan-kaboul-accuse-le-pakistan-d-avoir-tu%C3%A9-trois-membres-de-ses-forces-de-s%C3%A9curit%C3%A9-dans-une-frappe"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "somalie",
@@ -2040,6 +2113,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-08",
+     "heure": "16:42",
+     "texte": "Libye : la France annonce rouvrir un consulat à Benghazi, qu’elle avait fermé depuis plus de quarante ans",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/08/libye-la-france-annonce-rouvrir-un-consulat-a-benghazi-qu-elle-avait-ferme-depuis-plus-de-quarante-ans_6819520_3212.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "heure": "15:37",
+     "texte": "Le sommet Union africaine-Turquie reporté sur fond de tensions autour de la Libye",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-le-sommet-union-africaine-turquie-report%C3%A9-sur-fond-de-tensions-autour-de-la-libye"
+      }
+     ]
+    },
+    {
      "date": "2026-12-07",
      "heure": "21:04",
      "texte": "Report du sommet Turquie-Afrique: Ankara n'a pas réussi à réunir les deux parties libyennes",
@@ -2119,73 +2216,73 @@
    "depeches": [
     {
      "date": "2026-12-08",
-     "heure": "05:00",
-     "texte": "REPORTAGE. « On ne tiendra pas » : deux ans après la chute de Bachar al-Assad en Syrie, les habitants reconstruisent à leurs frais",
+     "heure": "15:15",
+     "texte": "En Syrie, deux ans après Assad, la liberté célébrée malgré l’immense chantier",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/syrie/reportage-on-ne-tiendra-pas-deux-ans-apres-la-chute-de-bachar-al-assad-en-syrie-les-habitants-reconstruisent-a-leurs-frais-243a136e-f249-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-en-syrie-deux-ans-apr%C3%A8s-assad-la-libert%C3%A9-c%C3%A9l%C3%A9br%C3%A9e-malgr%C3%A9-l-immense-chantier"
       }
      ]
     },
     {
      "date": "2026-12-08",
-     "heure": "05:00",
-     "texte": "En Syrie, les ambitions contrariées du Parlement de l’ère post-Assad, deux ans après la fuite de l’ancien dictateur",
+     "heure": "15:00",
+     "texte": "En Syrie, les zones d’ombre du Fonds souverain de l’après-Assad, entre fortunes de l’ancien régime et bouis-bouis de sandwich shawarma",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/08/en-syrie-les-ambitions-contrariees-du-parlement-de-l-ere-post-assad-deux-ans-apres-la-fuite-de-l-ancien-dictateur_6819391_3210.html"
+       "url": "https://www.lemonde.fr/international/article/2026/12/08/en-syrie-les-zones-d-ombre-du-fonds-souverain-de-l-apres-assad-entre-fortunes-de-l-ancien-regime-et-bouis-bouis-de-sandwich-shawarma_6819500_3210.html"
       }
      ]
     },
     {
-     "date": "2026-12-07",
-     "heure": "23:37",
-     "texte": "Syrie : 2 ans après Assad, qu'est-ce qui a vraiment changé ?",
+     "date": "2026-12-08",
+     "heure": "14:16",
+     "texte": "Syrie : en banlieue de Damas, des destructions encore trop présentes",
      "origine": "titre",
      "sources": [
       {
        "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261207-syrie-2-ans-apr%C3%A8s-assad-qu-est-ce-qui-a-vraiment-chang%C3%A9"
+       "url": "https://www.france24.com/fr/moyen-orient/20261208-syrie-reconstruction-se-fait-attendre-deux-ans-apr%C3%A8s-fin-guerre-civile-assad-damas"
       }
      ]
     },
     {
-     "date": "2026-12-07",
-     "heure": "17:54",
-     "texte": "Chute de Bachar el-Assad: deux ans plus tard, la place de la Syrie à l’international n’est plus disputée",
+     "date": "2026-12-08",
+     "heure": "13:00",
+     "texte": "En Syrie, les désillusions de la révolution économique : « Nous n’avions pas imaginé que notre situation deviendrait aussi compliquée »",
      "origine": "titre",
      "sources": [
       {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261207-forum-de-doha-la-diplomatie-du-pr%C3%A9sident-ahmed-al-charaa-pour-refaire-de-la-syrie-un-%C3%A9tat-fr%C3%A9quentable"
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/08/en-syrie-les-desillusions-de-la-revolution-economique-nous-n-avions-pas-imagine-que-notre-situation-deviendrait-aussi-compliquee_6819483_3210.html"
       }
      ]
     },
     {
-     "date": "2026-12-07",
-     "heure": "17:41",
-     "texte": "Dans l’après-Assad, les Syriens face à la flambée des prix et au coût de la reconstruction : «L’électricité, c’est devenu de la folie !»",
+     "date": "2026-12-08",
+     "heure": "12:43",
+     "texte": "Visites à Trump et à Poutine, forte activité dans le Golfe… Ahmed al-Charaa a multiplié les voyages pour sortir la Syrie de son isolement",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/dans-lapres-assad-les-syriens-face-a-la-flambee-des-prix-et-au-cout-de-la-reconstruction-lelectricite-cest-devenu-de-la-folie-20261207_6JZGNQWG2JH2XBG73PCNDOZLFA/"
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/visites-a-trump-et-a-poutine-forte-activite-dans-le-golfe-ahmed-al-charaa-a-multiplie-les-voyages-pour-sortir-la-syrie-de-son-isolement-20261208"
       }
      ]
     },
     {
-     "date": "2026-12-07",
-     "heure": "15:49",
-     "texte": "Syrie : qui sont les responsables de l'incursion du 4 décembre au Golan?",
+     "date": "2026-12-08",
+     "heure": "10:37",
+     "texte": "« Nous n’oublions pas » : en Syrie, les familles de disparus attendent toujours justice et réparation",
      "origine": "titre",
      "sources": [
       {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-syrie-six-morts-sur-le-plateau-du-golan-qui-est-%C3%A0-l-origine-de-l-attaque"
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/nous-n-oublions-pas-en-syrie-les-familles-de-disparus-attendent-toujours-justice-et-reparation-20261208"
       }
      ]
     }
@@ -2254,6 +2351,18 @@
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-08",
+     "heure": "16:15",
+     "texte": "Survol de Cuba en avionnette : les rocambolesques aventures de Sexi Kurt Rivers et de son chien Mexicali",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/cuba/survol-de-cuba-en-avionnette-les-rocambolesques-aventures-de-sexi-kurt-rivers-et-de-son-chien-mexicali-a59a05f2-f2eb-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
     {
      "date": "2026-12-07",
      "heure": "07:30",
