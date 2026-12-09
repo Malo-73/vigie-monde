@@ -1,9 +1,9 @@
 {
  "meta": {
-  "genere": "2026-12-09T02:42:48+00:00",
-  "verification": "2026-12-09T02:42:48+00:00",
+  "genere": "2026-12-09T16:55:48+00:00",
+  "verification": "2026-12-09T16:55:48+00:00",
   "mode": "mots-cles",
-  "sources_ok": 10,
+  "sources_ok": 9,
   "sources_total": 10
  },
  "situations": [
@@ -87,74 +87,74 @@
    ],
    "depeches": [
     {
-     "date": "2026-12-08",
-     "heure": "22:05",
-     "texte": "Guerre en Ukraine : des discussions militaires entre Européens et Américains dans les prochains jours, annonce un émissaire de Donald Trump",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-des-discussions-militaires-entre-europeens-et-americains-dans-les-prochains-jours-annonce-un-emissaire-de-donald-trump-2b5fdc48-f350-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "21:42",
-     "texte": "EN DIRECT, guerre en Ukraine : des discussions militaires entre les Etats-Unis et les Européens dans les « prochains jours », selon l’émissaire américain",
+     "date": "2026-12-09",
+     "heure": "16:29",
+     "texte": "Dans les coulisses de l’Opéra de Kiev, le 2 décembre, à 15 h 52, au moment de l’attaque d’un drone russe",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-des-discussions-militaires-entre-les-etats-unis-et-les-europeens-dans-les-prochains-jours-selon-l-emissaire-americain_6818765_3210.html"
+       "url": "https://www.lemonde.fr/international/article/2026/12/09/dans-les-coulisses-de-l-opera-de-kiev-le-2-decembre-a-15-h-52-au-moment-de-l-attaque-d-un-drone-russe_6819816_3210.html"
       }
      ]
     },
     {
-     "date": "2026-12-08",
-     "heure": "20:06",
-     "texte": "Guerre en Ukraine : un avion américain à Moscou… Le bilan du mardi 8 décembre",
+     "date": "2026-12-09",
+     "heure": "16:01",
+     "texte": "Guerre en Ukraine : Zelensky critique le rôle des États-Unis ; des débris de drone en Pologne",
      "origine": "titre",
      "sources": [
       {
        "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1749-point-conflit-ukrainien-poutine-aujourdhui-20261208"
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1750-point-conflit-ukrainien-poutine-aujourdhui-20261209"
       }
      ]
     },
     {
-     "date": "2026-12-08",
-     "heure": "19:45",
-     "texte": "Avec l’aide à l’Ukraine, le bras de fer se durcit entre Donald Trump et les démocrates",
+     "date": "2026-12-09",
+     "heure": "15:32",
+     "texte": "Des candidats à la présidentielle ciblés par une campagne de désinformation russe sur leur soutien à l'Ukraine, selon une étude",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/avec-l-aide-a-l-ukraine-le-bras-de-fer-se-durcit-entre-donald-trump-et-les-democrates-20261208"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/elections/des-candidats-a-la-presidentielle-cibles-par-une-campagne-de-desinformation-russe-sur-leur-soutien-a-l-ukraine-selon-une-etude_8320119.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-08",
-     "heure": "18:31",
-     "texte": "Guerre en Ukraine : Trump menace, un avion intrigue et Poutine prépare son grand oral",
+     "date": "2026-12-09",
+     "heure": "14:00",
+     "texte": "Présidentielle 2027 : la Russie multiplie les infox pour discréditer les candidats pro-Ukraine",
      "origine": "titre",
      "sources": [
       {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4268657-20261208-guerre-ukraine-trump-menace-avion-intrigue-poutine-prepare-grand-oral?at_medium=display&at_campaign=149"
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/france/20261209-pr%C3%A9sidentielle-2027-france-la-russie-multiplie-les-infox-pour-discr%C3%A9diter-les-candidats-pro-ukraine-d%C3%A9sinformation"
       }
      ]
     },
     {
-     "date": "2026-12-08",
-     "heure": "18:00",
-     "texte": "Quand l’ambassadeur d’Ukraine en France tente de convaincre Marine Le Pen de revoir sa position sur l’aide à son pays",
+     "date": "2026-12-09",
+     "heure": "12:49",
+     "texte": "Une frappe ukrainienne contre le port russe de Taganrog cause une \"tragédie majeure\"",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261209-russie-frappe-ukrainienne-contre-port-russe-taganrog-cause-trag%C3%A9die-majeure"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "heure": "12:43",
+     "texte": "Guerre en Ukraine : Vladimir Poutine fait de « la libération de Donetsk » une priorité, selon le ministère de la défense russe",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/08/quand-l-ambassadeur-d-ukraine-en-france-tente-de-convaincre-marine-le-pen-de-revoir-sa-position-sur-l-aide-a-son-pays_6819538_3210.html"
+       "url": "https://www.lemonde.fr/international/live/2026/12/09/en-direct-guerre-en-ukraine-vladimir-poutine-fait-de-la-liberation-de-donetsk-une-priorite-selon-le-ministere-de-la-defense-russe_6818765_3210.html"
       }
      ]
     }
@@ -228,74 +228,74 @@
    ],
    "depeches": [
     {
-     "date": "2026-12-08",
-     "heure": "18:49",
-     "texte": "Derrière l’union contre l’Iran et les houthistes, les pays du Golfe pris dans une guerre des trônes",
+     "date": "2026-12-09",
+     "heure": "15:30",
+     "texte": "Pénuries d’énergie : l’Iran décrète un jour férié pour faire des économies",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/conflit-israel-iran/penuries-d-energie-l-iran-decrete-un-jour-ferie-pour-faire-des-economies_8321898.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "heure": "13:44",
+     "texte": "Guerre au Moyen-Orient : l’armée libanaise intervient face au Hezbollah ; pénuries d’énergie en Iran",
      "origine": "titre",
      "sources": [
       {
        "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/derriere-l-union-contre-liran-et-les-houthistes-les-pays-du-golfe-pris-dans-une-guerre-des-trones-20261208"
+       "url": "https://www.la-croix.com/international/liban-les-partisans-du-hezbollah-bloquent-les-principales-routes-autour-de-beyrouth-20261209"
       }
      ]
     },
     {
-     "date": "2026-12-08",
-     "heure": "18:17",
-     "texte": "Guerre au Moyen-Orient : Un ministre de Trump décrit l’Iran comme un « animal blessé » et « dangereux »",
+     "date": "2026-12-09",
+     "heure": "11:07",
+     "texte": "Guerre en Iran : Le guide suprême sort de son silence et met en garde Israël et les États-Unis",
      "origine": "titre",
      "sources": [
       {
        "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4268748-20261208-guerre-moyen-orient-ministre-trump-decrit-iran-comme-animal-blesse-dangereux?at_medium=display&at_campaign=149"
+       "url": "https://www.20minutes.fr/monde/israel/4268857-20261209-guerre-iran-guide-supreme-sort-silence-met-garde-israel-etats-unis?at_medium=display&at_campaign=149"
       }
      ]
     },
     {
-     "date": "2026-12-08",
-     "heure": "16:53",
-     "texte": "Manifestation devant une université de Téhéran lors d'une visite officielle",
+     "date": "2026-12-09",
+     "heure": "10:14",
+     "texte": "Iran : un jour férié décrété pour économiser l’énergie ; les administrations, écoles et commerces fermés",
      "origine": "titre",
      "sources": [
       {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261208-manifestation-devant-une-universit%C3%A9-de-t%C3%A9h%C3%A9ran-lors-d-une-visite-officielle"
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/09/iran-un-jour-ferie-decrete-pour-economiser-l-energie-les-administrations-ecoles-et-commerces-fermes_6819771_3210.html"
       }
      ]
     },
     {
-     "date": "2026-12-08",
-     "heure": "12:00",
-     "texte": "Iran : un an après le mouvement social contre la vie chère, la répression s’intensifie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159974"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "02:59",
-     "texte": "Un homme battu à mort lors d’une descente de police dans une fête mixte en Iran",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4268538-20261208-homme-battu-mort-lors-descente-police-fete-mixte-iran?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "17:21",
-     "texte": "Guerre entre l’Iran et les Etats-Unis : «Il faut un règlement définitif du conflit»",
+     "date": "2026-12-09",
+     "heure": "05:35",
+     "texte": "Baisse du prix du baril malgré le maintien du blocus d’Ormuz : le paradoxe du marché du pétrole",
      "origine": "titre",
      "sources": [
       {
        "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/guerre-entre-liran-et-les-etats-unis-il-faut-un-reglement-definitif-du-conflit-20261207_NLJQVAUUYREPXJLCIJWBS2TMJY/"
+       "url": "https://www.liberation.fr/international/baisse-du-prix-du-baril-malgre-le-maintien-du-blocus-dormuz-le-paradoxe-du-marche-du-petrole-20261209_6SAZARLLNRET5J2A4Q5FC7LGHE/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "heure": "05:30",
+     "texte": "« Viendra la révolution », de Pegah Ahangarani : mémoire intime de la résistance iranienne",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/culture/viendra-la-revolution-de-pegah-ahangarani-memoire-intime-de-la-resistance-iranienne-20261208"
       }
      ]
     }
@@ -365,6 +365,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-09",
+     "heure": "11:41",
+     "texte": "A Gaza, plus de 100 000 tentes ont été inondées ou endommagées par les intempéries, affectant plus de 220 000 personnes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/palestine/gaza/a-gaza-plus-de-100-000-tentes-ont-ete-inondees-ou-endommagees-par-les-intemperies-affectant-plus-de-220-000-personnes_8320557.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "heure": "09:41",
+     "texte": "Journal d’une Gazaouie : «J’espère qu’un jour, la pluie redeviendra simplement la pluie. Ni une catastrophe, ni un titre à la une, ni un nouveau test de survie»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/journal-dune-gazaouie-jespere-quun-jour-la-pluie-redeviendra-simplement-la-pluie-ni-une-catastrophe-ni-un-titre-a-la-une-ni-un-nouveau-test-de-survie-20261209_QJXCKDE23VFRLH7BYREUAIPIBQ/"
+      }
+     ]
+    },
+    {
      "date": "2026-12-08",
      "heure": "18:41",
      "texte": "Gaza : MSF dénonce une pénurie d’eau « délibérément provoquée » par Israël",
@@ -409,30 +433,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/culture/20261207-naza-le-documentaire-choc-sur-l-arm%C3%A9e-isra%C3%A9lienne-%C3%A0-gaza-gratuitement-sur-le-site-du-guardian"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "14:13",
-     "texte": "Ukraine, Gaza : pourquoi Léon XIV dit que ces guerres nous concernent",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/religion/ukraine-gaza-pourquoi-leon-xiv-dit-que-ces-guerres-nous-concernent-20261207"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "10:56",
-     "texte": "« Naza », le documentaire sur les méthodes de l’armée israélienne à Gaza, mis en ligne gratuitement",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/culture/naza-le-documentaire-sur-les-methodes-de-l-armee-israelienne-a-gaza-mis-en-ligne-gratuitement-20261207"
       }
      ]
     }
@@ -506,6 +506,66 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-09",
+     "heure": "16:45",
+     "texte": "Au Liban, au cœur du face-à-face entre le Hezbollah et l’Etat : «Notre société va mal, crois-moi»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/au-liban-au-coeur-du-face-a-face-entre-le-hezbollah-et-letat-notre-societe-va-mal-crois-moi-20261209_62YWLYI6O5CDTA5KVUUP2H64TY/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "heure": "14:08",
+     "texte": "Le Hezbollah accentue sa pression sur le gouvernement libanais",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-le-hezbollah-accentue-sa-pression-sur-le-gouvernement-libanais"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "heure": "13:44",
+     "texte": "Guerre au Moyen-Orient : l’armée libanaise intervient face au Hezbollah ; pénuries d’énergie en Iran",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/liban-les-partisans-du-hezbollah-bloquent-les-principales-routes-autour-de-beyrouth-20261209"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "heure": "09:27",
+     "texte": "Liban : des partisans du Hezbollah bloquent brièvement des routes à Beyrouth pour protester contre les autorités",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/09/liban-des-partisans-du-hezbollah-bloquent-de-grands-axes-pour-protester-contre-les-autorites_6819764_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "heure": "08:11",
+     "texte": "Liban: des partisans du Hezbollah bloquent plusieurs axes routiers à Beyrouth et dans sa banlieue",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261209-liban-des-partisans-du-hezbollah-bloquent-plusieurs-axes-routiers-%C3%A0-beyrouth-et-dans-sa-banlieue"
+      }
+     ]
+    },
+    {
      "date": "2026-12-08",
      "heure": "23:22",
      "texte": "Moyen-Orient en direct : affrontements à Beyrouth, avant une grève générale du Hezbollah",
@@ -514,66 +574,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/moyen-orient/20261208-moyen-orient-en-direct-colere-hezbollah-rue-liban-paralysie-greve-generale-arabie-saoudite-yemen-houthis-iran-israel"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "20:40",
-     "texte": "Au Liban, le Hezbollah appelle à la grève générale, le gouvernement durcit le ton",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261208-au-liban-le-hezbollah-reconduit-son-appel-%C3%A0-la-gr%C3%A8ve-et-aux-manifestations-contre-le-gouvernement"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "16:13",
-     "texte": "Au Liban, le bras de fer avec le Hezbollah se déplace sur le terrain judiciaire",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-au-liban-le-bras-de-fer-avec-le-hezbollah-se-d%C3%A9place-sur-le-terrain-judiciaire"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "15:54",
-     "texte": "Manifestations au Liban : pourquoi le Hezbollah est engagé dans une épreuve de force avec le gouvernement",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/liban/manifestations-au-liban-pourquoi-le-hezbollah-est-engage-dans-une-epreuve-de-force-avec-le-gouvernement-2b1e2bca-f307-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "15:46",
-     "texte": "Liban : face aux protestations du Hezbollah, le président Joseph Aoun déclare « irrévocable » le renvoi de l’affaire des explosifs devant une juridiction d’exception",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/08/liban-face-aux-protestations-du-hezbollah-le-president-joseph-aoun-declare-irrevocable-le-renvoi-de-l-affaire-des-explosifs-devant-une-juridiction-d-exception_6819509_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "17:42",
-     "texte": "Face au Hezbollah, l’État va-t-il céder ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261207-face-au-hezbollah-l-%C3%A9tat-va-t-il-c%C3%A9der"
       }
      ]
     }
@@ -643,6 +643,42 @@
    "depeches": [
     {
      "date": "2026-12-09",
+     "heure": "16:26",
+     "texte": "« Les missiles étaient juste au-dessus de ma maison ! » : à Riyad, la guerre des houthistes franchit un nouveau seuil",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/les-missiles-etaient-juste-au-dessus-de-ma-maison-a-riyad-la-guerre-des-houthistes-franchit-un-nouveau-seuil-20261209"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "heure": "13:26",
+     "texte": "Une attaque houthie contre une tour de Riyad fait des blessés",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-une-attaque-houthie-contre-une-tour-de-riyad-fait-des-bless%C3%A9s"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "heure": "06:19",
+     "texte": "Arabie saoudite: un gratte-ciel emblématique de Riyad touché par une frappe houthie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261209-arabie-saoudite-un-gratte-ciel-embl%C3%A9matique-de-riyad-touch%C3%A9-par-une-frappe-houthie"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
      "heure": "01:17",
      "texte": "Les houthistes ciblent la tour Kingdom Center, au cœur de Riyad, après des frappes saoudiennes meurtrières au Yémen",
      "origine": "titre",
@@ -674,42 +710,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/moyen-orient/20261208-de-fausses-images-illustrant-les-vraies-frappes-des-houthis-%C3%A0-riyad-circulent-sur-les-r%C3%A9seaux-sociaux"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "04:12",
-     "texte": "Guerre au Moyen-Orient : frappes saoudiennes au Yémen, nouveau gouvernement en Israël… Les dernières infos",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-frappes-saoudiennes-au-yemen-nouveau-gouvernement-en-israel-les-dernieres-infos-8585276a-f2b9-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "14:09",
-     "texte": "Yémen : les houthistes accusent l’Arabie saoudite de nouvelles frappes ; une explosion entendue à Riyad dans la soirée",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/07/yemen-les-houthistes-accuse-l-arabie-saoudite-de-nouvelles-frappes-au-lendemain-d-une-attaque-du-mouvement-pro-iranien-sur-riyad_6819120_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "07:45",
-     "texte": "Arabie Saoudite : une tour emblématique de Riyad endommagée par une attaque des Houthis",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/arabie-saoudite-une-tour-emblematique-de-riyad-endommagee-par-une-attaque-des-houthis-20261207_BP4M3HLI5ZD67A6FM5HYP7CXBY/"
       }
      ]
     }
@@ -1006,6 +1006,42 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-09",
+     "heure": "13:40",
+     "texte": "La lutte contre l’épidémie d’Ebola se poursuit en RD Congo",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-la-lutte-contre-l-%C3%A9pid%C3%A9mie-d-ebola-se-poursuit-en-rd-congo"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "heure": "13:32",
+     "texte": "En RDC, un troisième candidat vaccin contre Ebola entre en phase de test en Ituri",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261209-en-rdc-un-troisi%C3%A8me-candidat-vaccin-contre-ebola-entre-en-phase-de-test-en-ituri"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "heure": "12:24",
+     "texte": "RDC: un deuxième footballeur meurt en plein match en moins d’une semaine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique-foot/20261209-rdc-un-deuxi%C3%A8me-footballeur-meurt-en-plein-match-en-moins-d-une-semaine"
+      }
+     ]
+    },
+    {
      "date": "2026-12-08",
      "heure": "12:00",
      "texte": "Est de la RDC : les violences fragilisent la riposte contre Ebola",
@@ -1038,42 +1074,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261207-rdc-lib%C3%A9ration-de-13-des-15-fran%C3%A7ais-d%C3%A9tenus-%C3%A0-kolwezi-pour-soup%C3%A7ons-d-activit%C3%A9s-mini%C3%A8res-illicites"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "13:34",
-     "texte": "RDC : Treize des 15 Français détenus pour des soupçons d’activités minières illicites sont libérés",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4268421-20261207-rdc-treize-15-francais-detenus-soupcons-activites-minieres-illicites-liberes?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "12:00",
-     "texte": "Ebola en RDC : l’ONU réclame un cessez-le-feu face aux violences",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159963"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "17:56",
-     "texte": "L'escalade de la violence en RDC rend \"presque impossible\" la lutte contre Ebola, selon l'OMS",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-escalade-de-la-violence-en-rdc-rend-presque-impossible-la-lutte-contre-ebola-selon-l-oms_8316981.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -1150,6 +1150,42 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-09",
+     "heure": "16:34",
+     "texte": "Sahel: neuf pays européens veulent renouer le dialogue avec les juntes, la France s’y oppose",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261209-sahel-neuf-pays-europ%C3%A9ens-veulent-renouer-le-dialogue-avec-les-juntes-la-france-s-y-oppose"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "heure": "14:03",
+     "texte": "Niger : Des ressortissants arabes expulsés vers le Tchad",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-niger-des-ressortissants-arabes-expuls%C3%A9s-vers-le-tchad"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "heure": "13:44",
+     "texte": "Niger : la communauté arabe Mahamid sommée de quitter le pays",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-niger-la-communaut%C3%A9-arabe-mahamid-somm%C3%A9e-de-quitter-le-pays"
+      }
+     ]
+    },
+    {
      "date": "2026-12-08",
      "heure": "18:20",
      "texte": "Mali: un camion saute sur un engin explosif, dix personnes tuées près de Sévaré",
@@ -1182,30 +1218,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-neuf-pays-europ%C3%A9ens-veulent-relancer-le-dialogue-avec-les-r%C3%A9gimes-militaires-du-sahel"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "03:49",
-     "texte": "Burkina Faso: le gouvernement reprend la main sur la filière coton",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261206-burkina-faso-le-gouvernement-reprend-la-main-sur-la-fili%C3%A8re-coton"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "08:22",
-     "texte": "« Si le Burkina ne leur convient pas… » : les étudiants burkinabés de retour au pays rappelés à l’ordre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/si-le-burkina-ne-leur-convient-pas-les-etudiants-burkinabes-de-retour-au-pays-rappeles-a-l-ordre-20261204"
       }
      ]
     }
@@ -1407,6 +1419,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-09",
+     "heure": "16:47",
+     "texte": "Après la prise d’otages meurtrière au Baloutchistan, les accusations du Pakistan contre l’Afghanistan et l’Inde",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/09/apres-la-prise-d-otages-meurtriere-au-baloutchistan-les-accusations-du-pakistan-contre-l-afghanistan-et-l-inde_6819820_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-08",
      "heure": "23:52",
      "texte": "L'Afghanistan dit avoir lancé des frappes aériennes de représailles sur le Pakistan",
@@ -1463,18 +1487,6 @@
       {
        "nom": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/4268622-20261208-afghanistan-plus-30-morts-apres-frappe-pakistan?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "10:21",
-     "texte": "Le Pakistan annonce avoir mené un bombardement en Afghanistan et affirme avoir tué plus de 30 personnes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/08/le-pakistan-annonce-avoir-mene-un-bombardement-en-afghanistan-et-affirme-avoir-tue-plus-de-30-personnes_6819456_3210.html"
       }
      ]
     }
@@ -1793,7 +1805,20 @@
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-09",
+     "heure": "09:23",
+     "texte": "La Corée du Nord a tiré plusieurs missiles balistiques en direction de la mer du Japon, selon l’armée sud-coréenne",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/09/la-coree-du-nord-a-tire-plusieurs-missiles-balistiques-en-direction-de-la-mer-du-japon-selon-l-armee-sud-coreenne_6819763_3210.html"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "taiwan",
@@ -1929,6 +1954,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-09",
+     "heure": "09:23",
+     "texte": "La Corée du Nord a tiré plusieurs missiles balistiques en direction de la mer du Japon, selon l’armée sud-coréenne",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/09/la-coree-du-nord-a-tire-plusieurs-missiles-balistiques-en-direction-de-la-mer-du-japon-selon-l-armee-sud-coreenne_6819763_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-08",
      "heure": "20:00",
      "texte": "« Incohérences » : originaire de la Sarthe, la journaliste Anne-Isabelle Tollet est accusée d’avoir inventé son séjour en Corée du Nord",
@@ -1985,18 +2022,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/asie-pacifique/20261205-en-faisant-inscrire-le-taekwondo-au-patrimoine-culturel-immat%C3%A9riel-de-l-unesco-pyongyang-devance-s%C3%A9oul"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "heure": "20:00",
-     "texte": "Kim Jong-un : une escapade chinoise en grande pompe",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/coree-du-nord/kim-jong-un/kim-jong-un-une-escapade-chinoise-en-grande-pompe_8315316.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -2173,6 +2198,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-09",
+     "heure": "16:43",
+     "texte": "INFO OUEST-FRANCE. Procès du financement libyen : Nicolas Sarkozy et ses ex-ministres se pourvoient en cassation, Alexandre Djouhri renonce",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/politique/nicolas-sarkozy/info-ouest-france-proces-libyen-nicolas-sarkozy-et-ses-ex-ministres-ont-forme-un-pourvoi-en-cassation-alexandre-djouhri-renonce-a15cec48-f25a-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-08",
      "heure": "16:42",
      "texte": "Libye : la France annonce rouvrir un consulat à Benghazi, qu’elle avait fermé depuis plus de quarante ans",
@@ -2275,6 +2312,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-09",
+     "heure": "09:52",
+     "texte": "Syrie : Deux ans après sa fuite en Russie, que devient Bachar El-Assad ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/syrie/4268828-20261209-syrie-deux-ans-apres-fuite-russie-devient-bachar-el-assad?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
      "date": "2026-12-08",
      "heure": "22:23",
      "texte": "\"C'est symboliquement important\" : l'ancien général syrien Bassam al-Hassan, soupçonné d'avoir joué un rôle clé dans le massacre au gaz sarin près de Damas en 2013, poursuivi en France",
@@ -2331,18 +2380,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-syrie-en-banlieue-de-damas-des-destructions-encore-trop-pr%C3%A9sentes"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "15:15",
-     "texte": "En Syrie, deux ans après Assad, la liberté célébrée malgré l’immense chantier",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-en-syrie-deux-ans-apr%C3%A8s-assad-la-libert%C3%A9-c%C3%A9l%C3%A9br%C3%A9e-malgr%C3%A9-l-immense-chantier"
       }
      ]
     }
