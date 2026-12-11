@@ -1,9 +1,9 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-11T00:18:01+00:00",
-  "verification": "2026-12-11T00:18:01+00:00",
+  "genere": "2026-12-11T15:18:09+00:00",
+  "verification": "2026-12-11T15:18:09+00:00",
   "mode": "mots-cles",
-  "sources_ok": 9,
+  "sources_ok": 10,
   "sources_total": 10
  },
  "situations": [
@@ -87,74 +87,74 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
-     "date": "2026-12-10",
-     "heure": "21:23",
-     "texte": "Un pont touché dans des frappes russes en cours sur la capitale ukrainienne, annonce le maire de Kiev",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-pont-touche-dans-des-frappes-russes-en-cours-sur-la-capitale-ukrainienne-annonce-le-maire-de-kiev_8324241.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "20:42",
-     "texte": "À Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "20:15",
-     "texte": "Guerre en Ukraine : frappes russes à Kiev… Le bilan du jeudi 10 décembre",
+     "date": "2026-12-11",
+     "heure": "14:44",
+     "texte": "Guerre en Ukraine : au moins 20 morts à Zaporijjia ; « attaque terroriste » à Kiev",
      "origine": "titre",
      "sources": [
       {
        "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1751-point-conflit-ukrainien-poutine-aujourdhui-20261210"
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1752-point-conflit-ukrainien-poutine-aujourdhui-20261211"
       }
      ]
     },
     {
-     "date": "2026-12-10",
-     "heure": "20:00",
-     "texte": "EN DIRECT, guerre en Ukraine : des frappes russes signalées à Kiev, Dnipro et Zaporijia ; le gouverneur de la banque centrale ukrainienne démissionne",
+     "date": "2026-12-11",
+     "heure": "14:30",
+     "texte": "Guerre en Ukraine : qu’est-ce que SkyShield, cette initiative française qui veut abattre les missiles russes ?",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-un-pont-touche-a-kiev-lors-d-une-attaque-russe_6818765_3210.html"
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-qu-est-ce-que-skyshield-cette-initiative-francaise-qui-veut-abattre-les-missiles-russes-20261211"
       }
      ]
     },
     {
-     "date": "2026-12-10",
-     "heure": "18:55",
-     "texte": "Guerre en Ukraine : Un Poutine sobre invite Zelensky à Moscou, la France franchement sceptique",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4269168-20261210-guerre-ukraine-poutine-sobre-invite-zelensky-moscou-france-franchement-sceptique?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:19",
-     "texte": "\"Prête\" à la reprise des négociations de paix en Ukraine, la France \"regrette que la Russie continue de se dérober\", selon Emmanuel Macron",
+     "date": "2026-12-11",
+     "heure": "14:28",
+     "texte": "Au moins 20 morts dans une frappe russe sur un bus dans le sud de l'Ukraine",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/prete-a-la-reprise-des-negociations-de-paix-en-ukraine-la-france-regrette-que-la-russie-continue-de-se-derober-selon-emmanuel-macron_8324031.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-20-morts-dans-une-frappe-russe-sur-un-bus-dans-le-sud-de-l-ukraine_8325324.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "14:28",
+     "texte": "EN DIRECT, guerre en Ukraine : à Zaporijia, une frappe russe contre un autobus fait 20 morts",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-a-zaporijia-une-frappe-russe-contre-un-autobus-fait-vingt-morts_6818765_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "12:32",
+     "texte": "Les suicides se multiplient parmi les troupes russes envoyées en Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-suicides-se-multiplient-parmi-les-troupes-russes-envoyees-en-ukraine_8325084.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "11:30",
+     "texte": "Cinq personnes sont mortes dans une frappe russe sur un taxi collectif dans le sud de l'Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/cinq-personnes-sont-mortes-dans-une-frappe-russe-sur-un-taxi-collectif-dans-le-sud-de-l-ukraine_8325111.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -228,6 +228,66 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-11",
+     "heure": "14:46",
+     "texte": "Affaibli par la guerre, l'Iran décrète un nouveau jour férié pour économiser l'énergie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/iran/affaibli-par-la-guerre-l-iran-decrete-un-nouveau-jour-ferie-pour-economiser-l-energie_8325366.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "14:36",
+     "texte": "Pour le directeur de l'Agence internationale de l'énergie atomique, la guerre américaine contre l'Iran \"n'a été qu'une perte de temps\"",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/iran/pour-le-directeur-de-l-agence-internationale-de-l-energie-atomique-la-guerre-americaine-contre-l-iran-n-a-ete-qu-une-perte-de-temps_8325039.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "12:53",
+     "texte": "L'Iran décrète un nouveau jour férié samedi pour économiser l'énergie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261211-l-iran-d%C3%A9cr%C3%A8te-un-nouveau-jour-f%C3%A9ri%C3%A9-samedi-pour-%C3%A9conomiser-l-%C3%A9nergie"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "11:55",
+     "texte": "En Iran, un nouveau jour férié décrété pour faire face aux pénuries d'énergie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261211-en-iran-un-nouveau-jour-f%C3%A9ri%C3%A9-d%C3%A9cr%C3%A9t%C3%A9-pour-faire-face-aux-p%C3%A9nuries-d-%C3%A9nergie"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "10:54",
+     "texte": "L’Iran décrète un nouveau jour férié pour économiser l’énergie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/11/l-iran-decrete-un-nouveau-jour-ferie-pour-economiser-l-energie_6820696_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-10",
      "heure": "20:21",
      "texte": "VIDÉO. Israël : Gaza, Iran, colonisation en Cisjordanie… Le nouveau Premier ministre va-t-il rompre avec Benyamin Netanyahou ?",
@@ -236,66 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "Ouest-France",
        "url": "https://www.ouest-france.fr/monde/israel/video-israel-gaza-iran-colonisation-en-cisjordanie-le-nouveau-premier-ministre-va-t-il-rompre-avec-benyamin-netanyahou-d3e0e3e5-e0d3-4a1d-af23-04ee0896bf93?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "17:14",
-     "texte": "Face aux pénuries d'énergie, l'Iran rationne l'électricité et ferme temporairement ses établissements scolaires",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/iran/face-aux-penuries-d-energie-l-iran-rationne-l-electricite-et-ferme-temporairement-ses-etablissements-scolaires_8323638.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "15:34",
-     "texte": "Détroit d’Ormuz : les pêcheurs iraniens paient le prix de la guerre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-d%C3%A9troit-d-ormuz-les-p%C3%AAcheurs-iraniens-paient-le-prix-de-la-guerre"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "05:07",
-     "texte": "Guerre au Moyen-Orient : l’Iran utiliserait Starlink, un gratte-ciel de Riyad frappé par les Houthistes… Le point sur la nuit",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-liran-utiliserait-starlink-un-gratte-ciel-de-riyad-frappe-par-les-houthistes-le-point-sur-la-nuit-ef1bbe68-f44f-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "23:06",
-     "texte": "«Rehearsals for a Revolution», la révolte intime de la documentariste iranienne Pegah Ahangarani",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-culture/20261209-rehearsals-for-a-revolution-la-r%C3%A9volte-intime-de-la-documentariste-iranienne-pegah-ahangarani"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "20:56",
-     "texte": "Iran : France 24 découvre une preuve que Téhéran utilise Starlink contre les États-Unis",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261209-iran-france-24-d%C3%A9couvre-une-preuve-que-t%C3%A9h%C3%A9ran-utilise-starlink-contre-les-%C3%A9tats-unis"
       }
      ]
     }
@@ -506,6 +506,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-11",
+     "heure": "13:28",
+     "texte": "Au Liban, le Hezbollah manifeste contre le pouvoir hors de ses bastions",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/11/au-liban-le-hezbollah-manifeste-contre-le-pouvoir-hors-de-ses-bastions_6820707_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "06:36",
+     "texte": "Fin de la Finul au Liban: dans le Sud, la paix sans vigiles?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261211-fin-de-la-finul-au-liban-dans-le-sud-la-paix-sans-vigiles"
+      }
+     ]
+    },
+    {
      "date": "2026-12-10",
      "heure": "17:08",
      "texte": "Liban : à Beyrouth, peu d’espoir de changement avec Eisenkot à la tête du gouvernement israélien",
@@ -550,30 +574,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261209-liban-l-%C3%A9tat-peut-il-tenir-t%C3%AAte-au-hezbollah"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "18:58",
-     "texte": "Liban : quelle issue au bras de fer \"existentiel\" entre le Hezbollah et le gouvernement ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261209-liban-quelle-issue-au-bras-de-fer-existentiel-entre-le-hezbollah-et-le-gouvernement"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "17:24",
-     "texte": "Le Liban doit être soutenu dans sa volonté de contenir le Hezbollah",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/a-vif/le-liban-doit-etre-soutenu-dans-sa-volonte-de-contenir-le-hezbollah-20261209"
       }
      ]
     }
@@ -796,6 +796,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-11",
+     "heure": "14:00",
+     "texte": "Au Soudan, une église médiévale révèle un pan méconnu de l’histoire du pays",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-au-soudan-une-%C3%A9glise-m%C3%A9di%C3%A9vale-r%C3%A9v%C3%A8le-un-pan-m%C3%A9connu-de-l-histoire-du-pays"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "09:30",
+     "texte": "La guerre au Soudan, épine dans le pied de Lana Nusseibeh, candidate émiratie à la tête de l’ONU",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/11/la-guerre-au-soudan-epine-dans-le-pied-de-lana-nusseibeh-candidate-emiratie-a-la-tete-de-l-onu_6820683_3212.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-10",
      "heure": "15:53",
      "texte": "Soudan: les États-Unis accentuent la pression sur les belligérants",
@@ -840,30 +864,6 @@ window.VIGIE_DATA={
       {
        "nom": "Libération",
        "url": "https://www.liberation.fr/international/afrique/guerre-au-soudan-human-rights-watch-documente-la-formation-et-le-deploiement-de-mercenaires-colombiens-par-abou-dhabi-20261208_LNMGA62ZLFBYVBKJETPVRSWD4Y/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "04:45",
-     "texte": "Soudan: une enquête révèle que les FSR et des mercenaires s'entraînent aux Émirats arabes unis",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261208-soudan-une-enqu%C3%AAte-r%C3%A9v%C3%A8lent-que-les-fsr-et-des-mercenaires-s-entra%C3%AEnent-aux-%C3%A9mirats-arabes-unis"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "heure": "20:00",
-     "texte": "«Partout où je regardais, je voyais mes enfants morts» : dans la région soudanaise du Nil Bleu, les civils fuient les drones tueurs des rebelles",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/partout-ou-je-regardais-je-voyais-mes-enfants-morts-dans-la-region-soudanaise-du-nil-bleu-les-civils-fuient-les-drones-tueurs-des-rebelles-20261204"
       }
      ]
     }
@@ -1018,6 +1018,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-11",
+     "heure": "14:19",
+     "texte": "Ebola : l’espoir des candidats-vaccins en RDC",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-ebola-l-espoir-des-candidats-vaccins-en-rdc"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "09:33",
+     "texte": "En RDC, l’épidémie de maladie à virus Ebola dépasse les 13 000 cas confirmés",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/11/en-rdc-l-epidemie-de-maladie-a-virus-ebola-depasse-les-13-000-cas-confirmes_6820684_3212.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-10",
      "heure": "14:44",
      "texte": "À l'ONU, les États-Unis haussent le ton contre la RDC et le Rwanda",
@@ -1062,30 +1086,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261209-en-rdc-un-troisi%C3%A8me-candidat-vaccin-contre-ebola-entre-en-phase-de-test-en-ituri"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "12:24",
-     "texte": "RDC: un deuxième footballeur meurt en plein match en moins d’une semaine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique-foot/20261209-rdc-un-deuxi%C3%A8me-footballeur-meurt-en-plein-match-en-moins-d-une-semaine"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "12:00",
-     "texte": "Ebola en RDC : face à une épidémie hors de contrôle, l’OMS réclame six mois de trêve",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159983"
       }
      ]
     }
@@ -1288,6 +1288,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-10",
+     "heure": "12:00",
+     "texte": "Myanmar : les cultures d’opium explosent sur fond de guerre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159989"
+      }
+     ]
+    },
+    {
      "date": "2026-12-07",
      "heure": "16:17",
      "texte": "Malgré la guerre civile, la Malaisie déterminée à expulser des Birmans dans leur pays",
@@ -1344,18 +1356,6 @@ window.VIGIE_DATA={
       {
        "nom": "Ouest-France",
        "url": "https://www.ouest-france.fr/monde/malaisie/la-malaisie-entame-une-nouvelle-vague-dexpulsions-de-migrants-vers-la-birmanie-c164989e-f1e5-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "02:23",
-     "texte": "La Malaisie démarre une nouvelle vague de renvoi de migrants vers la Birmanie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/asie-pacifique/20261207-la-malaisie-d%C3%A9marre-une-nouvelle-vague-de-renvoi-de-migrants-vers-la-birmanie"
       }
      ]
     }
@@ -1559,6 +1559,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-11",
+     "heure": "12:47",
+     "texte": "Somalie : l’incertitude plane sur Baidoa, après les combats",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-somalie-l-incertitude-plane-sur-baidoa-apr%C3%A8s-les-combats"
+      }
+     ]
+    },
+    {
      "date": "2026-12-10",
      "heure": "15:23",
      "texte": "Somalie : après la bataille de Baidoa, l’Etat fédéral en voie de dislocation",
@@ -1633,6 +1645,18 @@ window.VIGIE_DATA={
        "url": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261210-soudan-du-sud-une-structure-unique-prodigue-des-soins-palliatifs-%C3%A0-malakal"
       }
      ]
+    },
+    {
+     "date": "2026-12-10",
+     "heure": "12:00",
+     "texte": "Le Soudan du Sud de nouveau menacé par la famine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159988"
+      }
+     ]
     }
    ]
   },
@@ -1686,6 +1710,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-11",
+     "heure": "12:48",
+     "texte": "Chronique - En Haïti, les inquiétudes d’un hôpital face à l’intervention salvadorienne",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-chronique-haiti-inquietudes-hopital-intervention-salvadorienne"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "07:03",
+     "texte": "Haïti: derrière l'offensive contre les gangs, le flou règne sur l'opération salvadorienne",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261211-ha%C3%AFti-derri%C3%A8re-l-offensive-contre-les-gangs-le-flou-r%C3%A8gne-sur-l-op%C3%A9ration-salvadorienne"
+      }
+     ]
+    },
+    {
      "date": "2026-12-10",
      "heure": "15:07",
      "texte": "Haïti: la médiatisation de la guerre contre les gangs attise la désinformation",
@@ -1730,18 +1778,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/am%C3%A9riques/20261207-haiti-bebes-inquietudes-hopital-cite-soleil-fontaine-intervention-salvador"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "20:31",
-     "texte": "\"C'est notre président maintenant\" : en Haïti, Nayib Bukele acclamé par les habitants de Port-au-Prince après l'envoi de soldats salvadoriens face aux gangs",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/c-est-notre-president-maintenant-en-haiti-nayib-bukele-acclame-par-les-habitants-de-port-au-prince-apres-l-envoi-de-soldats-salvadoriens-face-aux-gangs_8317491.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -2016,6 +2052,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-11",
+     "heure": "09:00",
+     "texte": "Kim Jong-un : comment le jeune tyran de la Corée du Nord a mis le monde à ses pieds",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/kim-jong-un-comment-le-jeune-tyran-de-la-coree-du-nord-a-mis-le-monde-a-ses-pieds-20261211"
+      }
+     ]
+    },
+    {
      "date": "2026-12-09",
      "heure": "09:23",
      "texte": "La Corée du Nord a tiré plusieurs missiles balistiques en direction de la mer du Japon, selon l’armée sud-coréenne",
@@ -2072,18 +2120,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/coree-du-nord/ce-que-l-on-sait-des-accusations-contre-la-journaliste-anne-isabelle-tollet-soupconnee-d-avoir-invente-sa-participation-a-un-marathon-en-coree-du-nord_8316963.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "14:03",
-     "texte": "En faisant inscrire le taekwondo au patrimoine culturel immatériel de l'Unesco, Pyongyang devance Séoul",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261205-en-faisant-inscrire-le-taekwondo-au-patrimoine-culturel-immat%C3%A9riel-de-l-unesco-pyongyang-devance-s%C3%A9oul"
       }
      ]
     }
@@ -2272,6 +2308,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-11",
+     "heure": "05:30",
+     "texte": "La Crète démunie face à la hausse des arrivées de migrants de Libye : « Nous ne voulons pas d’une structure permanente qui pourrait créer un appel d’air »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/11/la-crete-demunie-face-a-la-hausse-des-arrivees-de-migrants-de-libye-nous-ne-voulons-pas-d-une-structure-permanente-qui-pourrait-creer-un-appel-d-air_6820659_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-09",
      "heure": "19:55",
      "texte": "Les déboires de la Turquie en Libye",
@@ -2328,18 +2376,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261207-report-du-sommet-turquie-afrique-ankara-n-a-pas-r%C3%A9ussi-%C3%A0-r%C3%A9unir-les-deux-parties-libyennes"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "heure": "16:40",
-     "texte": "Guerre en Ukraine : la Libye, otage de l’escalade entre Kiev et Moscou",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/guerre-en-ukraine-la-libye-otage-de-l-escalade-entre-kiev-et-moscou-20261204"
       }
      ]
     }
@@ -2636,6 +2672,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-11",
+     "heure": "13:43",
+     "texte": "Le budget du Venezuela en hausse sous l'effet des investissements pétroliers",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261211-le-budget-du-venezuela-en-hausse-sous-l-effet-des-investissements-p%C3%A9troliers"
+      }
+     ]
+    },
+    {
      "date": "2026-12-07",
      "heure": "21:30",
      "texte": "Venezuela : 36 milliards de dollars de corruption attribués au couple Maduro, selon une ONG",
@@ -2692,18 +2740,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-venezuela-le-convoi-de-l-opposante-machado-caillass%C3%A9-rodriguez-appelle-au-calme"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "05:20",
-     "texte": "Venezuela : le convoi de l’opposante Maria Corina Machado, qui prône des élections libres, caillassé",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/06/venezuela-le-convoi-de-l-opposante-maria-corina-machado-qui-prone-des-elections-libres-caillasse_6818778_3210.html"
       }
      ]
     }
