@@ -1,9 +1,9 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-10T06:55:40+00:00",
-  "verification": "2026-12-10T06:55:40+00:00",
+  "genere": "2026-12-11T00:18:01+00:00",
+  "verification": "2026-12-11T00:18:01+00:00",
   "mode": "mots-cles",
-  "sources_ok": 10,
+  "sources_ok": 9,
   "sources_total": 10
  },
  "situations": [
@@ -88,73 +88,73 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-10",
-     "heure": "05:54",
-     "texte": "Guerre en Ukraine : Vladimir Poutine tient sa conférence de fin d’année, visite du patron du FBI à Moscou… Le point sur la nuit",
+     "heure": "21:23",
+     "texte": "Un pont touché dans des frappes russes en cours sur la capitale ukrainienne, annonce le maire de Kiev",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-vladimir-poutine-tient-sa-conference-de-fin-dannee-visite-du-patron-du-fbi-a-moscou-le-point-sur-la-nuit-5e1f7dae-f45a-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-pont-touche-dans-des-frappes-russes-en-cours-sur-la-capitale-ukrainienne-annonce-le-maire-de-kiev_8324241.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "heure": "04:33",
-     "texte": "Guerre en Ukraine : Vladimir Poutine fait de « la libération de Donetsk » une priorité, selon le ministère de la défense russe",
+     "heure": "20:42",
+     "texte": "À Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "heure": "20:15",
+     "texte": "Guerre en Ukraine : frappes russes à Kiev… Le bilan du jeudi 10 décembre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1751-point-conflit-ukrainien-poutine-aujourdhui-20261210"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "heure": "20:00",
+     "texte": "EN DIRECT, guerre en Ukraine : des frappes russes signalées à Kiev, Dnipro et Zaporijia ; le gouverneur de la banque centrale ukrainienne démissionne",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-vladimir-poutine-tient-jeudi-sa-traditionnelle-grande-conference-de-fin-d-annee_6818765_3210.html"
+       "url": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-un-pont-touche-a-kiev-lors-d-une-attaque-russe_6818765_3210.html"
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "heure": "04:00",
-     "texte": "Ukraine : à l’aube d’un nouvel hiver, où en sont les négociations ?",
+     "heure": "18:55",
+     "texte": "Guerre en Ukraine : Un Poutine sobre invite Zelensky à Moscou, la France franchement sceptique",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/podcasts/article/2026/12/10/ukraine-a-l-aube-d-un-nouvel-hiver-ou-en-sont-les-negociations_6820114_5463015.html"
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4269168-20261210-guerre-ukraine-poutine-sobre-invite-zelensky-moscou-france-franchement-sceptique?at_medium=display&at_campaign=149"
       }
      ]
     },
     {
      "date": "2026-12-10",
-     "heure": "01:17",
-     "texte": "En direct : l'Ukraine au menu de la conférence annuelle de Vladimir Poutine",
+     "heure": "18:19",
+     "texte": "\"Prête\" à la reprise des négociations de paix en Ukraine, la France \"regrette que la Russie continue de se dérober\", selon Emmanuel Macron",
      "origine": "titre",
      "sources": [
       {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261210-en-direct-ukraine-russie-conference-annuelle-vladimir-poutine-zelensky"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "00:39",
-     "texte": "Vladimir Poutine attendu pour sa conférence annuelle sur fond de guerre en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261210-vladimir-poutine-attendu-pour-sa-conf%C3%A9rence-annuelle-sur-fond-de-guerre-en-ukraine"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "21:45",
-     "texte": "Russie : 8 morts et 77 blessés dans une lors d’une attaque ukrainienne",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/europe/russie-8-morts-et-77-blesses-dans-une-lors-dune-attaque-ukrainienne-20261209_T42SDIZIENH2HJKL5IRNU2D6E4/"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/prete-a-la-reprise-des-negociations-de-paix-en-ukraine-la-france-regrette-que-la-russie-continue-de-se-derober-selon-emmanuel-macron_8324031.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -229,6 +229,42 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-10",
+     "heure": "20:21",
+     "texte": "VIDÉO. Israël : Gaza, Iran, colonisation en Cisjordanie… Le nouveau Premier ministre va-t-il rompre avec Benyamin Netanyahou ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/israel/video-israel-gaza-iran-colonisation-en-cisjordanie-le-nouveau-premier-ministre-va-t-il-rompre-avec-benyamin-netanyahou-d3e0e3e5-e0d3-4a1d-af23-04ee0896bf93?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "heure": "17:14",
+     "texte": "Face aux pénuries d'énergie, l'Iran rationne l'électricité et ferme temporairement ses établissements scolaires",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/iran/face-aux-penuries-d-energie-l-iran-rationne-l-electricite-et-ferme-temporairement-ses-etablissements-scolaires_8323638.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "heure": "15:34",
+     "texte": "Détroit d’Ormuz : les pêcheurs iraniens paient le prix de la guerre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-d%C3%A9troit-d-ormuz-les-p%C3%AAcheurs-iraniens-paient-le-prix-de-la-guerre"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
      "heure": "05:07",
      "texte": "Guerre au Moyen-Orient : l’Iran utiliserait Starlink, un gratte-ciel de Riyad frappé par les Houthistes… Le point sur la nuit",
      "origine": "titre",
@@ -260,42 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261209-iran-france-24-d%C3%A9couvre-une-preuve-que-t%C3%A9h%C3%A9ran-utilise-starlink-contre-les-%C3%A9tats-unis"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "20:47",
-     "texte": "Mohammed Ali al-Hassani, du play-boy des clubs huppés londoniens au terroriste présumé pour le compte de l’Iran",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/mohammed-ali-al-hassani-du-play-boy-des-clubs-huppes-londoniens-au-terroriste-presume-pour-le-compte-de-l-iran-20261209"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "17:15",
-     "texte": "«Téhéran a perdu le contrôle de ses finances» : l’Iran ferme ses administrations, étranglé par les pénuries d’énergie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/conjoncture/teheran-a-perdu-le-controle-de-ses-finances-l-iran-ferme-ses-administrations-etrangle-par-les-penuries-d-energie-20261209"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "15:30",
-     "texte": "Pénuries d’énergie : l’Iran décrète un jour férié pour faire des économies",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/conflit-israel-iran/penuries-d-energie-l-iran-decrete-un-jour-ferie-pour-faire-des-economies_8321898.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -365,74 +365,74 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
-     "date": "2026-12-09",
-     "heure": "21:00",
-     "texte": "Gaza, pris au piège dans les ruines",
+     "date": "2026-12-10",
+     "heure": "22:48",
+     "texte": "Après l’investiture de Gadi Eisenkot, l’Europe espère un « nouveau chapitre », Washington parle de Gaza, le Hamas promet de « résister »",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/palestine/gaza/gaza-pris-au-piege-dans-les-ruines_8322336.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/israel/apres-linvestiture-de-gadi-eisenkot-leurope-espere-un-nouveau-chapitre-washington-parle-de-gaza-le-hamas-promet-de-resister-7f82d932-f4e6-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "heure": "20:17",
-     "texte": "\"On a vraiment peur que tout s'effondre sur nous\" : les Gazaouis se réfugient dans les ruines de l'enclave au péril de leur vie pour échapper aux inondations",
+     "date": "2026-12-10",
+     "heure": "20:21",
+     "texte": "VIDÉO. Israël : Gaza, Iran, colonisation en Cisjordanie… Le nouveau Premier ministre va-t-il rompre avec Benyamin Netanyahou ?",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/palestine/gaza/on-a-vraiment-peur-que-tout-s-effondre-sur-nous-les-gazaouis-se-refugient-dans-les-ruines-de-l-enclave-au-peril-de-leur-vie-pour-echapper-aux-inondations_8322294.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/israel/video-israel-gaza-iran-colonisation-en-cisjordanie-le-nouveau-premier-ministre-va-t-il-rompre-avec-benyamin-netanyahou-d3e0e3e5-e0d3-4a1d-af23-04ee0896bf93?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "heure": "11:41",
-     "texte": "A Gaza, plus de 100 000 tentes ont été inondées ou endommagées par les intempéries, affectant plus de 220 000 personnes",
+     "date": "2026-12-10",
+     "heure": "18:01",
+     "texte": "A Gaza, les images des intempéries dont les répercussions continuent de faire des victimes",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/palestine/gaza/a-gaza-plus-de-100-000-tentes-ont-ete-inondees-ou-endommagees-par-les-intemperies-affectant-plus-de-220-000-personnes_8320557.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/video/2026/12/10/a-gaza-les-images-des-intemperies-dont-les-repercutions-continuent-de-faire-des-victimes_6820377_3210.html"
       }
      ]
     },
     {
-     "date": "2026-12-09",
-     "heure": "09:41",
-     "texte": "Journal d’une Gazaouie : «J’espère qu’un jour, la pluie redeviendra simplement la pluie. Ni une catastrophe, ni un titre à la une, ni un nouveau test de survie»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/journal-dune-gazaouie-jespere-quun-jour-la-pluie-redeviendra-simplement-la-pluie-ni-une-catastrophe-ni-un-titre-a-la-une-ni-un-nouveau-test-de-survie-20261209_QJXCKDE23VFRLH7BYREUAIPIBQ/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "18:41",
-     "texte": "Gaza : MSF dénonce une pénurie d’eau « délibérément provoquée » par Israël",
+     "date": "2026-12-10",
+     "heure": "17:18",
+     "texte": "NAZA : Le film sur les crimes israéliens à Gaza accusé de manipuler les sous-titres",
      "origine": "titre",
      "sources": [
       {
        "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/israel/4268751-20261208-gaza-msf-denonce-penurie-eau-deliberement-provoquee-israel?at_medium=display&at_campaign=149"
+       "url": "https://www.20minutes.fr/monde/israel/4269188-20261210-naza-film-crimes-israeliens-gaza-accuse-manipuler-sous-titres?at_medium=display&at_campaign=149"
       }
      ]
     },
     {
-     "date": "2026-12-08",
-     "heure": "14:43",
-     "texte": "Amnesty International récompense plusieurs «Ambassadeurs de la conscience» en faveur de Gaza",
+     "date": "2026-12-10",
+     "heure": "16:56",
+     "texte": "Gaza: cinq morts en lien avec les intempéries",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/amnesty-international-recompense-plusieurs-ambassadeurs-de-la-conscience-en-faveur-de-gaza-20261208_J6UTGMDAHVHYDIWJR5YS2IAYI4/"
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261210-gaza-cinq-morts-en-lien-avec-les-intemp%C3%A9ries"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "heure": "15:47",
+     "texte": "Gaza, Cisjordanie occupée, isolement international : qu'attendre du gouvernement Eisenkot ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261210-gaza-cisjordanie-occup%C3%A9e-isolement-international-qu-attendre-gouvernement-eisenkot-israel-palestine"
       }
      ]
     }
@@ -507,6 +507,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-10",
+     "heure": "17:08",
+     "texte": "Liban : à Beyrouth, peu d’espoir de changement avec Eisenkot à la tête du gouvernement israélien",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-liban-%C3%A0-beyrouth-peu-d-espoir-de-changement-avec-eisenkot-%C3%A0-la-t%C3%AAte-du-gouvernement-isra%C3%A9lien"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
      "heure": "05:17",
      "texte": "Liban: en poursuivant sa mobilisation dans la rue, le Hezbollah prend un pari risqué",
      "origine": "titre",
@@ -562,18 +574,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/a-vif/le-liban-doit-etre-soutenu-dans-sa-volonte-de-contenir-le-hezbollah-20261209"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "17:05",
-     "texte": "Liban : face aux partisans du Hezbollah, l’État à l’épreuve de ses limites",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/liban-face-aux-partisans-du-hezbollah-l-etat-a-lepreuve-de-ses-limites-20261209"
       }
      ]
     }
@@ -796,6 +796,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-10",
+     "heure": "15:53",
+     "texte": "Soudan: les États-Unis accentuent la pression sur les belligérants",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261210-soudan-les-%C3%A9tats-unis-accentuent-la-pression-sur-les-bellig%C3%A9rants"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "heure": "14:58",
+     "texte": "Soudan: le général Hemedti, chef des FSR, défend son action dans une rare interview",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261210-soudan-le-g%C3%A9n%C3%A9ral-hemedti-chef-des-fsr-d%C3%A9fend-son-action-dans-une-rare-interview"
+      }
+     ]
+    },
+    {
      "date": "2026-12-09",
      "heure": "12:00",
      "texte": "Du Soudan à l’Ukraine, l’ONU alerte sur l’aggravation des violences contre les civils",
@@ -840,30 +864,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/partout-ou-je-regardais-je-voyais-mes-enfants-morts-dans-la-region-soudanaise-du-nil-bleu-les-civils-fuient-les-drones-tueurs-des-rebelles-20261204"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "heure": "17:29",
-     "texte": "Pourquoi les Emirats claquent la porte de la médiation internationale sur le Soudan",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/afrique/pourquoi-les-emirats-claquent-la-porte-de-la-mediation-internationale-sur-le-soudan-20261204_E6M23EYOOVFYXKH5Q2YE5A3INI/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "heure": "15:45",
-     "texte": "«Un incident involontaire pourrait déclencher un conflit ouvert» : le Soudan accuse l’Éthiopie de servir de base arrière aux rebelles des FSR",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/un-incident-involontaire-pourrait-declencher-un-conflit-ouvert-le-soudan-accuse-l-ethiopie-de-servir-de-base-arriere-aux-rebelles-des-fsr-20261204"
       }
      ]
     }
@@ -1018,6 +1018,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-10",
+     "heure": "14:44",
+     "texte": "À l'ONU, les États-Unis haussent le ton contre la RDC et le Rwanda",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261210-%C3%A0-l-onu-les-%C3%A9tats-unis-haussent-le-ton-contre-la-rdc-et-le-rwanda"
+      }
+     ]
+    },
+    {
      "date": "2026-12-09",
      "heure": "18:49",
      "texte": "En RD-Congo, les violences mettent à mal la lutte contre Ebola : « Ça donne l’impression d’un scénario catastrophe »",
@@ -1074,18 +1086,6 @@ window.VIGIE_DATA={
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1159983"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "12:00",
-     "texte": "Est de la RDC : les violences fragilisent la riposte contre Ebola",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159971"
       }
      ]
     }
@@ -1431,6 +1431,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-10",
+     "heure": "08:57",
+     "texte": "Entre Pakistan et Afghanistan, le conflit s’envenime encore",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/entre-pakistan-et-afghanistan-le-conflit-s-envenime-encore-20261210"
+      }
+     ]
+    },
+    {
      "date": "2026-12-09",
      "heure": "18:34",
      "texte": "Afghanistan: les talibans revendiquent une frappe contre les renseignements pakistanais, Islamabad dément",
@@ -1489,18 +1501,6 @@ window.VIGIE_DATA={
        "url": "https://www.lemonde.fr/international/article/2026/12/09/l-afghanistan-annonce-avoir-mene-des-frappes-de-represailles-meurtrieres-au-pakistan_6819561_3210.html"
       }
      ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "14:22",
-     "texte": "Afghanistan : une cible bombardée par le Pakistan après l'attaque meurtrière contre une mine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/asie-pacifique/20261208-afghanistan-une-cible-bombard%C3%A9e-par-le-pakistan-apr%C3%A8s-l-attaque-meurtri%C3%A8re-contre-une-mine"
-      }
-     ]
     }
    ]
   },
@@ -1557,7 +1557,20 @@ window.VIGIE_DATA={
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-10",
+     "heure": "15:23",
+     "texte": "Somalie : après la bataille de Baidoa, l’Etat fédéral en voie de dislocation",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/afrique/somalie-apres-la-bataille-de-baidoa-letat-federal-en-voie-de-dislocation-20261210_G6CPZOQJLFES3DPLR674LYEBQE/"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "soudan-du-sud",
@@ -1608,7 +1621,20 @@ window.VIGIE_DATA={
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-10",
+     "heure": "23:02",
+     "texte": "Soudan du Sud: une structure unique prodigue des soins palliatifs à Malakal",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261210-soudan-du-sud-une-structure-unique-prodigue-des-soins-palliatifs-%C3%A0-malakal"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "haiti",
@@ -1659,6 +1685,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-10",
+     "heure": "15:07",
+     "texte": "Haïti: la médiatisation de la guerre contre les gangs attise la désinformation",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261210-ha%C3%AFti-la-m%C3%A9diatisation-de-la-guerre-contre-les-gangs-attise-la-d%C3%A9sinformation"
+      }
+     ]
+    },
     {
      "date": "2026-12-08",
      "heure": "12:00",
@@ -2696,7 +2734,7 @@ window.VIGIE_DATA={
    "sauf": [],
    "duree": "ponctuel",
    "origine": "initial",
-   "archivee": false,
+   "archivee": true,
    "evenements": [
     {
      "date": "2026-11-19",
