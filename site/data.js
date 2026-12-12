@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-11T15:18:09+00:00",
-  "verification": "2026-12-11T15:18:09+00:00",
+  "genere": "2026-12-12T07:45:12+00:00",
+  "verification": "2026-12-12T07:45:12+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -87,74 +87,74 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
-     "date": "2026-12-11",
-     "heure": "14:44",
-     "texte": "Guerre en Ukraine : au moins 20 morts à Zaporijjia ; « attaque terroriste » à Kiev",
+     "date": "2026-12-12",
+     "heure": "06:40",
+     "texte": "Guerre en Ukraine : des trêves pour les fêtes et un échange de prisonniers en discussion",
      "origine": "titre",
      "sources": [
       {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1752-point-conflit-ukrainien-poutine-aujourdhui-20261211"
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-guerre-en-ukraine-des-tr%C3%AAves-pour-les-f%C3%AAtes-et-un-%C3%A9change-de-prisonniers-en-discussion"
       }
      ]
     },
     {
-     "date": "2026-12-11",
-     "heure": "14:30",
-     "texte": "Guerre en Ukraine : qu’est-ce que SkyShield, cette initiative française qui veut abattre les missiles russes ?",
+     "date": "2026-12-12",
+     "heure": "06:30",
+     "texte": "Provocations dans le ciel polonais, ambassade allemande touchée à Kiev… La Russie va-t-elle malgré elle relancer l’initiative Sky Shield ?",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-qu-est-ce-que-skyshield-cette-initiative-francaise-qui-veut-abattre-les-missiles-russes-20261211"
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/europe/ukraine/provocations-dans-le-ciel-polonais-ambassade-allemande-touchee-a-kiev-la-russie-va-t-elle-malgre-elle-relancer-linitiative-sky-shield-b6f01044-efb7-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     },
     {
-     "date": "2026-12-11",
-     "heure": "14:28",
-     "texte": "Au moins 20 morts dans une frappe russe sur un bus dans le sud de l'Ukraine",
+     "date": "2026-12-12",
+     "heure": "05:55",
+     "texte": "Guerre en Ukraine : frappes meurtrières à Zaporijjia, attentat à Kiev, deux courtes trêves annoncées… Le point sur la nuit",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-20-morts-dans-une-frappe-russe-sur-un-bus-dans-le-sud-de-l-ukraine_8325324.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-frappes-meurtrieres-a-zaporijjia-attentat-a-kiev-deux-courtes-treves-annoncees-le-point-sur-la-nuit-0cc4241a-f5ee-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     },
     {
-     "date": "2026-12-11",
-     "heure": "14:28",
-     "texte": "EN DIRECT, guerre en Ukraine : à Zaporijia, une frappe russe contre un autobus fait 20 morts",
+     "date": "2026-12-12",
+     "heure": "04:30",
+     "texte": "Guerre en Ukraine : A Zaporijia, où le bourdonnement mortel des drones va croissant, « on comprend à quel point les Russes veulent nous détruire »",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-a-zaporijia-une-frappe-russe-contre-un-autobus-fait-vingt-morts_6818765_3210.html"
+       "url": "https://www.lemonde.fr/international/article/2026/12/12/guerre-en-ukraine-a-zaporijia-ou-le-bourdonnement-mortel-des-drones-va-croissant-on-comprend-a-quel-point-les-russes-veulent-nous-detruire_6821106_3210.html"
       }
      ]
     },
     {
-     "date": "2026-12-11",
-     "heure": "12:32",
-     "texte": "Les suicides se multiplient parmi les troupes russes envoyées en Ukraine",
+     "date": "2026-12-12",
+     "heure": "04:00",
+     "texte": "Donald Trump se félicite du « merveilleux cadeau » de Vladimir Poutine : une trêve de quelques jours en Ukraine aux contours incertains",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-suicides-se-multiplient-parmi-les-troupes-russes-envoyees-en-ukraine_8325084.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/12/donald-trump-se-felicite-du-merveilleux-cadeau-de-vladimir-poutine-une-treve-de-quelques-jours-en-ukraine-aux-contours-incertains_6821041_3210.html"
       }
      ]
     },
     {
-     "date": "2026-12-11",
-     "heure": "11:30",
-     "texte": "Cinq personnes sont mortes dans une frappe russe sur un taxi collectif dans le sud de l'Ukraine",
+     "date": "2026-12-12",
+     "heure": "00:42",
+     "texte": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky affirme que le suspect de l’attentat de Kiev a des « liens avec la Russie »",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/cinq-personnes-sont-mortes-dans-une-frappe-russe-sur-un-taxi-collectif-dans-le-sud-de-l-ukraine_8325111.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/12/en-direct-guerre-en-ukraine-volodymyr-zelensky-affirme-que-le-suspect-de-l-attentat-a-kiev-a-des-liens-avec-la-russie_6818765_3210.html"
       }
      ]
     }
@@ -228,6 +228,54 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-12",
+     "heure": "04:07",
+     "texte": "Iran : « Personne ne sait qui décide véritablement »… Mais où est passé le guide suprême Mojtaba Khamenei ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4269399-20261212-iran-personne-sait-decide-veritablement-passe-guide-supreme-mojtaba-khamenei?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "18:39",
+     "texte": "En Iran, les pénuries de gaz et de médicaments pourraient nourrir la contestation",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261211-en-iran-les-p%C3%A9nuries-de-gaz-et-de-m%C3%A9dicaments-pourraient-nourrir-la-contestation"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "18:20",
+     "texte": "\"Nous devons encore économiser 20% d'énergie pour traverser la période hivernale\" : en Iran, la crise de l'énergie s'aggrave",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/iran/nous-devons-encore-economiser-20-d-energie-pour-traverser-la-periode-hivernale-en-iran-la-crise-de-l-energie-s-aggrave_8325600.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "15:49",
+     "texte": "Que change le départ de Benyamin Nétanyahou dans les relations avec les Etats-Unis, l'Iran et l'Europe ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/israel/que-change-le-depart-de-benyamin-netanyahou-dans-les-relations-avec-les-etats-unis-l-iran-et-l-europe_8325405.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
      "date": "2026-12-11",
      "heure": "14:46",
      "texte": "Affaibli par la guerre, l'Iran décrète un nouveau jour férié pour économiser l'énergie",
@@ -248,54 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/iran/pour-le-directeur-de-l-agence-internationale-de-l-energie-atomique-la-guerre-americaine-contre-l-iran-n-a-ete-qu-une-perte-de-temps_8325039.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "12:53",
-     "texte": "L'Iran décrète un nouveau jour férié samedi pour économiser l'énergie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261211-l-iran-d%C3%A9cr%C3%A8te-un-nouveau-jour-f%C3%A9ri%C3%A9-samedi-pour-%C3%A9conomiser-l-%C3%A9nergie"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "11:55",
-     "texte": "En Iran, un nouveau jour férié décrété pour faire face aux pénuries d'énergie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261211-en-iran-un-nouveau-jour-f%C3%A9ri%C3%A9-d%C3%A9cr%C3%A9t%C3%A9-pour-faire-face-aux-p%C3%A9nuries-d-%C3%A9nergie"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "10:54",
-     "texte": "L’Iran décrète un nouveau jour férié pour économiser l’énergie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/11/l-iran-decrete-un-nouveau-jour-ferie-pour-economiser-l-energie_6820696_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "20:21",
-     "texte": "VIDÉO. Israël : Gaza, Iran, colonisation en Cisjordanie… Le nouveau Premier ministre va-t-il rompre avec Benyamin Netanyahou ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/israel/video-israel-gaza-iran-colonisation-en-cisjordanie-le-nouveau-premier-ministre-va-t-il-rompre-avec-benyamin-netanyahou-d3e0e3e5-e0d3-4a1d-af23-04ee0896bf93?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -365,6 +365,42 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-12",
+     "heure": "05:48",
+     "texte": "Guerre au Moyen-Orient : frappes meurtrières à Gaza, tirs houthistes sur l’Arabie saoudite, chute du pétrole… Le point sur la nuit",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-frappes-meurtrieres-a-gaza-tirs-houthistes-sur-larabie-saoudite-chute-du-petrole-le-point-sur-la-nuit-eebeffe4-f5e8-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "03:40",
+     "texte": "Israël: à Gaza, les Palestiniens prudents après l'arrivée au pouvoir de Gadi Eisenkot",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261212-isra%C3%ABl-%C3%A0-gaza-les-palestiniens-prudents-apr%C3%A8s-l-arriv%C3%A9e-au-pouvoir-de-gadi-eisenkot"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "19:45",
+     "texte": "Des frappes israéliennes font 10 morts dans la bande de Gaza, au lendemain de l'investiture du successeur de Benyamin Nétanyahou, Gadi Eisenkot",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/des-frappes-israeliennes-font-huit-morts-dans-la-bande-de-gaza-au-lendemain-de-l-investiture-du-successeur-de-benyamin-netanyahou-gadi-eisenkot_8325834.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
      "date": "2026-12-10",
      "heure": "22:48",
      "texte": "Après l’investiture de Gadi Eisenkot, l’Europe espère un « nouveau chapitre », Washington parle de Gaza, le Hamas promet de « résister »",
@@ -397,42 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/video/2026/12/10/a-gaza-les-images-des-intemperies-dont-les-repercutions-continuent-de-faire-des-victimes_6820377_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "17:18",
-     "texte": "NAZA : Le film sur les crimes israéliens à Gaza accusé de manipuler les sous-titres",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/israel/4269188-20261210-naza-film-crimes-israeliens-gaza-accuse-manipuler-sous-titres?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "16:56",
-     "texte": "Gaza: cinq morts en lien avec les intempéries",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261210-gaza-cinq-morts-en-lien-avec-les-intemp%C3%A9ries"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "15:47",
-     "texte": "Gaza, Cisjordanie occupée, isolement international : qu'attendre du gouvernement Eisenkot ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261210-gaza-cisjordanie-occup%C3%A9e-isolement-international-qu-attendre-gouvernement-eisenkot-israel-palestine"
       }
      ]
     }
@@ -507,6 +507,30 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-11",
+     "heure": "19:24",
+     "texte": "Nouveau gouvernement israélien, manifestations du Hezbollah, examen du budget français",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261211-nouveau-gouvernement-isra%C3%A9lien-manifestations-du-hezbollah-examen-du-budget-fran%C3%A7ais"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "15:45",
+     "texte": "Au Liban, le Hezbollah bloque les rues pour garder ses armes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/au-liban-le-hezbollah-bloque-les-rues-pour-garder-ses-armes-20261211"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
      "heure": "13:28",
      "texte": "Au Liban, le Hezbollah manifeste contre le pouvoir hors de ses bastions",
      "origine": "titre",
@@ -514,6 +538,18 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/11/au-liban-le-hezbollah-manifeste-contre-le-pouvoir-hors-de-ses-bastions_6820707_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "12:00",
+     "texte": "Au Liban, des réfugiés syriens réduits à brûler du plastique pour se chauffer",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159997"
       }
      ]
     },
@@ -538,42 +574,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-liban-%C3%A0-beyrouth-peu-d-espoir-de-changement-avec-eisenkot-%C3%A0-la-t%C3%AAte-du-gouvernement-isra%C3%A9lien"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "05:17",
-     "texte": "Liban: en poursuivant sa mobilisation dans la rue, le Hezbollah prend un pari risqué",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261210-liban-en-poursuivant-sa-mobilisation-dans-la-rue-le-hezbollah-prend-un-pari-risqu%C3%A9"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "20:19",
-     "texte": "Guerre au Moyen-Orient : l’armée libanaise face au Hezbollah… Ce qu’il faut retenir du mercredi 9 décembre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/liban-les-partisans-du-hezbollah-bloquent-les-principales-routes-autour-de-beyrouth-20261209"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "19:39",
-     "texte": "Liban : l'État peut-il tenir tête au Hezbollah ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261209-liban-l-%C3%A9tat-peut-il-tenir-t%C3%AAte-au-hezbollah"
       }
      ]
     }
@@ -642,6 +642,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-12",
+     "heure": "05:48",
+     "texte": "Guerre au Moyen-Orient : frappes meurtrières à Gaza, tirs houthistes sur l’Arabie saoudite, chute du pétrole… Le point sur la nuit",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-frappes-meurtrieres-a-gaza-tirs-houthistes-sur-larabie-saoudite-chute-du-petrole-le-point-sur-la-nuit-eebeffe4-f5e8-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "22:54",
+     "texte": "Yémen: plus de 100 combattants tués près de la ville de Taëz assiégée",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261211-y%C3%A9men-plus-de-100-combattants-tu%C3%A9s-pr%C3%A8s-de-la-ville-de-ta%C3%ABz-assi%C3%A9g%C3%A9e"
+      }
+     ]
+    },
+    {
      "date": "2026-12-10",
      "heure": "06:36",
      "texte": "Arabie saoudite : les Houthis du Yémen attaquent la capitale, 13 blessés recensés",
@@ -686,30 +710,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/les-missiles-etaient-juste-au-dessus-de-ma-maison-a-riyad-la-guerre-des-houthistes-franchit-un-nouveau-seuil-20261209"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "13:26",
-     "texte": "Une attaque houthie contre une tour de Riyad fait des blessés",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-une-attaque-houthie-contre-une-tour-de-riyad-fait-des-bless%C3%A9s"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "06:19",
-     "texte": "Arabie saoudite: un gratte-ciel emblématique de Riyad touché par une frappe houthie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261209-arabie-saoudite-un-gratte-ciel-embl%C3%A9matique-de-riyad-touch%C3%A9-par-une-frappe-houthie"
       }
      ]
     }
@@ -797,6 +797,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-11",
+     "heure": "17:24",
+     "texte": "Soudan : Une église médiévale révèle un pan méconnu de l’histoire du pays",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-soudan-une-%C3%A9glise-m%C3%A9di%C3%A9vale-r%C3%A9v%C3%A8le-un-pan-m%C3%A9connu-de-l-histoire-du-pays"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
      "heure": "14:00",
      "texte": "Au Soudan, une église médiévale révèle un pan méconnu de l’histoire du pays",
      "origine": "titre",
@@ -804,6 +816,30 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-au-soudan-une-%C3%A9glise-m%C3%A9di%C3%A9vale-r%C3%A9v%C3%A8le-un-pan-m%C3%A9connu-de-l-histoire-du-pays"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "12:00",
+     "texte": "Soudan : le Conseil de sécurité reconduit les sanctions, faute d’accord sur leur élargissement",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160000"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "12:00",
+     "texte": "La guerre au Soudan menace de déstabiliser l’Afrique centrale",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159998"
       }
      ]
     },
@@ -828,42 +864,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261210-soudan-les-%C3%A9tats-unis-accentuent-la-pression-sur-les-bellig%C3%A9rants"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "14:58",
-     "texte": "Soudan: le général Hemedti, chef des FSR, défend son action dans une rare interview",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261210-soudan-le-g%C3%A9n%C3%A9ral-hemedti-chef-des-fsr-d%C3%A9fend-son-action-dans-une-rare-interview"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "12:00",
-     "texte": "Du Soudan à l’Ukraine, l’ONU alerte sur l’aggravation des violences contre les civils",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159981"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "09:00",
-     "texte": "Guerre au Soudan : Human Rights Watch documente la formation et le déploiement de mercenaires colombiens par Abou Dhabi",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/afrique/guerre-au-soudan-human-rights-watch-documente-la-formation-et-le-deploiement-de-mercenaires-colombiens-par-abou-dhabi-20261208_LNMGA62ZLFBYVBKJETPVRSWD4Y/"
       }
      ]
     }
@@ -923,6 +923,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-12",
+     "heure": "03:45",
+     "texte": "Éthiopie: le débat sur les féminicides relancé après le meurtre de Firehiwot Gesese",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261212-%C3%A9thiopie-le-d%C3%A9bat-sur-les-f%C3%A9minicides-relanc%C3%A9-apr%C3%A8s-le-meurtre-de-firehiwot-gesese"
+      }
+     ]
+    },
     {
      "date": "2026-12-07",
      "heure": "16:30",
@@ -1018,6 +1030,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-12",
+     "heure": "04:09",
+     "texte": "Est de la RDC: les combats récents ont déplacé 150 000 personnes, selon Ocha",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261212-est-de-la-rdc-les-combats-r%C3%A9cents-ont-d%C3%A9plac%C3%A9-150-000-personnes-selon-ocha"
+      }
+     ]
+    },
+    {
      "date": "2026-12-11",
      "heure": "14:19",
      "texte": "Ebola : l’espoir des candidats-vaccins en RDC",
@@ -1026,6 +1050,18 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-ebola-l-espoir-des-candidats-vaccins-en-rdc"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "12:00",
+     "texte": "RDC : Ebola dépasse les 13.000 cas, les violences compliquent la riposte",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159996"
       }
      ]
     },
@@ -1062,30 +1098,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/en-rd-congo-les-violences-mettent-a-mal-la-lutte-contre-ebola-ca-donne-l-impression-dun-scenario-catastrophe-20261209"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "13:40",
-     "texte": "La lutte contre l’épidémie d’Ebola se poursuit en RD Congo",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-la-lutte-contre-l-%C3%A9pid%C3%A9mie-d-ebola-se-poursuit-en-rd-congo"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "13:32",
-     "texte": "En RDC, un troisième candidat vaccin contre Ebola entre en phase de test en Ituri",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261209-en-rdc-un-troisi%C3%A8me-candidat-vaccin-contre-ebola-entre-en-phase-de-test-en-ituri"
       }
      ]
     }
@@ -1162,6 +1174,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-11",
+     "heure": "20:48",
+     "texte": "Un drone français abattu dans l'espace aérien du Mali ? Attention à cette fausse vidéo de France 24",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261211-un-drone-fran%C3%A7ais-abattu-dans-l-espace-a%C3%A9rien-du-mali-attention-%C3%A0-cette-fausse-vid%C3%A9o-de-france-24"
+      }
+     ]
+    },
+    {
      "date": "2026-12-10",
      "heure": "06:11",
      "texte": "Pourquoi l'Union européenne veut renouer le dialogue avec les pays du Sahel",
@@ -1218,18 +1242,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261208-mali-un-camion-saute-sur-un-engin-explosif-dix-personnes-tu%C3%A9es-pr%C3%A8s-de-s%C3%A9var%C3%A9"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "12:16",
-     "texte": "Sahel : neuf pays européens souhaitent renouer la coopération avec l'AES",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-sahel-neuf-pays-europ%C3%A9ens-souhaitent-renouer-la-coop%C3%A9ration-avec-l-aes"
       }
      ]
     }
@@ -1711,6 +1723,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-11",
+     "heure": "17:33",
+     "texte": "Haïti : malgré l'intervention armée “la population est prise en otage” par les gangs",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261211-ha%C3%AFti-intervention-arm%C3%A9e-population-otage-gangs"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
      "heure": "12:48",
      "texte": "Chronique - En Haïti, les inquiétudes d’un hôpital face à l’intervention salvadorienne",
      "origine": "titre",
@@ -1768,18 +1792,6 @@ window.VIGIE_DATA={
        "url": "https://www.la-croix.com/international/en-haiti-les-forces-salvadoriennes-defendent-aussi-les-interets-du-president-bukele-20261207"
       }
      ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "18:13",
-     "texte": "\"Il y a des bébés ici\" : en Haïti, les inquiétudes d’un hôpital de Cité Soleil face à l’intervention salvadorienne",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261207-haiti-bebes-inquietudes-hopital-cite-soleil-fontaine-intervention-salvador"
-      }
-     ]
     }
    ]
   },
@@ -1835,7 +1847,20 @@ window.VIGIE_DATA={
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-12",
+     "heure": "07:32",
+     "texte": "Vingt ans de lutte contre le narcotrafic au Mexique: «Ça n'a jamais été une guerre contre la drogue»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261212-vingt-ans-de-lutte-contre-le-narcotrafic-au-mexique-%C3%A7a-n-a-jamais-%C3%A9t%C3%A9-une-guerre-contre-la-drogue"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "chine-japon",
@@ -1957,6 +1982,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-11",
+     "heure": "23:28",
+     "texte": "Puces Nvidia retrouvées en Chine : Taïwan demande des comptes au géant américain",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261211-puces-nvidia-retrouv%C3%A9es-en-chine-ta%C3%AFwan-demande-des-comptes-au-g%C3%A9ant-am%C3%A9ricain"
+      }
+     ]
+    },
     {
      "date": "2026-12-10",
      "heure": "05:00",
@@ -2187,6 +2224,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-11",
+     "heure": "21:37",
+     "texte": "L'Estonie, un pays à la pointe de la cybersécurité dans tous les aspects du quotidien",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/l-estonie-un-pays-a-la-pointe-de-la-cybersecurite-dans-tous-les-aspects-du-quotidien_8325933.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
     {
      "date": "2026-12-10",
      "heure": "05:02",
@@ -2434,6 +2483,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-11",
+     "heure": "12:00",
+     "texte": "Au Liban, des réfugiés syriens réduits à brûler du plastique pour se chauffer",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159997"
+      }
+     ]
+    },
+    {
      "date": "2026-12-09",
      "heure": "09:52",
      "texte": "Syrie : Deux ans après sa fuite en Russie, que devient Bachar El-Assad ?",
@@ -2490,18 +2551,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/08/les-espoirs-des-syriens-pour-leur-pays-deux-ans-apres-la-chute-du-regime-de-bachar-al-assad_6819531_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "17:35",
-     "texte": "Syrie : en banlieue de Damas, des destructions encore trop présentes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-syrie-en-banlieue-de-damas-des-destructions-encore-trop-pr%C3%A9sentes"
       }
      ]
     }
