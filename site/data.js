@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-13T00:12:52+00:00",
-  "verification": "2026-12-13T00:12:52+00:00",
+  "genere": "2026-12-13T13:34:00+00:00",
+  "verification": "2026-12-13T13:34:00+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -87,6 +87,66 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-13",
+     "heure": "12:14",
+     "texte": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky appelle le G20 à ne « pas oublier » que la Russie est l’agresseur",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-le-g20-a-ne-pas-oublier-que-la-russie-est-l-agresseur_6821338_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "09:48",
+     "texte": "Sommet du G20 : Donald Trump choisit de ne pas inviter Zelensky, malgré la présence de Poutine en visio",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/europe/sommet-du-g20-donald-trump-choisit-de-ne-pas-inviter-zelensky-malgre-labsence-de-poutine-20261211_UNVHPBKQJFCZLNTI3EHA6NL7W4/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "09:00",
+     "texte": "Des prisons du Burkina Faso à celles de Russie, l’intrigant itinéraire d’un combattant finlandais en Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/13/des-prisons-du-burkina-faso-a-celles-de-russie-l-intrigant-itineraire-d-un-combattant-finlandais-en-ukraine_6821365_3212.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "07:00",
+     "texte": "Le Donbass à travers l’objectif d’Antoni Lallican dans un livre hommage au photojournaliste tué",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/culture/20261213-le-donbass-%C3%A0-travers-l-objectif-d-antoni-lallican-dans-un-livre-hommage-au-photojournaliste-tu%C3%A9"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "05:00",
+     "texte": "En Ukraine, la défense antiaérienne peine à s’adapter au cycle très court des innovations russes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/13/en-ukraine-la-defense-antiaerienne-peine-a-s-adapter-au-cycle-tres-court-des-innovations-russes_6821347_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-12",
      "heure": "19:18",
      "texte": "EN DIRECT, guerre en Ukraine : les dernières informations",
@@ -95,66 +155,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/live/2026/12/12/en-direct-guerre-en-ukraine-les-dernieres-informations_6818765_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "19:07",
-     "texte": "Donald Trump se dit confiant dans le fait que Vladimir Poutine va cesser d'intensifier la guerre en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/donald-trump-se-dit-confiant-dans-le-fait-que-vladimir-poutine-va-cesser-d-intensifier-la-guerre-en-ukraine_8326995.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "18:03",
-     "texte": "Guerre en Ukraine : L’Ukraine sans doute au menu du G20, la possible trêve de Noël saluée",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4269604-20261212-guerre-ukraine-ukraine-doute-menu-g20-possible-treve-noel-saluee?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "16:43",
-     "texte": "Guerre en Ukraine : qu’est-ce que SkyShield, cette initiative française qui veut abattre les missiles russes ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-qu-est-ce-que-skyshield-cette-initiative-francaise-qui-veut-abattre-les-missiles-russes-20261211"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "12:41",
-     "texte": "À mi-chemin entre \"Flight Simulator\" et \"Call of Duty\", un jeu vidéo pour \"sauver\" Kiev",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-mi-chemin-entre-flight-simulator-et-call-of-duty-un-jeu-video-pour-sauver-kiev_8325294.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "06:40",
-     "texte": "Guerre en Ukraine : des trêves pour les fêtes et un échange de prisonniers en discussion",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-guerre-en-ukraine-des-tr%C3%AAves-pour-les-f%C3%AAtes-et-un-%C3%A9change-de-prisonniers-en-discussion"
       }
      ]
     }
@@ -365,6 +365,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-13",
+     "heure": "10:51",
+     "texte": "Une association de journalistes appelle Gadi Eisenkot à autoriser la presse à accéder à la bande de Gaza",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/palestine/gaza/une-association-de-journalistes-appelle-gadi-eisenkot-a-autoriser-la-presse-a-acceder-a-gaza_8327544.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
      "date": "2026-12-12",
      "heure": "15:01",
      "texte": "Gaza : \"N'importe quel homme qui remplace Netanyahu, c'est un avantage\" pour les Palestiniens",
@@ -421,18 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/moyen-orient/20261212-isra%C3%ABl-%C3%A0-gaza-les-palestiniens-prudents-apr%C3%A8s-l-arriv%C3%A9e-au-pouvoir-de-gadi-eisenkot"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "19:45",
-     "texte": "Des frappes israéliennes font 10 morts dans la bande de Gaza, au lendemain de l'investiture du successeur de Benyamin Nétanyahou, Gadi Eisenkot",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/des-frappes-israeliennes-font-huit-morts-dans-la-bande-de-gaza-au-lendemain-de-l-investiture-du-successeur-de-benyamin-netanyahou-gadi-eisenkot_8325834.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -506,6 +506,42 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-13",
+     "heure": "11:17",
+     "texte": "Manifestations du Hezbollah, explosion en Serbie, gouvernement israélien : la semaine en images",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261213-manifestations-hezbollah-explosion-serbie-gouvernement-isra%C3%A9lien-semaine-en-images"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "09:56",
+     "texte": "« Un vide n’est dans l’intérêt de personne » : le casse-tête de l’après-Finul dans le sud du Liban",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/un-vide-n-est-dans-linteret-de-personne-le-casse-tete-de-lapres-finul-dans-le-sud-du-liban-20261213"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "06:30",
+     "texte": "Liban: la mobilisation du Hezbollah contre le pouvoir s'étend, violents affrontements à Beyrouth",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261213-liban-la-mobilisation-du-hezbollah-contre-le-pouvoir-s-%C3%A9tend-violents-affrontements-%C3%A0-beyrouth"
+      }
+     ]
+    },
+    {
      "date": "2026-12-12",
      "heure": "13:14",
      "texte": "Sabyl Ghoussoub : \"Je ne suis pas libanais, je n'arrive pas à être français\" • FRANCE 24",
@@ -538,42 +574,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261211-nouveau-gouvernement-isra%C3%A9lien-manifestations-du-hezbollah-examen-du-budget-fran%C3%A7ais"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "15:45",
-     "texte": "Au Liban, le Hezbollah bloque les rues pour garder ses armes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/au-liban-le-hezbollah-bloque-les-rues-pour-garder-ses-armes-20261211"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "13:28",
-     "texte": "Au Liban, le Hezbollah manifeste contre le pouvoir hors de ses bastions",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/11/au-liban-le-hezbollah-manifeste-contre-le-pouvoir-hors-de-ses-bastions_6820707_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "12:00",
-     "texte": "Au Liban, des réfugiés syriens réduits à brûler du plastique pour se chauffer",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159997"
       }
      ]
     }
@@ -796,6 +796,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-13",
+     "heure": "12:00",
+     "texte": "Au Soudan, le refuge fragile d’El-Obeid dans un pays en guerre : « C’est une autre lutte ici, tout est difficile »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/au-soudan-le-refuge-fragile-d-el-obeid-dans-un-pays-en-guerre-cest-une-autre-lutte-ici-tout-est-difficile-20261211"
+      }
+     ]
+    },
+    {
      "date": "2026-12-11",
      "heure": "17:24",
      "texte": "Soudan : Une église médiévale révèle un pan méconnu de l’histoire du pays",
@@ -852,18 +864,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/afrique/article/2026/12/11/la-guerre-au-soudan-epine-dans-le-pied-de-lana-nusseibeh-candidate-emiratie-a-la-tete-de-l-onu_6820683_3212.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "15:53",
-     "texte": "Soudan: les États-Unis accentuent la pression sur les belligérants",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261210-soudan-les-%C3%A9tats-unis-accentuent-la-pression-sur-les-bellig%C3%A9rants"
       }
      ]
     }
@@ -1186,6 +1186,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-13",
+     "heure": "09:00",
+     "texte": "Des prisons du Burkina Faso à celles de Russie, l’intrigant itinéraire d’un combattant finlandais en Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/13/des-prisons-du-burkina-faso-a-celles-de-russie-l-intrigant-itineraire-d-un-combattant-finlandais-en-ukraine_6821365_3212.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-12",
      "heure": "11:44",
      "texte": "Au Sahel, l’Union européenne doit-elle renouer avec les régimes militaires ?",
@@ -1242,18 +1254,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-niger-des-ressortissants-arabes-expuls%C3%A9s-vers-le-tchad"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "13:44",
-     "texte": "Niger : la communauté arabe Mahamid sommée de quitter le pays",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-niger-la-communaut%C3%A9-arabe-mahamid-somm%C3%A9e-de-quitter-le-pays"
       }
      ]
     }
@@ -1734,6 +1734,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-13",
+     "heure": "13:06",
+     "texte": "Haïti: «Il y a une sorte de rupture du contrat de confiance entre le peuple et le pouvoir»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261213-ha%C3%AFti-il-y-a-une-sorte-de-rupture-du-contrat-de-confiance-entre-le-peuple-et-le-pouvoir"
+      }
+     ]
+    },
+    {
      "date": "2026-12-12",
      "heure": "14:58",
      "texte": "Haïti : les combats provoquent de nouveaux déplacements à Carrefour",
@@ -1792,18 +1804,6 @@ window.VIGIE_DATA={
        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261210-ha%C3%AFti-la-m%C3%A9diatisation-de-la-guerre-contre-les-gangs-attise-la-d%C3%A9sinformation"
       }
      ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "12:00",
-     "texte": "Haïti : une course contre la montre pour sauver les enfants de la malnutrition",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159978"
-      }
-     ]
     }
    ]
   },
@@ -1860,6 +1860,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-13",
+     "heure": "04:45",
+     "texte": "« Il va la bouffer » : comment Claudia Sheinbaum tient tête à Donald Trump pour assurer les intérêts du Mexique",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/13/il-va-la-bouffer-comment-claudia-sheinbaum-tient-tete-a-donald-trump-pour-assurer-les-interets-du-mexique_6821340_3210.html"
+      }
+     ]
+    },
     {
      "date": "2026-12-12",
      "heure": "07:32",
@@ -1929,6 +1941,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-13",
+     "heure": "04:57",
+     "texte": "La Corée du Nord met un gros coup de pression militaire sur le Japon",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/coree_du_nord/4269644-20261213-coree-nord-met-gros-coup-pression-militaire-japon?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
     {
      "date": "2026-12-12",
      "heure": "14:04",
@@ -2125,6 +2149,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-13",
+     "heure": "04:57",
+     "texte": "La Corée du Nord met un gros coup de pression militaire sur le Japon",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/coree_du_nord/4269644-20261213-coree-nord-met-gros-coup-pression-militaire-japon?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
      "date": "2026-12-11",
      "heure": "09:00",
      "texte": "Kim Jong-un : comment le jeune tyran de la Corée du Nord a mis le monde à ses pieds",
@@ -2181,18 +2217,6 @@ window.VIGIE_DATA={
       {
        "nom": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/coree_du_nord/4268536-20261207-marathon-coree-nord-journaliste-defend-veracite-recit-livre-enquete?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "16:55",
-     "texte": "Ce que l'on sait des accusations contre la journaliste Anne-Isabelle Tollet, soupçonnée d'avoir inventé sa participation à un marathon en Corée du Nord",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/coree-du-nord/ce-que-l-on-sait-des-accusations-contre-la-journaliste-anne-isabelle-tollet-soupconnee-d-avoir-invente-sa-participation-a-un-marathon-en-coree-du-nord_8316963.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -2656,6 +2680,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-13",
+     "heure": "05:43",
+     "texte": "Donald Trump écarte l’hypothèse d’une intervention militaire imminente à Cuba",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/13/cuba-donald-trump-ecarte-une-intervention-militaire-imminente_6821352_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-09",
      "heure": "21:34",
      "texte": "Pour la première fois, Cuba va faire payer le ramassage des ordures",
@@ -2873,7 +2909,20 @@ window.VIGIE_DATA={
      "origine": "initial"
     }
    ],
-   "depeches": []
+   "depeches": [
+    {
+     "date": "2026-12-13",
+     "heure": "06:44",
+     "texte": "Les dirigeants invités au G20 attendus à Miami, Vladimir Poutine participera en visioconférence",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/g20/les-dirigeants-du-g20-arrivent-a-miami-vladimir-poutine-participera-en-visioconference_8327376.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "bougainville",
