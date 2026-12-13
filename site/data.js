@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-12T07:45:12+00:00",
-  "verification": "2026-12-12T07:45:12+00:00",
+  "genere": "2026-12-13T00:12:52+00:00",
+  "verification": "2026-12-13T00:12:52+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,6 +88,66 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-12",
+     "heure": "19:18",
+     "texte": "EN DIRECT, guerre en Ukraine : les dernières informations",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/12/en-direct-guerre-en-ukraine-les-dernieres-informations_6818765_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "19:07",
+     "texte": "Donald Trump se dit confiant dans le fait que Vladimir Poutine va cesser d'intensifier la guerre en Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/donald-trump-se-dit-confiant-dans-le-fait-que-vladimir-poutine-va-cesser-d-intensifier-la-guerre-en-ukraine_8326995.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "18:03",
+     "texte": "Guerre en Ukraine : L’Ukraine sans doute au menu du G20, la possible trêve de Noël saluée",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4269604-20261212-guerre-ukraine-ukraine-doute-menu-g20-possible-treve-noel-saluee?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "16:43",
+     "texte": "Guerre en Ukraine : qu’est-ce que SkyShield, cette initiative française qui veut abattre les missiles russes ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-qu-est-ce-que-skyshield-cette-initiative-francaise-qui-veut-abattre-les-missiles-russes-20261211"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "12:41",
+     "texte": "À mi-chemin entre \"Flight Simulator\" et \"Call of Duty\", un jeu vidéo pour \"sauver\" Kiev",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-mi-chemin-entre-flight-simulator-et-call-of-duty-un-jeu-video-pour-sauver-kiev_8325294.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
      "heure": "06:40",
      "texte": "Guerre en Ukraine : des trêves pour les fêtes et un échange de prisonniers en discussion",
      "origine": "titre",
@@ -95,66 +155,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-guerre-en-ukraine-des-tr%C3%AAves-pour-les-f%C3%AAtes-et-un-%C3%A9change-de-prisonniers-en-discussion"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "06:30",
-     "texte": "Provocations dans le ciel polonais, ambassade allemande touchée à Kiev… La Russie va-t-elle malgré elle relancer l’initiative Sky Shield ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/europe/ukraine/provocations-dans-le-ciel-polonais-ambassade-allemande-touchee-a-kiev-la-russie-va-t-elle-malgre-elle-relancer-linitiative-sky-shield-b6f01044-efb7-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "05:55",
-     "texte": "Guerre en Ukraine : frappes meurtrières à Zaporijjia, attentat à Kiev, deux courtes trêves annoncées… Le point sur la nuit",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-frappes-meurtrieres-a-zaporijjia-attentat-a-kiev-deux-courtes-treves-annoncees-le-point-sur-la-nuit-0cc4241a-f5ee-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "04:30",
-     "texte": "Guerre en Ukraine : A Zaporijia, où le bourdonnement mortel des drones va croissant, « on comprend à quel point les Russes veulent nous détruire »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/12/guerre-en-ukraine-a-zaporijia-ou-le-bourdonnement-mortel-des-drones-va-croissant-on-comprend-a-quel-point-les-russes-veulent-nous-detruire_6821106_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "04:00",
-     "texte": "Donald Trump se félicite du « merveilleux cadeau » de Vladimir Poutine : une trêve de quelques jours en Ukraine aux contours incertains",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/12/donald-trump-se-felicite-du-merveilleux-cadeau-de-vladimir-poutine-une-treve-de-quelques-jours-en-ukraine-aux-contours-incertains_6821041_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "00:42",
-     "texte": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky affirme que le suspect de l’attentat de Kiev a des « liens avec la Russie »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/12/en-direct-guerre-en-ukraine-volodymyr-zelensky-affirme-que-le-suspect-de-l-attentat-a-kiev-a-des-liens-avec-la-russie_6818765_3210.html"
       }
      ]
     }
@@ -229,6 +229,30 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-12",
+     "heure": "21:18",
+     "texte": "Iran : le guide suprême Mojtaba Khamenei refuse le titre de \"marja\", plus haut rang du clergé chiite",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/asie-pacifique/20261212-iran-le-guide-supr%C3%AAme-mojtaba-khamenei-refuse-le-titre-de-marja-plus-haut-rang-du-clerg%C3%A9-chiite"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "12:00",
+     "texte": "Détroit d’Ormuz : un nageur d'endurance alerte sur les ravages environnementaux de la guerre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159986"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
      "heure": "04:07",
      "texte": "Iran : « Personne ne sait qui décide véritablement »… Mais où est passé le guide suprême Mojtaba Khamenei ?",
      "origine": "titre",
@@ -272,30 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/israel/que-change-le-depart-de-benyamin-netanyahou-dans-les-relations-avec-les-etats-unis-l-iran-et-l-europe_8325405.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "14:46",
-     "texte": "Affaibli par la guerre, l'Iran décrète un nouveau jour férié pour économiser l'énergie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/iran/affaibli-par-la-guerre-l-iran-decrete-un-nouveau-jour-ferie-pour-economiser-l-energie_8325366.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "14:36",
-     "texte": "Pour le directeur de l'Agence internationale de l'énergie atomique, la guerre américaine contre l'Iran \"n'a été qu'une perte de temps\"",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/iran/pour-le-directeur-de-l-agence-internationale-de-l-energie-atomique-la-guerre-americaine-contre-l-iran-n-a-ete-qu-une-perte-de-temps_8325039.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -366,6 +366,42 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-12",
+     "heure": "15:01",
+     "texte": "Gaza : \"N'importe quel homme qui remplace Netanyahu, c'est un avantage\" pour les Palestiniens",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-gaza-n-importe-quel-homme-qui-remplace-netanyahu-c-est-un-avantage-pour-les-palestiniens"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "12:18",
+     "texte": "Des frappes israéliennes à Gaza font quatre morts, dont une femme enceinte, selon les secours",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/des-frappes-israeliennes-a-gaza-font-quatre-morts-dont-une-femme-enceinte-selon-les-secours_8326614.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "10:59",
+     "texte": "Gaza : Quatre morts dans des frappes israéliennes selon les secours",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4269569-20261212-gaza-quatre-morts-frappes-israeliennes-selon-secours?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
      "heure": "05:48",
      "texte": "Guerre au Moyen-Orient : frappes meurtrières à Gaza, tirs houthistes sur l’Arabie saoudite, chute du pétrole… Le point sur la nuit",
      "origine": "titre",
@@ -397,42 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/des-frappes-israeliennes-font-huit-morts-dans-la-bande-de-gaza-au-lendemain-de-l-investiture-du-successeur-de-benyamin-netanyahou-gadi-eisenkot_8325834.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "22:48",
-     "texte": "Après l’investiture de Gadi Eisenkot, l’Europe espère un « nouveau chapitre », Washington parle de Gaza, le Hamas promet de « résister »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/israel/apres-linvestiture-de-gadi-eisenkot-leurope-espere-un-nouveau-chapitre-washington-parle-de-gaza-le-hamas-promet-de-resister-7f82d932-f4e6-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "20:21",
-     "texte": "VIDÉO. Israël : Gaza, Iran, colonisation en Cisjordanie… Le nouveau Premier ministre va-t-il rompre avec Benyamin Netanyahou ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/israel/video-israel-gaza-iran-colonisation-en-cisjordanie-le-nouveau-premier-ministre-va-t-il-rompre-avec-benyamin-netanyahou-d3e0e3e5-e0d3-4a1d-af23-04ee0896bf93?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:01",
-     "texte": "A Gaza, les images des intempéries dont les répercussions continuent de faire des victimes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/video/2026/12/10/a-gaza-les-images-des-intemperies-dont-les-repercutions-continuent-de-faire-des-victimes_6820377_3210.html"
       }
      ]
     }
@@ -506,6 +506,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-12",
+     "heure": "13:14",
+     "texte": "Sabyl Ghoussoub : \"Je ne suis pas libanais, je n'arrive pas à être français\" • FRANCE 24",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/avec-judith/20261212-sabyl-ghoussoub-je-ne-suis-pas-libanais-je-n-arrive-pas-%C3%A0-%C3%AAtre-fran%C3%A7ais-%E2%80%A2-france-24"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "08:50",
+     "texte": "Dans le sud du Liban avec des casques bleus français, au cœur de la « ligne jaune » israélienne",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/dans-le-sud-du-liban-avec-des-casques-bleus-francais-au-cour-de-la-ligne-jaune-israelienne-20261211"
+      }
+     ]
+    },
+    {
      "date": "2026-12-11",
      "heure": "19:24",
      "texte": "Nouveau gouvernement israélien, manifestations du Hezbollah, examen du budget français",
@@ -550,30 +574,6 @@ window.VIGIE_DATA={
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1159997"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "06:36",
-     "texte": "Fin de la Finul au Liban: dans le Sud, la paix sans vigiles?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261211-fin-de-la-finul-au-liban-dans-le-sud-la-paix-sans-vigiles"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "17:08",
-     "texte": "Liban : à Beyrouth, peu d’espoir de changement avec Eisenkot à la tête du gouvernement israélien",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-liban-%C3%A0-beyrouth-peu-d-espoir-de-changement-avec-eisenkot-%C3%A0-la-t%C3%AAte-du-gouvernement-isra%C3%A9lien"
       }
      ]
     }
@@ -643,6 +643,42 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-12",
+     "heure": "21:45",
+     "texte": "Nouvelles frappes des Houthis en Arabie saoudite, après une attaque meurtrière à Aden au Yémen",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261212-nouvelles-frappes-des-houthis-en-arabie-saoudite-apr%C3%A8s-une-attaque-meurtri%C3%A8re-%C3%A0-aden-au-y%C3%A9men"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "15:17",
+     "texte": "Au Yémen, des frappes sur une prison font plus de 50 morts",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/proche-orient/yemen/au-yemen-des-frappes-sur-une-prison-font-plus-de-50-morts_8326527.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "12:39",
+     "texte": "Au Yémen, 55 morts dans le bombardement d’une prison, selon les houthistes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/12/au-yemen-55-morts-dans-le-bombardement-d-une-prison-selon-les-houthistes_6821162_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
      "heure": "05:48",
      "texte": "Guerre au Moyen-Orient : frappes meurtrières à Gaza, tirs houthistes sur l’Arabie saoudite, chute du pétrole… Le point sur la nuit",
      "origine": "titre",
@@ -674,42 +710,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/arabie-saoudite-les-houthis-du-yemen-attaquent-la-capitale-13-blesses-recenses_8323008.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "05:07",
-     "texte": "Guerre au Moyen-Orient : l’Iran utiliserait Starlink, un gratte-ciel de Riyad frappé par les Houthistes… Le point sur la nuit",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-liran-utiliserait-starlink-un-gratte-ciel-de-riyad-frappe-par-les-houthistes-le-point-sur-la-nuit-ef1bbe68-f44f-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "19:45",
-     "texte": "« MBS doit absolument renforcer la sécurité de son pays » : la modernisation saoudienne menacée par la guerre contre les houthistes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/mbs-doit-absolument-renforcer-la-securite-de-son-pays-la-modernisation-saoudienne-menacee-par-la-guerre-contre-les-houthistes-20261209"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "16:26",
-     "texte": "« Les missiles étaient juste au-dessus de ma maison ! » : à Riyad, la guerre des houthistes franchit un nouveau seuil",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/les-missiles-etaient-juste-au-dessus-de-ma-maison-a-riyad-la-guerre-des-houthistes-franchit-un-nouveau-seuil-20261209"
       }
      ]
     }
@@ -923,6 +923,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-12",
+     "heure": "17:27",
+     "texte": "Éthiopie : Human Rights Watch documente de potentiels crimes de guerre au Tigré",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-%C3%A9thiopie-human-rights-watch-documente-de-potentiels-crimes-de-guerre-au-tigr%C3%A9"
+      }
+     ]
+    },
     {
      "date": "2026-12-12",
      "heure": "03:45",
@@ -1174,6 +1186,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-12",
+     "heure": "11:44",
+     "texte": "Au Sahel, l’Union européenne doit-elle renouer avec les régimes militaires ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/au-sahel-l-union-europeenne-doit-elle-renouer-avec-les-regimes-militaires-20261212"
+      }
+     ]
+    },
+    {
      "date": "2026-12-11",
      "heure": "20:48",
      "texte": "Un drone français abattu dans l'espace aérien du Mali ? Attention à cette fausse vidéo de France 24",
@@ -1230,18 +1254,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-niger-la-communaut%C3%A9-arabe-mahamid-somm%C3%A9e-de-quitter-le-pays"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "18:20",
-     "texte": "Mali: un camion saute sur un engin explosif, dix personnes tuées près de Sévaré",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261208-mali-un-camion-saute-sur-un-engin-explosif-dix-personnes-tu%C3%A9es-pr%C3%A8s-de-s%C3%A9var%C3%A9"
       }
      ]
     }
@@ -1722,6 +1734,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-12",
+     "heure": "14:58",
+     "texte": "Haïti : les combats provoquent de nouveaux déplacements à Carrefour",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-ha%C3%AFti-les-combats-provoquent-de-nouveaux-d%C3%A9placements-%C3%A0-carrefour"
+      }
+     ]
+    },
+    {
      "date": "2026-12-11",
      "heure": "17:33",
      "texte": "Haïti : malgré l'intervention armée “la population est prise en otage” par les gangs",
@@ -1778,18 +1802,6 @@ window.VIGIE_DATA={
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1159978"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "19:29",
-     "texte": "En Haïti, les forces salvadoriennes défendent aussi les intérêts du président Bukele",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/en-haiti-les-forces-salvadoriennes-defendent-aussi-les-interets-du-president-bukele-20261207"
       }
      ]
     }
@@ -1918,6 +1930,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-12",
+     "heure": "14:04",
+     "texte": "A Kure, les ambitions militaires du Japon suscitent des critiques",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/asie-pacifique/a-kure-les-ambitions-militaires-du-japon-suscitent-des-critiques-20261212_WZDOBFMQLVDOVHS2KGSSGYEB74/"
+      }
+     ]
+    },
+    {
      "date": "2026-12-09",
      "heure": "09:23",
      "texte": "La Corée du Nord a tiré plusieurs missiles balistiques en direction de la mer du Japon, selon l’armée sud-coréenne",
@@ -1982,6 +2006,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-12",
+     "heure": "10:25",
+     "texte": "Taïwan approuve la reprise du nucléaire par un référendum «pas équitable»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261212-ta%C3%AFwan-approuve-la-reprise-du-nucl%C3%A9aire-par-un-r%C3%A9f%C3%A9rendum-pas-%C3%A9quitable"
+      }
+     ]
+    },
     {
      "date": "2026-12-11",
      "heure": "23:28",
@@ -2495,6 +2531,18 @@ window.VIGIE_DATA={
      ]
     },
     {
+     "date": "2026-12-11",
+     "heure": "12:00",
+     "texte": "Syrie : quatre millions de retours, mais une transition encore fragile",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160002"
+      }
+     ]
+    },
+    {
      "date": "2026-12-09",
      "heure": "09:52",
      "texte": "Syrie : Deux ans après sa fuite en Russie, que devient Bachar El-Assad ?",
@@ -2539,18 +2587,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261208-comment-reconstruire-la-syrie"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "17:47",
-     "texte": "Les espoirs des Syriens pour leur pays, deux ans après la chute du régime de Bachar Al-Assad",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/08/les-espoirs-des-syriens-pour-leur-pays-deux-ans-apres-la-chute-du-regime-de-bachar-al-assad_6819531_3210.html"
       }
      ]
     }
