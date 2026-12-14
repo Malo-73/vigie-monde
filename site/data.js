@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-14T05:08:36+00:00",
-  "verification": "2026-12-14T05:08:36+00:00",
+  "genere": "2026-12-14T22:50:01+00:00",
+  "verification": "2026-12-14T22:50:01+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,73 +88,73 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-14",
-     "heure": "05:06",
-     "texte": "Guerre en Ukraine : Macron espère le « soutien » de Trump, Zelensky déplore la présence russe au G20… le point sur la nuit",
+     "heure": "21:43",
+     "texte": "EN DIRECT, guerre en Ukraine : La Russie et l’Ukraine confirment des cessez-le-feu pendant les fêtes",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/gaza/guerre-en-ukraine-macron-espere-le-soutien-de-trump-zelensky-deplore-la-presence-russe-au-g20-le-point-sur-la-nuit-e80b2d70-f73d-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-la-russie-et-l-ukraine-confirment-des-cessez-le-feu-pendant-les-fetes_6821338_3210.html"
       }
      ]
     },
     {
      "date": "2026-12-14",
-     "heure": "05:04",
-     "texte": "Guerre en Ukraine, régulation de l'IA, trêve commerciale entre la Chine et les Etats-Unis... Quels seront les sujets abordés lors du G20, qui démarre lundi en Floride ?",
+     "heure": "20:53",
+     "texte": "Au G20, l’Europe fait front contre Poutine après son discours niant l’invasion de l’Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/europe/au-g20-leurope-fait-front-contre-poutine-apres-son-discours-niant-linvasion-de-lukraine-20261214_D2U7FH4VKVCJREGAAIECM5FVM4/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "heure": "20:43",
+     "texte": "Au sommet du G20, Vladimir Poutine défend son offensive militaire contre l'Ukraine, plusieurs dirigeants occidentaux l'appellent à nouveau à mettre fin au conflit",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/g20/guerre-en-ukraine-regulation-de-l-ia-treve-commerciale-entre-la-chine-et-les-etats-unis-quels-seront-les-sujets-abordes-lors-du-g20-qui-demarre-lundi-en-floride_8327454.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vladimir-poutine-defend-son-offensive-militaire-contre-l-ukraine-devant-le-g20-plusieurs-dirigeants-occidentaux-l-appellent-a-mettre-fin-au-conflit_8329305.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-13",
-     "heure": "22:10",
-     "texte": "En Ukraine, la guerre se déroule aussi dans l'enfer des gazoducs",
+     "date": "2026-12-14",
+     "heure": "20:10",
+     "texte": "EN DIRECT, G20 de Miami : Vladimir Poutine et les tensions autour de la guerre en Ukraine dominent l’ouverture du sommet",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-g20-de-miami-vladimir-poutine-et-les-tensions-autour-de-la-guerre-en-ukraine-dominent-l-ouverture-du-sommet_6821562_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "heure": "19:45",
+     "texte": "Au G20 de Miami, Donald Trump invite Vladimir Poutine mais pas Volodymyr Zelensky",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-la-guerre-se-deroule-aussi-dans-l-enfer-des-gazoducs_8328069.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/g20/au-g20-de-miami-donald-trump-invite-vladimir-poutine-mais-pas-volodymyr-zelensky_8329293.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-13",
-     "heure": "20:05",
-     "texte": "EN DIRECT, guerre en Ukraine : Emmanuel Macron dit avoir insisté auprès de Donald Trump sur le « soutien » à apporter à Kiev, avant le sommet du G20",
+     "date": "2026-12-14",
+     "heure": "19:36",
+     "texte": "Guerre en Ukraine : Poutine critiqué au G20… Le bilan du lundi 14 décembre",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-a-la-veille-du-sommet-du-g20-a-miami-auquel-vladimir-poutine-devrait-participer-par-visioconference-volodymyr-zelensky-demande-aux-participants-de-ne-pas-oublier-qui-est-l-agresseur_6821338_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "19:30",
-     "texte": "Steve Witkoff et Jared Kushner, les envoyés très spécieux de Donald Trump pour résoudre la guerre en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/13/steve-witkoff-et-jared-kushner-les-envoyes-tres-specieux-de-donald-trump-pour-resoudre-le-conflit-ukrainien_6821415_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "17:32",
-     "texte": "Guerre en Ukraine : Zelensky rappelle « qui est l’agresseur », le missile russe « Satan 2 » est opérationnel",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4269706-20261213-guerre-ukraine-zelensky-rappelle-agresseur-missile-russe-satan-2-operationnel?at_medium=display&at_campaign=149"
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1755-point-conflit-ukrainien-poutine-aujourdhui-20261214"
       }
      ]
     }
@@ -229,6 +229,42 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-14",
+     "heure": "19:50",
+     "texte": "En Libye et au Sahel, le chef de la diplomatie iranienne cherche à renforcer ses alliances",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/14/en-libye-et-au-sahel-le-chef-de-la-diplomatie-iranienne-cherche-a-renforcer-ses-alliances_6821628_3212.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "heure": "13:55",
+     "texte": "« En voulant éteindre nos voix, le régime ne fait que les amplifier » : bravant les dangers, les Iraniennes chantent pour résister",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/en-voulant-eteindre-nos-voix-le-regime-ne-fait-que-les-amplifier-bravant-les-dangers-les-iraniennes-chantent-pour-resister-20261214"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "heure": "13:40",
+     "texte": "Sabotage des réfrigérateurs : L’UE annonce de nouvelles sanctions contre l’Iran",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4269973-20261214-sabotage-refrigerateurs-ue-annonce-nouvelles-sanctions-contre-iran?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
      "heure": "04:24",
      "texte": "En direct : l'Iran dit avoir ciblé au Koweït un centre de contrôle de drones américains",
      "origine": "titre",
@@ -260,42 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/asie-pacifique/20261212-iran-le-guide-supr%C3%AAme-mojtaba-khamenei-refuse-le-titre-de-marja-plus-haut-rang-du-clerg%C3%A9-chiite"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "12:00",
-     "texte": "Détroit d’Ormuz : un nageur d'endurance alerte sur les ravages environnementaux de la guerre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159986"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "04:07",
-     "texte": "Iran : « Personne ne sait qui décide véritablement »… Mais où est passé le guide suprême Mojtaba Khamenei ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4269399-20261212-iran-personne-sait-decide-veritablement-passe-guide-supreme-mojtaba-khamenei?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "18:39",
-     "texte": "En Iran, les pénuries de gaz et de médicaments pourraient nourrir la contestation",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261211-en-iran-les-p%C3%A9nuries-de-gaz-et-de-m%C3%A9dicaments-pourraient-nourrir-la-contestation"
       }
      ]
     }
@@ -366,6 +366,42 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-14",
+     "heure": "20:22",
+     "texte": "Guerre au Moyen-Orient : frappe meurtrière à Gaza… Ce qu’il faut retenir du lundi 14 décembre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-289-moyen-orient-bilan-resume-aujourdhui-20261214"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "heure": "18:57",
+     "texte": "CNews : 650 000 euros d'amende pour des séquences sur Gaza et l'Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/russie/cnews-650-000-euros-d-amende-pour-des-sequences-sur-gaza-et-l-ukraine_8329272.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "heure": "09:10",
+     "texte": "Gaza : « Une tragédie humaine »… Le nouveau gouvernement d’Israël change de ton mais frappe encore",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/israel/4269907-20261214-gaza-tragedie-humaine-nouveau-gouvernement-israel-change-sept-morts-frappes?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
      "heure": "04:51",
      "texte": "Guerre au Moyen-Orient : sept morts à Gaza, le nouveau gouvernement israélien parle de « tragédie humaine » sur place… le point sur la nuit",
      "origine": "titre",
@@ -397,42 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/13/changement-de-ton-de-la-diplomatie-israelienne-sous-l-impulsion-du-nouveau-gouvernement-qui-reconnait-la-tragedie-humaine-a-gaza_6821417_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "19:31",
-     "texte": "« Les souffrances des habitants de Gaza constituent une tragédie humaine » : le virage diplomatique du gouvernement Eisenkot",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/13/les-souffrances-des-habitants-de-gaza-constituent-une-tragedie-humaine-le-virage-diplomatique-du-gouvernement-eisenkot_6821416_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "17:06",
-     "texte": "Gaza : sept morts, dont une fillette de 7 ans, dans des tirs israéliens",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/13/gaza-quatre-morts-dont-une-fillette-de-sept-ans-dans-des-tirs-israeliens_6821404_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "16:57",
-     "texte": "A Gaza, des tirs israéliens font quatre morts, dont une enfant de 7 ans",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/palestine/gaza/a-gaza-des-tirs-israeliens-font-quatre-morts-dont-une-enfant-de-sept-ans_8327871.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -506,6 +506,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-14",
+     "heure": "12:45",
+     "texte": "Au Liban, le bras de fer entre le Hezbollah et le gouvernement ravive les craintes d’un affrontement armé",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261214-au-liban-le-bras-de-fer-entre-le-hezbollah-et-le-gouvernement-ravive-les-craintes-d-un-affrontement-arm%C3%A9"
+      }
+     ]
+    },
+    {
      "date": "2026-12-13",
      "heure": "11:17",
      "texte": "Manifestations du Hezbollah, explosion en Serbie, gouvernement israélien : la semaine en images",
@@ -562,18 +574,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/dans-le-sud-du-liban-avec-des-casques-bleus-francais-au-cour-de-la-ligne-jaune-israelienne-20261211"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "19:24",
-     "texte": "Nouveau gouvernement israélien, manifestations du Hezbollah, examen du budget français",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261211-nouveau-gouvernement-isra%C3%A9lien-manifestations-du-hezbollah-examen-du-budget-fran%C3%A7ais"
       }
      ]
     }
@@ -796,6 +796,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-14",
+     "heure": "18:00",
+     "texte": "Candidature de Lana Nusseibeh à l’ONU : « Le Conseil de sécurité est à nouveau sur le point de trahir les femmes soudanaises »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/idees/article/2026/12/14/candidature-de-lana-nusseibeh-a-l-onu-le-conseil-de-securite-est-a-nouveau-sur-le-point-de-trahir-les-femmes-soudanaises_6821615_3232.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "heure": "12:00",
+     "texte": "Soudan : des milliers de déplacés dans le Nil Bleu, les enfants frappés par la malnutrition",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160005"
+      }
+     ]
+    },
+    {
      "date": "2026-12-13",
      "heure": "12:00",
      "texte": "Au Soudan, le refuge fragile d’El-Obeid dans un pays en guerre : « C’est une autre lutte ici, tout est difficile »",
@@ -840,30 +864,6 @@ window.VIGIE_DATA={
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1160000"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "12:00",
-     "texte": "La guerre au Soudan menace de déstabiliser l’Afrique centrale",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159998"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "09:30",
-     "texte": "La guerre au Soudan, épine dans le pied de Lana Nusseibeh, candidate émiratie à la tête de l’ONU",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/11/la-guerre-au-soudan-epine-dans-le-pied-de-lana-nusseibeh-candidate-emiratie-a-la-tete-de-l-onu_6820683_3212.html"
       }
      ]
     }
@@ -1042,6 +1042,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-14",
+     "heure": "21:11",
+     "texte": "RDC: dans son discours à la nation, Félix Tshisekedi dénonce le FRN et tend la main à l'opposition",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261214-rdc-dans-son-discours-%C3%A0-la-nation-f%C3%A9lix-tshisekedi-d%C3%A9nonce-le-frn-et-tend-la-main-%C3%A0-l-opposition"
+      }
+     ]
+    },
+    {
      "date": "2026-12-13",
      "heure": "15:43",
      "texte": "RDC: ce que la Symocel recommande pour la prochaine Céni, en vue des prochaines élections",
@@ -1098,18 +1110,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/afrique/article/2026/12/11/en-rdc-l-epidemie-de-maladie-a-virus-ebola-depasse-les-13-000-cas-confirmes_6820684_3212.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "14:44",
-     "texte": "À l'ONU, les États-Unis haussent le ton contre la RDC et le Rwanda",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261210-%C3%A0-l-onu-les-%C3%A9tats-unis-haussent-le-ton-contre-la-rdc-et-le-rwanda"
       }
      ]
     }
@@ -1186,6 +1186,42 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-14",
+     "heure": "19:50",
+     "texte": "En Libye et au Sahel, le chef de la diplomatie iranienne cherche à renforcer ses alliances",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/14/en-libye-et-au-sahel-le-chef-de-la-diplomatie-iranienne-cherche-a-renforcer-ses-alliances_6821628_3212.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "heure": "18:14",
+     "texte": "Près de 13 000 nomades arabes expulsés du Niger se sont réfugiés au Nigeria",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/14/pres-de-13-000-nomades-arabes-expulses-du-niger-se-sont-refugies-au-nigeria_6821616_3212.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "heure": "14:51",
+     "texte": "Mali: nouvel enlèvement d'un militant prodémocratie par la Sécurité d'État",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261214-mali-nouvel-enl%C3%A8vement-d-un-militant-prod%C3%A9mocratie-par-la-s%C3%A9curit%C3%A9-d-%C3%A9tat"
+      }
+     ]
+    },
+    {
      "date": "2026-12-13",
      "heure": "09:00",
      "texte": "Des prisons du Burkina Faso à celles de Russie, l’intrigant itinéraire d’un combattant finlandais en Ukraine",
@@ -1218,42 +1254,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261211-un-drone-fran%C3%A7ais-abattu-dans-l-espace-a%C3%A9rien-du-mali-attention-%C3%A0-cette-fausse-vid%C3%A9o-de-france-24"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "06:11",
-     "texte": "Pourquoi l'Union européenne veut renouer le dialogue avec les pays du Sahel",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/pourquoi-l-union-europeenne-veut-renouer-le-dialogue-avec-les-pays-du-sahel_8300559.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "16:34",
-     "texte": "Sahel: neuf pays européens veulent renouer le dialogue avec les juntes, la France s’y oppose",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261209-sahel-neuf-pays-europ%C3%A9ens-veulent-renouer-le-dialogue-avec-les-juntes-la-france-s-y-oppose"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "14:03",
-     "texte": "Niger : Des ressortissants arabes expulsés vers le Tchad",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-niger-des-ressortissants-arabes-expuls%C3%A9s-vers-le-tchad"
       }
      ]
     }
@@ -1658,6 +1658,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-14",
+     "heure": "12:00",
+     "texte": "Soudan du Sud : l’ONU appelle à un dialogue inclusif avant les premières élections",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160009"
+      }
+     ]
+    },
     {
      "date": "2026-12-10",
      "heure": "23:02",
@@ -2417,6 +2429,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-14",
+     "heure": "19:50",
+     "texte": "En Libye et au Sahel, le chef de la diplomatie iranienne cherche à renforcer ses alliances",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/14/en-libye-et-au-sahel-le-chef-de-la-diplomatie-iranienne-cherche-a-renforcer-ses-alliances_6821628_3212.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-11",
      "heure": "05:30",
      "texte": "La Crète démunie face à la hausse des arrivées de migrants de Libye : « Nous ne voulons pas d’une structure permanente qui pourrait créer un appel d’air »",
@@ -2475,18 +2499,6 @@ window.VIGIE_DATA={
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-le-sommet-union-africaine-turquie-report%C3%A9-sur-fond-de-tensions-autour-de-la-libye"
       }
      ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "21:04",
-     "texte": "Report du sommet Turquie-Afrique: Ankara n'a pas réussi à réunir les deux parties libyennes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261207-report-du-sommet-turquie-afrique-ankara-n-a-pas-r%C3%A9ussi-%C3%A0-r%C3%A9unir-les-deux-parties-libyennes"
-      }
-     ]
     }
    ]
   },
@@ -2542,6 +2554,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-14",
+     "heure": "15:00",
+     "texte": "Comment la justice française a traqué et arrêté Bassam Al-Hassan, ancien général syrien responsable des attaques chimiques en 2013",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/societe/article/2026/12/14/comment-la-justice-francaise-a-traque-et-arrete-bassam-al-hassan-ancien-general-syrien-responsable-des-attaques-chimiques-en-2013_6821584_3224.html"
+      }
+     ]
+    },
     {
      "date": "2026-12-11",
      "heure": "12:00",
@@ -2599,18 +2623,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/les-autorites-n-ont-pas-confiance-en-la-societe-civile-deux-ans-apres-la-chute-de-bachar-el-assad-la-revolution-n-est-pas-terminee-en-syrie-20261208"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "19:34",
-     "texte": "Comment reconstruire la Syrie ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261208-comment-reconstruire-la-syrie"
       }
      ]
     }
