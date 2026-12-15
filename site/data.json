@@ -1,9 +1,9 @@
 {
  "meta": {
-  "genere": "2026-12-14T22:50:01+00:00",
-  "verification": "2026-12-14T22:50:01+00:00",
+  "genere": "2026-12-15T16:51:53+00:00",
+  "verification": "2026-12-15T16:51:53+00:00",
   "mode": "mots-cles",
-  "sources_ok": 10,
+  "sources_ok": 9,
   "sources_total": 10
  },
  "situations": [
@@ -87,74 +87,74 @@
    ],
    "depeches": [
     {
-     "date": "2026-12-14",
-     "heure": "21:43",
-     "texte": "EN DIRECT, guerre en Ukraine : La Russie et l’Ukraine confirment des cessez-le-feu pendant les fêtes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-la-russie-et-l-ukraine-confirment-des-cessez-le-feu-pendant-les-fetes_6821338_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "20:53",
-     "texte": "Au G20, l’Europe fait front contre Poutine après son discours niant l’invasion de l’Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/europe/au-g20-leurope-fait-front-contre-poutine-apres-son-discours-niant-linvasion-de-lukraine-20261214_D2U7FH4VKVCJREGAAIECM5FVM4/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "20:43",
-     "texte": "Au sommet du G20, Vladimir Poutine défend son offensive militaire contre l'Ukraine, plusieurs dirigeants occidentaux l'appellent à nouveau à mettre fin au conflit",
+     "date": "2026-12-15",
+     "heure": "16:48",
+     "texte": "DIRECT. Sommet du G20 à Miami : Donald Trump appelle Vladimir Poutine et Volodymyr Zelensky à négocier",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/vladimir-poutine-defend-son-offensive-militaire-contre-l-ukraine-devant-le-g20-plusieurs-dirigeants-occidentaux-l-appellent-a-mettre-fin-au-conflit_8329305.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/g20/direct-sommet-du-g20-a-miami-l-intelligence-artificielle-au-menu-des-discussions-mardi_8330367.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-14",
-     "heure": "20:10",
-     "texte": "EN DIRECT, G20 de Miami : Vladimir Poutine et les tensions autour de la guerre en Ukraine dominent l’ouverture du sommet",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-g20-de-miami-vladimir-poutine-et-les-tensions-autour-de-la-guerre-en-ukraine-dominent-l-ouverture-du-sommet_6821562_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "19:45",
-     "texte": "Au G20 de Miami, Donald Trump invite Vladimir Poutine mais pas Volodymyr Zelensky",
+     "date": "2026-12-15",
+     "heure": "16:34",
+     "texte": "Au G20, les dirigeants européens et russes s'affrontent verbalement autour de la guerre en Ukraine",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/g20/au-g20-de-miami-donald-trump-invite-vladimir-poutine-mais-pas-volodymyr-zelensky_8329293.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-g20-les-dirigeants-europeens-et-russes-s-affrontent-verbalement-autour-de-la-guerre-en-ukraine_8330481.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-14",
-     "heure": "19:36",
-     "texte": "Guerre en Ukraine : Poutine critiqué au G20… Le bilan du lundi 14 décembre",
+     "date": "2026-12-15",
+     "heure": "15:51",
+     "texte": "Le plus grand échange de prisonniers depuis le début de la guerre en Ukraine a commencé mardi, avec 500 militaires de chaque camp",
      "origine": "titre",
      "sources": [
       {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1755-point-conflit-ukrainien-poutine-aujourdhui-20261214"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-plus-grand-echange-de-prisonnier-depuis-le-debut-de-la-guerre-en-ukraine-commence-a-partir-de-mardi_8330403.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "15:16",
+     "texte": "VIDÉO. Guerre en Ukraine : en Floride, des ours en peluche pour dénoncer l'enlèvement d'enfants ukrainiens par la Russie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/europe/ukraine/video-guerre-en-ukraine-en-floride-des-ours-en-peluche-pour-denoncer-l-enlevement-d-enfants-ukrainiens-par-la-russie-0b699bef-a80c-49d2-97ca-4cf3b6487b7a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "15:10",
+     "texte": "La Russie utilise l'école pour «effacer l'identité ukrainienne», dénonce l'ONU",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/europe/20261215-la-russie-utilise-l-%C3%A9cole-pour-effacer-l-identit%C3%A9-ukrainienne-d%C3%A9nonce-l-onu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "15:00",
+     "texte": "Sommet du G20: Donald Trump appelle Vladimir Poutine et Volodymyr Zelensky à «s'assoir» et «négocier»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261215-sommet-du-g20-les-dirigeants-se-retrouvent-pour-une-deuxi%C3%A8me-journ%C3%A9e-des-accords-commerciaux-attendus"
       }
      ]
     }
@@ -228,6 +228,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-15",
+     "heure": "06:30",
+     "texte": "«Ce chemin de fer, c’était comme Suez ou Ormuz» : Le Hedjaz, un train de légende à l’épreuve de la reconstruction syrienne",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/ce-chemin-de-fer-c-etait-comme-suez-ou-ormuz-le-hedjaz-un-train-de-legende-a-l-epreuve-de-la-reconstruction-syrienne-20261215"
+      }
+     ]
+    },
+    {
      "date": "2026-12-14",
      "heure": "19:50",
      "texte": "En Libye et au Sahel, le chef de la diplomatie iranienne cherche à renforcer ses alliances",
@@ -284,18 +296,6 @@
       {
        "nom": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/etats-unis/4269722-20261214-poutine-ia-iran-point-dossiers-sensibles-g20-chez-trump?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "21:18",
-     "texte": "Iran : le guide suprême Mojtaba Khamenei refuse le titre de \"marja\", plus haut rang du clergé chiite",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/asie-pacifique/20261212-iran-le-guide-supr%C3%AAme-mojtaba-khamenei-refuse-le-titre-de-marja-plus-haut-rang-du-clerg%C3%A9-chiite"
       }
      ]
     }
@@ -506,6 +506,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-15",
+     "heure": "09:53",
+     "texte": "Israël mène des frappes au Liban, et dit avoir visé des infrastructures du Hezbollah",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/israel-dit-avoir-vise-des-infrastructures-du-hezbollah-au-liban_8329701.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
      "date": "2026-12-14",
      "heure": "12:45",
      "texte": "Au Liban, le bras de fer entre le Hezbollah et le gouvernement ravive les craintes d’un affrontement armé",
@@ -562,18 +574,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/%C3%A9missions/avec-judith/20261212-sabyl-ghoussoub-je-ne-suis-pas-libanais-je-n-arrive-pas-%C3%A0-%C3%AAtre-fran%C3%A7ais-%E2%80%A2-france-24"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "08:50",
-     "texte": "Dans le sud du Liban avec des casques bleus français, au cœur de la « ligne jaune » israélienne",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/dans-le-sud-du-liban-avec-des-casques-bleus-francais-au-cour-de-la-ligne-jaune-israelienne-20261211"
       }
      ]
     }
@@ -796,6 +796,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-15",
+     "heure": "11:38",
+     "texte": "Monsieur le Président, vous avez les cartes en main pour soutenir le peuple soudanais",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/idees-et-debats/tribunes/monsieur-le-president-si-vous-soutenez-vraiment-le-peuple-soudanais-opposez-vous-a-la-nomination-de-lana-nusseibeh-a-la-tete-de-lonu-20261215_XWCUSDOIFNBX7BYHAVHAKSOB5E/"
+      }
+     ]
+    },
+    {
      "date": "2026-12-14",
      "heure": "18:00",
      "texte": "Candidature de Lana Nusseibeh à l’ONU : « Le Conseil de sécurité est à nouveau sur le point de trahir les femmes soudanaises »",
@@ -852,18 +864,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-au-soudan-une-%C3%A9glise-m%C3%A9di%C3%A9vale-r%C3%A9v%C3%A8le-un-pan-m%C3%A9connu-de-l-histoire-du-pays"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "12:00",
-     "texte": "Soudan : le Conseil de sécurité reconduit les sanctions, faute d’accord sur leur élargissement",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160000"
       }
      ]
     }
@@ -1042,6 +1042,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-15",
+     "heure": "13:39",
+     "texte": "RD Congo : les grands défis du pays au cœur du discours annuel de Tshisekedi",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-rd-congo-les-grands-d%C3%A9fis-du-pays-au-c%C5%93ur-du-discours-annuel-de-tshisekedi"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "09:51",
+     "texte": "RDC: une proposition de trêve à l'Est ne convainc pas toutes les parties au conflit",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261215-rdc-une-proposition-de-tr%C3%AAve-%C3%A0-l-est-ne-convainc-pas-toutes-les-parties-au-conflit"
+      }
+     ]
+    },
+    {
      "date": "2026-12-14",
      "heure": "21:11",
      "texte": "RDC: dans son discours à la nation, Félix Tshisekedi dénonce le FRN et tend la main à l'opposition",
@@ -1086,30 +1110,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-ebola-l-espoir-des-candidats-vaccins-en-rdc"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "12:00",
-     "texte": "RDC : Ebola dépasse les 13.000 cas, les violences compliquent la riposte",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159996"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "09:33",
-     "texte": "En RDC, l’épidémie de maladie à virus Ebola dépasse les 13 000 cas confirmés",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/11/en-rdc-l-epidemie-de-maladie-a-virus-ebola-depasse-les-13-000-cas-confirmes_6820684_3212.html"
       }
      ]
     }
@@ -1186,6 +1186,42 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-15",
+     "heure": "16:15",
+     "texte": "Sahel : l’Europe divisée sur un éventuel réengagement avec les Etats de la région",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/15/sahel-l-europe-divisee-sur-un-eventuel-reengagement-avec-les-etats-de-la-region_6821875_3212.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "14:46",
+     "texte": "Mali: plusieurs civils tués à Ménaka, le groupe État islamique au Sahel est «de plus en plus fort»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261215-mali-plusieurs-civils-tu%C3%A9s-%C3%A0-m%C3%A9naka-le-groupe-%C3%A9tat-islamique-au-sahel-est-de-plus-en-plus-fort"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "13:46",
+     "texte": "Au Niger, la communauté Mahamid dans le collimateur de Niamey, cherche l'exil dans les pays voisins",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261215-au-niger-la-communaut%C3%A9-mahamid-dans-le-collimateur-de-niamey-cherche-l-exil-dans-les-pays-voisins"
+      }
+     ]
+    },
+    {
      "date": "2026-12-14",
      "heure": "19:50",
      "texte": "En Libye et au Sahel, le chef de la diplomatie iranienne cherche à renforcer ses alliances",
@@ -1218,42 +1254,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261214-mali-nouvel-enl%C3%A8vement-d-un-militant-prod%C3%A9mocratie-par-la-s%C3%A9curit%C3%A9-d-%C3%A9tat"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "09:00",
-     "texte": "Des prisons du Burkina Faso à celles de Russie, l’intrigant itinéraire d’un combattant finlandais en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/13/des-prisons-du-burkina-faso-a-celles-de-russie-l-intrigant-itineraire-d-un-combattant-finlandais-en-ukraine_6821365_3212.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "11:44",
-     "texte": "Au Sahel, l’Union européenne doit-elle renouer avec les régimes militaires ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/au-sahel-l-union-europeenne-doit-elle-renouer-avec-les-regimes-militaires-20261212"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "20:48",
-     "texte": "Un drone français abattu dans l'espace aérien du Mali ? Attention à cette fausse vidéo de France 24",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261211-un-drone-fran%C3%A7ais-abattu-dans-l-espace-a%C3%A9rien-du-mali-attention-%C3%A0-cette-fausse-vid%C3%A9o-de-france-24"
       }
      ]
     }
@@ -1746,6 +1746,42 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-15",
+     "heure": "14:55",
+     "texte": "Haïti : près de 300 morts en neuf jours dans une opération des autorités contre les gangs, rapporte l’ONU",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/amerique/haiti-pres-de-300-morts-en-neuf-jours-dans-une-operation-des-autorites-contre-les-gangs-rapporte-lonu-20261215_OWO7S5CJOZFSVJW7UI7YCCZW4I/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "12:36",
+     "texte": "En Haïti, près de 300 morts en neuf jours dans une opération contre les gangs, selon l’ONU",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/15/en-haiti-pres-de-300-morts-en-neuf-jours-dans-une-operation-contre-les-gangs-selon-les-nations-unies_6821835_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "12:18",
+     "texte": "Haïti: l'ONU dénonce la mort de près de 300 personnes en 9 jours dans une opération contre les gangs",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261215-ha%C3%AFti-l-onu-d%C3%A9nonce-pr%C3%A8s-de-300-morts-en-9-jours-dans-une-op%C3%A9ration-des-autorit%C3%A9s-contre-les-gangs"
+      }
+     ]
+    },
+    {
      "date": "2026-12-13",
      "heure": "13:06",
      "texte": "Haïti: «Il y a une sorte de rupture du contrat de confiance entre le peuple et le pouvoir»",
@@ -1778,42 +1814,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/am%C3%A9riques/20261211-ha%C3%AFti-intervention-arm%C3%A9e-population-otage-gangs"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "12:48",
-     "texte": "Chronique - En Haïti, les inquiétudes d’un hôpital face à l’intervention salvadorienne",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-chronique-haiti-inquietudes-hopital-intervention-salvadorienne"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "07:03",
-     "texte": "Haïti: derrière l'offensive contre les gangs, le flou règne sur l'opération salvadorienne",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261211-ha%C3%AFti-derri%C3%A8re-l-offensive-contre-les-gangs-le-flou-r%C3%A8gne-sur-l-op%C3%A9ration-salvadorienne"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "15:07",
-     "texte": "Haïti: la médiatisation de la guerre contre les gangs attise la désinformation",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261210-ha%C3%AFti-la-m%C3%A9diatisation-de-la-guerre-contre-les-gangs-attise-la-d%C3%A9sinformation"
       }
      ]
     }
@@ -2161,6 +2161,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-15",
+     "heure": "01:48",
+     "texte": "Se sentant menacée, la Corée du Nord va accélérer son programme nucléaire",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/coree_du_nord/4270100-20261215-sentant-menacee-coree-nord-va-accelerer-programme-nucleaire?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
      "date": "2026-12-13",
      "heure": "17:02",
      "texte": "Buckingham s’était inquiété en 2019 des liens financiers de l’ex-prince Andrew avec la Corée du Nord",
@@ -2217,18 +2229,6 @@
       {
        "nom": "Ouest-France",
        "url": "https://www.ouest-france.fr/medias/incoherences-originaire-de-la-sarthe-la-journaliste-anne-isabelle-tollet-est-accusee-davoir-invente-son-sejour-en-coree-du-nord-6bca0c7a-f33e-11f1-9de7-14f6dada3729?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "23:29",
-     "texte": "La Corée du Nord lance une application pour le financement participatif des navires de guerre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261207-la-cor%C3%A9e-du-nord-lance-une-application-pour-le-financement-participatif-des-navires-de-guerre"
       }
      ]
     }
@@ -2409,7 +2409,7 @@
    "sauf": [],
    "duree": "ponctuel",
    "origine": "initial",
-   "archivee": false,
+   "archivee": true,
    "evenements": [
     {
      "date": "2026-11-23",
@@ -2555,6 +2555,42 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-15",
+     "heure": "15:00",
+     "texte": "En Syrie, l’intégration en ordre dispersé des anciennes forces kurdes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/15/en-syrie-l-integration-en-ordre-disperse-des-anciennes-forces-kurdes_6821858_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "14:30",
+     "texte": "Dans le nord-est de la Syrie, l’intégration des territoires kurdes à l’épreuve des tensions communautaires",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/15/dans-le-nord-est-de-la-syrie-l-integration-des-territoires-kurdes-a-l-epreuve-des-tensions-communautaires_6821852_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "06:30",
+     "texte": "«Ce chemin de fer, c’était comme Suez ou Ormuz» : Le Hedjaz, un train de légende à l’épreuve de la reconstruction syrienne",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/ce-chemin-de-fer-c-etait-comme-suez-ou-ormuz-le-hedjaz-un-train-de-legende-a-l-epreuve-de-la-reconstruction-syrienne-20261215"
+      }
+     ]
+    },
+    {
      "date": "2026-12-14",
      "heure": "15:00",
      "texte": "Comment la justice française a traqué et arrêté Bassam Al-Hassan, ancien général syrien responsable des attaques chimiques en 2013",
@@ -2587,42 +2623,6 @@
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1160002"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "09:52",
-     "texte": "Syrie : Deux ans après sa fuite en Russie, que devient Bachar El-Assad ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/syrie/4268828-20261209-syrie-deux-ans-apres-fuite-russie-devient-bachar-el-assad?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "22:23",
-     "texte": "\"C'est symboliquement important\" : l'ancien général syrien Bassam al-Hassan, soupçonné d'avoir joué un rôle clé dans le massacre au gaz sarin près de Damas en 2013, poursuivi en France",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/revolte-en-syrie/attaque-chimique-en-syrie/c-est-symboliquement-important-l-ancien-general-syrien-bassam-al-hassan-soupconne-d-avoir-joue-un-role-cle-dans-le-massacre-au-gaz-sarin-pres-de-damas-en-2013-poursuivi-en-france_8320830.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "20:30",
-     "texte": "« Les autorités n’ont pas confiance en la société civile » : deux ans après la chute de Bachar el-Assad, la révolution n’est pas terminée en Syrie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/les-autorites-n-ont-pas-confiance-en-la-societe-civile-deux-ans-apres-la-chute-de-bachar-el-assad-la-revolution-n-est-pas-terminee-en-syrie-20261208"
       }
      ]
     }
@@ -2692,6 +2692,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-15",
+     "heure": "11:23",
+     "texte": "La Colombie rompt ses relations diplomatiques avec Cuba et le Nicaragua",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261215-la-colombie-rompt-ses-relations-diplomatiques-avec-cuba-et-le-nicaragua"
+      }
+     ]
+    },
+    {
      "date": "2026-12-13",
      "heure": "05:43",
      "texte": "Donald Trump écarte l’hypothèse d’une intervention militaire imminente à Cuba",
@@ -2750,18 +2762,6 @@
        "url": "https://www.lefigaro.fr/international/ce-sera-toujours-mieux-qu-ici-a-cuba-le-prix-exorbitant-de-la-resistance-aux-sanctions-de-donald-trump-20261205"
       }
      ]
-    },
-    {
-     "date": "2026-12-04",
-     "heure": "17:34",
-     "texte": "Cuba : Un avion lâche des tracts appelant à l’indépendance dans le ciel de La Havane, colère du président",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4267974-20261204-cuba-avion-lache-tracts-appelant-independance-ciel-havane-colere-president?at_medium=display&at_campaign=149"
-      }
-     ]
     }
    ]
   },
@@ -2805,6 +2805,54 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-15",
+     "heure": "16:15",
+     "texte": "Au Venezuela, la présidente intérimaire, Delcy Rodriguez, organise « la plus grande grâce de l’histoire »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/15/au-venezuela-la-presidente-interimaire-delcy-rodriguez-organise-la-plus-grande-grace-de-l-histoire_6821876_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "13:51",
+     "texte": "Venezuela : 1 200 personnes graciées, dont une majorité de prisonniers politiques",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/venezuela-1-200-personnes-graciees-en-majorite-poursuivies-pour-motifs-politiques-20261215"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "10:01",
+     "texte": "La présidente par intérim du Venezuela gracie 1 200 personnes, en majorité poursuivies pour motifs politiques",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/venezuela/la-presidente-par-interim-du-venezuela-gracie-1-200-personnes-en-majorite-poursuivies-pour-motifs-politiques_8329695.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "02:05",
+     "texte": "Le Venezuela gracie 1 200 personnes, dont des prisonniers politiques",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-venezuela-grace-1-200-personnes-prisonniers-politiques-delcy-rodriguez"
+      }
+     ]
+    },
+    {
      "date": "2026-12-11",
      "heure": "13:43",
      "texte": "Le budget du Venezuela en hausse sous l'effet des investissements pétroliers",
@@ -2825,54 +2873,6 @@
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/venezuela-36-milliards-de-dollars-de-corruption-attribues-au-couple-maduro-selon-une-ong-20261207"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "20:31",
-     "texte": "Venezuela : le couple Maduro aurait détourné au total 36 milliards de dollars, selon une ONG",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/venezuela-le-couple-maduro-aurait-detourne-au-total-36-milliards-de-dollars-selon-une-ong-20261207_JDYJDVSKLNA5VDMZS3J447Z564/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "18:20",
-     "texte": "Venezuela : des églises vandalisées en représailles au pèlerinage de Maria Corina Machado",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/religion/venezuela-des-eglises-vandalisees-en-represailles-au-pelerinage-de-maria-corina-machado-20261207"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "15:05",
-     "texte": "Venezuela : la Vierge de Coromoto, sainte patronne de la nation, au cœur des tensions politiques",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/venezuela-la-vierge-de-coromoto-sainte-patronne-de-la-nation-au-cour-des-tensions-politiques-20261206"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "12:25",
-     "texte": "Venezuela : le convoi de l'opposante Machado caillassé, Rodriguez appelle au calme",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-venezuela-le-convoi-de-l-opposante-machado-caillass%C3%A9-rodriguez-appelle-au-calme"
       }
      ]
     }
