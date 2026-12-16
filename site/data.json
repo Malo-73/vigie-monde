@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere": "2026-12-16T08:05:11+00:00",
-  "verification": "2026-12-16T08:05:11+00:00",
+  "genere": "2026-12-16T18:58:42+00:00",
+  "verification": "2026-12-16T18:58:42+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,73 +88,73 @@
    "depeches": [
     {
      "date": "2026-12-16",
-     "heure": "08:04",
-     "texte": "DIRECT. Guerre en Ukraine : des frappes russes font sept morts à Kiev, quelques heures avant une visite de Volodymyr Zelensky à Paris",
+     "heure": "18:53",
+     "texte": "Guerre en Ukraine : tout comprendre au projet de défense antibalistique « Freyja »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/video/2026/12/16/guerre-en-ukraine-tout-comprendre-au-projet-de-defense-antibalistique-freyja_6822265_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "18:46",
+     "texte": "Guerre en Ukraine : Macron monte au créneau pour répondre à Trump, de nouveaux prisonniers libérés",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4270462-20261216-guerre-ukraine-macron-monte-creneau-repondre-trump-nouveaux-prisonniers-liberes?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "18:03",
+     "texte": "\"Particulièrement cynique\" : les photos de chasse de l'influenceuse française Johanna Clermont en Ukraine provoquent un tollé",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/environnement/biodiversite/chasse-et-braconnage/particulierement-cynique-les-photos-de-chasse-de-l-influenceuse-francaise-johanna-clermont-en-ukraine-provoquent-un-tolle_8331606.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
      "date": "2026-12-16",
-     "heure": "07:50",
-     "texte": "Exportations d'armes : comment la guerre en Ukraine fait évoluer la neutralité suisse",
+     "heure": "17:53",
+     "texte": "Lâché par Donald Trump, Volodymyr Zelensky s’appuie sur ses alliés européens",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/exportations-d-armes-comment-la-guerre-en-ukraine-fait-evoluer-la-neutralite-suisse_8310282.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/lache-par-donald-trump-volodymyr-zelensky-s-appuie-sur-ses-allies-europeens-20261216"
       }
      ]
     },
     {
      "date": "2026-12-16",
-     "heure": "07:49",
-     "texte": "Ukraine: face aux frappes russes, l’industrie fait appel à la défense antiaérienne privée",
+     "heure": "17:47",
+     "texte": "«Le spectacle de Trump» : la presse internationale raconte le G20 à Miami, du dîner de Mar-a-Lago aux divisions sur l’Ukraine",
      "origine": "titre",
      "sources": [
       {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/europe/20261216-ukraine-face-aux-frappes-russes-l-industrie-fait-appel-%C3%A0-la-d%C3%A9fense-antia%C3%A9rienne-priv%C3%A9e"
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/le-spectacle-de-trump-la-presse-internationale-raconte-le-g20-a-miami-du-diner-de-mar-a-lago-aux-divisions-sur-l-ukraine-20261216"
       }
      ]
     },
     {
      "date": "2026-12-16",
-     "heure": "07:34",
-     "texte": "Au G20, Donald Trump estime que Vladimir Poutine \"veut un accord\", mais doute de Volodymyr Zelensky",
+     "heure": "17:45",
+     "texte": "Guerre en Ukraine : Zelensky au sommet de l’UE ; échange des prisonniers entre Kiev et Moscou",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/g20/au-g20-donald-trump-estime-que-vladimir-poutine-veut-un-accord-mais-doute-de-volodymyr-zelensky_8331474.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "07:06",
-     "texte": "Guerre en Ukraine : sept morts à Kyiv, les émissaires de Trump au Bélarus pour un échange de prisonniers",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/europe/guerre-en-ukraine-sept-morts-a-kyiv-les-emissaires-de-trump-au-belarus-pour-un-echange-de-prisonniers-20261216_HL2QKISSCZAFHF6J5KC3H7CZDY/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "06:42",
-     "texte": "Au G20 de Miami, Donald Trump épargne Poutine et accentue la pression sur Zelensky",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/monde/20261216-au-g20-de-miami-donald-trump-%C3%A9pargne-poutine-et-accentue-la-pression-sur-zelensky"
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1757-point-conflit-ukrainien-poutine-aujourdhui-20261216"
       }
      ]
     }
@@ -796,6 +796,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-16",
+     "heure": "16:03",
+     "texte": "Soudan: les pays du G7 s’inquiètent de la présence de troupes à la frontière éthiopienne",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261216-soudan-les-pays-du-g7-s-inqui%C3%A8tent-de-la-pr%C3%A9sence-de-troupes-%C3%A0-la-fronti%C3%A8re-%C3%A9thiopienne"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "15:51",
+     "texte": "Soudan : des frappes de drones de paramilitaires à la frontière avec l’Ethiopie ; les pays du G7 et l’UE appellent à la « désescalade »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/16/soudan-des-frappes-de-drones-de-paramilitaires-a-la-frontiere-avec-l-ethiopie-les-pays-du-g7-et-l-ue-appellent-a-la-desescalade_6822230_3212.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-15",
      "heure": "11:38",
      "texte": "Monsieur le Président, vous avez les cartes en main pour soutenir le peuple soudanais",
@@ -840,30 +864,6 @@
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/au-soudan-le-refuge-fragile-d-el-obeid-dans-un-pays-en-guerre-cest-une-autre-lutte-ici-tout-est-difficile-20261211"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "17:24",
-     "texte": "Soudan : Une église médiévale révèle un pan méconnu de l’histoire du pays",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-soudan-une-%C3%A9glise-m%C3%A9di%C3%A9vale-r%C3%A9v%C3%A8le-un-pan-m%C3%A9connu-de-l-histoire-du-pays"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "14:00",
-     "texte": "Au Soudan, une église médiévale révèle un pan méconnu de l’histoire du pays",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-au-soudan-une-%C3%A9glise-m%C3%A9di%C3%A9vale-r%C3%A9v%C3%A8le-un-pan-m%C3%A9connu-de-l-histoire-du-pays"
       }
      ]
     }
@@ -924,6 +924,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-16",
+     "heure": "16:03",
+     "texte": "Soudan: les pays du G7 s’inquiètent de la présence de troupes à la frontière éthiopienne",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261216-soudan-les-pays-du-g7-s-inqui%C3%A8tent-de-la-pr%C3%A9sence-de-troupes-%C3%A0-la-fronti%C3%A8re-%C3%A9thiopienne"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "15:51",
+     "texte": "Soudan : des frappes de drones de paramilitaires à la frontière avec l’Ethiopie ; les pays du G7 et l’UE appellent à la « désescalade »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/16/soudan-des-frappes-de-drones-de-paramilitaires-a-la-frontiere-avec-l-ethiopie-les-pays-du-g7-et-l-ue-appellent-a-la-desescalade_6822230_3212.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-12",
      "heure": "17:27",
      "texte": "Éthiopie : Human Rights Watch documente de potentiels crimes de guerre au Tigré",
@@ -968,18 +992,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-%C3%A9thiopie-abiy-ahmed-pourrait-rester-au-pouvoir-jusqu-en-2039"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-04",
-     "heure": "15:45",
-     "texte": "«Un incident involontaire pourrait déclencher un conflit ouvert» : le Soudan accuse l’Éthiopie de servir de base arrière aux rebelles des FSR",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/un-incident-involontaire-pourrait-declencher-un-conflit-ouvert-le-soudan-accuse-l-ethiopie-de-servir-de-base-arriere-aux-rebelles-des-fsr-20261204"
       }
      ]
     }
@@ -1042,6 +1054,54 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-16",
+     "heure": "17:23",
+     "texte": "RD Congo : le Rwanda rejette la demande de trêve de Kinshasa dans l'Est",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-rd-congo-le-rwanda-rejette-la-demande-de-tr%C3%AAve-de-kinshasa-dans-l-est"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "17:19",
+     "texte": "Ebola en RDC : la mode comme outil de sensibilisation",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-ebola-en-rdc-la-mode-comme-outil-de-sensibilisation"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "16:53",
+     "texte": "Ebola en RDC : des manifestants dénoncent la gestion de l’épidémie dans l’Est",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/16/ebola-en-rdc-des-manifestants-denoncent-la-gestion-de-l-epidemie-dans-l-est_6822242_3212.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "14:36",
+     "texte": "RDC: le pessimisme des Congolais n'efface pas la popularité de Félix Tshisekedi, selon un sondage",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261216-rdc-le-pessimisme-des-congolais-n-efface-pas-la-popularit%C3%A9-de-f%C3%A9lix-tshisekedi-selon-un-sondage"
+      }
+     ]
+    },
+    {
      "date": "2026-12-15",
      "heure": "23:14",
      "texte": "En RD Congo, la mode se mobilise contre Ebola à la Kivu Fashion Week",
@@ -1062,54 +1122,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-rd-congo-et-rwanda-s-opposent-sur-les-conditions-d-une-tr%C3%AAve-dans-l-est"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "20:47",
-     "texte": "RDC-Belgique: questions autour des perquisitions dans le cercle familial du président Tshisekedi",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261215-rdc-belgique-questions-autour-des-perquisitions-dans-le-cercle-familial-du-pr%C3%A9sident-tshisekedi"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "13:39",
-     "texte": "RD Congo : les grands défis du pays au cœur du discours annuel de Tshisekedi",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-rd-congo-les-grands-d%C3%A9fis-du-pays-au-c%C5%93ur-du-discours-annuel-de-tshisekedi"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "09:51",
-     "texte": "RDC: une proposition de trêve à l'Est ne convainc pas toutes les parties au conflit",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261215-rdc-une-proposition-de-tr%C3%AAve-%C3%A0-l-est-ne-convainc-pas-toutes-les-parties-au-conflit"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "21:11",
-     "texte": "RDC: dans son discours à la nation, Félix Tshisekedi dénonce le FRN et tend la main à l'opposition",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261214-rdc-dans-son-discours-%C3%A0-la-nation-f%C3%A9lix-tshisekedi-d%C3%A9nonce-le-frn-et-tend-la-main-%C3%A0-l-opposition"
       }
      ]
     }
@@ -1186,6 +1198,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-16",
+     "heure": "13:33",
+     "texte": "Mali: deux anciens combattants de Wagner et de l'Africa Corps russe racontent les exactions",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261216-mali-deux-anciens-combattants-de-wagner-et-de-l-africa-corps-russe-racontent-les-exactions"
+      }
+     ]
+    },
+    {
      "date": "2026-12-15",
      "heure": "18:02",
      "texte": "Au Nigeria, l'arrivée de nomades arabes Mahamid expulsés du Niger suscite des inquiétudes",
@@ -1242,18 +1266,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261215-au-niger-la-communaut%C3%A9-mahamid-dans-le-collimateur-de-niamey-cherche-l-exil-dans-les-pays-voisins"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "19:50",
-     "texte": "En Libye et au Sahel, le chef de la diplomatie iranienne cherche à renforcer ses alliances",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/14/en-libye-et-au-sahel-le-chef-de-la-diplomatie-iranienne-cherche-a-renforcer-ses-alliances_6821628_3212.html"
       }
      ]
     }
@@ -1583,6 +1595,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-16",
+     "heure": "18:55",
+     "texte": "Somalie : des bijoux en or en garantie pour obtenir un prêt bancaire",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-somalie-des-bijoux-en-or-en-garantie-pour-obtenir-un-pr%C3%AAt-bancaire"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "12:00",
+     "texte": "Somalie : plus de 30.000 personnes déplacées par les affrontements à Baidoa",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160025"
+      }
+     ]
+    },
+    {
      "date": "2026-12-11",
      "heure": "12:47",
      "texte": "Somalie : l’incertitude plane sur Baidoa, après les combats",
@@ -1747,6 +1783,18 @@
    "depeches": [
     {
      "date": "2026-12-16",
+     "heure": "12:00",
+     "texte": "Haïti : plus de 30.000 déplacés en deux semaines à Carrefour et Port-au-Prince",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160024"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
      "heure": "03:07",
      "texte": "En Haïti, trois soldats salvadoriens trouvent la mort dans un affrontement avec des gangs",
      "origine": "titre",
@@ -1802,18 +1850,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261215-ha%C3%AFti-l-onu-d%C3%A9nonce-pr%C3%A8s-de-300-morts-en-9-jours-dans-une-op%C3%A9ration-des-autorit%C3%A9s-contre-les-gangs"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "12:00",
-     "texte": "Haïti : les soutiens des gangs échappent encore largement aux sanctions",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160018"
       }
      ]
     }
@@ -2043,6 +2079,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-16",
+     "heure": "13:50",
+     "texte": "Une délégation chinoise effectue une rare visite à Taïwan «pour parvenir à un consensus»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261216-une-d%C3%A9l%C3%A9gation-chinoise-effectue-une-rare-visite-%C3%A0-ta%C3%AFwan-pour-parvenir-%C3%A0-un-consensus"
+      }
+     ]
+    },
+    {
      "date": "2026-12-12",
      "heure": "10:25",
      "texte": "Taïwan approuve la reprise du nucléaire par un référendum «pas équitable»",
@@ -2161,6 +2209,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-16",
+     "heure": "11:23",
+     "texte": "La Corée du Nord a tiré plusieurs projectiles, dont des missiles balistiques",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/coree_du_nord/4270406-20261216-coree-nord-tire-plusieurs-projectiles-dont-missiles-balistiques?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
      "date": "2026-12-15",
      "heure": "01:48",
      "texte": "Se sentant menacée, la Corée du Nord va accélérer son programme nucléaire",
@@ -2217,18 +2277,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/09/la-coree-du-nord-a-tire-plusieurs-missiles-balistiques-en-direction-de-la-mer-du-japon-selon-l-armee-sud-coreenne_6819763_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "20:00",
-     "texte": "« Incohérences » : originaire de la Sarthe, la journaliste Anne-Isabelle Tollet est accusée d’avoir inventé son séjour en Corée du Nord",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/medias/incoherences-originaire-de-la-sarthe-la-journaliste-anne-isabelle-tollet-est-accusee-davoir-invente-son-sejour-en-coree-du-nord-6bca0c7a-f33e-11f1-9de7-14f6dada3729?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -2297,6 +2345,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-16",
+     "heure": "16:10",
+     "texte": "REPORTAGE. \"Je n'ai jamais vraiment subi de cyberattaques\" : l'Estonie, le bon élève de l'Europe en matière de cybersécurité",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/reportage-je-n-ai-jamais-vraiment-subi-de-cyberattaques-l-estonie-le-bon-eleve-de-l-europe-en-matiere-de-cybersecurite_8330079.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
      "date": "2026-12-11",
      "heure": "21:37",
      "texte": "L'Estonie, un pays à la pointe de la cybersécurité dans tous les aspects du quotidien",
@@ -2353,18 +2413,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-le-nombre-de-visas-de-touristes-delivres-par-la-france-aux-ressortissants-russes-va-baisser-de-50-en-2027-par-rapport-a-2025_6816226_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "05:59",
-     "texte": "Après la fermeture des frontières de l'Estonie, il ne reste que six points de passages terrestres entre l'Union européenne et la Russie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/union-europeenne/apres-la-fermeture-des-frontieres-de-l-estonie-il-ne-reste-que-six-points-de-passages-terrestres-entre-l-union-europeenne-et-la-russie_8311152.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -2555,6 +2603,66 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-16",
+     "heure": "18:45",
+     "texte": "Syrie : deux soldats de l’ONU tués dans une frappe israélienne, l’armée plaide «l’accident»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/syrie-deux-soldats-de-lonu-tues-dans-une-frappe-israelienne-larmee-plaide-laccident-20261216_VWO2E3SDJZDZBOPRE4WKYWWO2Q/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "17:21",
+     "texte": "Israël : Casques bleus tués, frappe accidentelle, « regrets »… Que s’est-il passé dans le sud de la Syrie ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/syrie/4270514-20261216-israel-casques-bleus-tues-frappe-accidentelle-regrets-passe-sud-syrie?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "17:00",
+     "texte": "Deux casques bleus tués dans une frappe israélienne \"par erreur\" en Syrie, Gadi Eisenkot exprime de \"profonds regrets\"",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/syrie/deux-casques-bleus-tues-dans-une-frappe-israelienne-par-erreur-en-syrie-gadi-eisenkot-exprime-de-profonds-regrets_8332254.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "16:13",
+     "texte": "Syrie: deux Casques bleus de l'ONU tués dans une frappe accidentelle d'Israël",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261216-syrie-des-membres-de-l-onu-tu%C3%A9s-dans-une-frappe-accidentelle-d-isra%C3%ABl"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "16:11",
+     "texte": "Deux casques bleus népalais tués en Syrie par un tir accidentel des forces israéliennes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/16/des-casques-bleus-nepalais-tues-en-syrie-par-un-tir-accidentel-des-forces-israeliennes_6822234_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-15",
      "heure": "15:00",
      "texte": "En Syrie, l’intégration en ordre dispersé des anciennes forces kurdes",
@@ -2563,66 +2671,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/15/en-syrie-l-integration-en-ordre-disperse-des-anciennes-forces-kurdes_6821858_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "14:30",
-     "texte": "Dans le nord-est de la Syrie, l’intégration des territoires kurdes à l’épreuve des tensions communautaires",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/15/dans-le-nord-est-de-la-syrie-l-integration-des-territoires-kurdes-a-l-epreuve-des-tensions-communautaires_6821852_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "06:30",
-     "texte": "«Ce chemin de fer, c’était comme Suez ou Ormuz» : Le Hedjaz, un train de légende à l’épreuve de la reconstruction syrienne",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/ce-chemin-de-fer-c-etait-comme-suez-ou-ormuz-le-hedjaz-un-train-de-legende-a-l-epreuve-de-la-reconstruction-syrienne-20261215"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "15:00",
-     "texte": "Comment la justice française a traqué et arrêté Bassam Al-Hassan, ancien général syrien responsable des attaques chimiques en 2013",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/societe/article/2026/12/14/comment-la-justice-francaise-a-traque-et-arrete-bassam-al-hassan-ancien-general-syrien-responsable-des-attaques-chimiques-en-2013_6821584_3224.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "12:00",
-     "texte": "Syrie : de nouvelles découvertes révèlent l’ampleur de l’héritage chimique d’Al-Assad",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160011"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "12:00",
-     "texte": "Au Liban, des réfugiés syriens réduits à brûler du plastique pour se chauffer",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159997"
       }
      ]
     }
@@ -2693,6 +2741,30 @@
    "depeches": [
     {
      "date": "2026-12-16",
+     "heure": "18:10",
+     "texte": "« Donald Trump ne va pas le tolérer longtemps » : à Cuba, la Chine avance méthodiquement ses pions",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/donald-trump-ne-va-pas-le-tolerer-longtemps-a-cuba-la-chine-avance-methodiquement-ses-pions-20261216"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "09:57",
+     "texte": "Cuba libère 700 prisonniers : le Vatican, médiateur de l’ombre depuis 60 ans",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/cuba-libere-51-prisonniers-le-vatican-mediateur-de-l-ombre-depuis-60-ans-20260313"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
      "heure": "07:13",
      "texte": "Accord avec le Vatican : Cuba annonce une grâce présidentielle pour plus de 700 prisonniers",
      "origine": "titre",
@@ -2717,6 +2789,18 @@
     },
     {
      "date": "2026-12-15",
+     "heure": "12:00",
+     "texte": "À Cuba, la crise économique vire à l’urgence humanitaire",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160023"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
      "heure": "11:23",
      "texte": "La Colombie rompt ses relations diplomatiques avec Cuba et le Nicaragua",
      "origine": "titre",
@@ -2724,42 +2808,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261215-la-colombie-rompt-ses-relations-diplomatiques-avec-cuba-et-le-nicaragua"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "05:43",
-     "texte": "Donald Trump écarte l’hypothèse d’une intervention militaire imminente à Cuba",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/13/cuba-donald-trump-ecarte-une-intervention-militaire-imminente_6821352_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "21:34",
-     "texte": "Pour la première fois, Cuba va faire payer le ramassage des ordures",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261209-pour-la-premi%C3%A8re-fois-cuba-va-faire-payer-le-ramassage-des-ordures"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "16:15",
-     "texte": "Survol de Cuba en avionnette : les rocambolesques aventures de Sexi Kurt Rivers et de son chien Mexicali",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/cuba/survol-de-cuba-en-avionnette-les-rocambolesques-aventures-de-sexi-kurt-rivers-et-de-son-chien-mexicali-a59a05f2-f2eb-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -2804,6 +2852,18 @@
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-16",
+     "heure": "13:58",
+     "texte": "Venezuela : Qui sont les personnalités graciées par la présidente par intérim Delcy Rodriguez ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4270454-20261216-venezuela-personnalites-graciees-presidente-interim-delcy-rodriguez?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
     {
      "date": "2026-12-15",
      "heure": "19:00",
@@ -2861,18 +2921,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-venezuela-grace-1-200-personnes-prisonniers-politiques-delcy-rodriguez"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "13:43",
-     "texte": "Le budget du Venezuela en hausse sous l'effet des investissements pétroliers",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261211-le-budget-du-venezuela-en-hausse-sous-l-effet-des-investissements-p%C3%A9troliers"
       }
      ]
     }
