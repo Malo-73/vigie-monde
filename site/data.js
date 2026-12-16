@@ -1,9 +1,9 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-15T16:51:53+00:00",
-  "verification": "2026-12-15T16:51:53+00:00",
+  "genere": "2026-12-16T08:05:11+00:00",
+  "verification": "2026-12-16T08:05:11+00:00",
   "mode": "mots-cles",
-  "sources_ok": 9,
+  "sources_ok": 10,
   "sources_total": 10
  },
  "situations": [
@@ -87,74 +87,74 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
-     "date": "2026-12-15",
-     "heure": "16:48",
-     "texte": "DIRECT. Sommet du G20 à Miami : Donald Trump appelle Vladimir Poutine et Volodymyr Zelensky à négocier",
+     "date": "2026-12-16",
+     "heure": "08:04",
+     "texte": "DIRECT. Guerre en Ukraine : des frappes russes font sept morts à Kiev, quelques heures avant une visite de Volodymyr Zelensky à Paris",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/g20/direct-sommet-du-g20-a-miami-l-intelligence-artificielle-au-menu-des-discussions-mardi_8330367.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-15",
-     "heure": "16:34",
-     "texte": "Au G20, les dirigeants européens et russes s'affrontent verbalement autour de la guerre en Ukraine",
+     "date": "2026-12-16",
+     "heure": "07:50",
+     "texte": "Exportations d'armes : comment la guerre en Ukraine fait évoluer la neutralité suisse",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-g20-les-dirigeants-europeens-et-russes-s-affrontent-verbalement-autour-de-la-guerre-en-ukraine_8330481.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/exportations-d-armes-comment-la-guerre-en-ukraine-fait-evoluer-la-neutralite-suisse_8310282.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-15",
-     "heure": "15:51",
-     "texte": "Le plus grand échange de prisonniers depuis le début de la guerre en Ukraine a commencé mardi, avec 500 militaires de chaque camp",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-plus-grand-echange-de-prisonnier-depuis-le-debut-de-la-guerre-en-ukraine-commence-a-partir-de-mardi_8330403.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "15:16",
-     "texte": "VIDÉO. Guerre en Ukraine : en Floride, des ours en peluche pour dénoncer l'enlèvement d'enfants ukrainiens par la Russie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/europe/ukraine/video-guerre-en-ukraine-en-floride-des-ours-en-peluche-pour-denoncer-l-enlevement-d-enfants-ukrainiens-par-la-russie-0b699bef-a80c-49d2-97ca-4cf3b6487b7a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "15:10",
-     "texte": "La Russie utilise l'école pour «effacer l'identité ukrainienne», dénonce l'ONU",
+     "date": "2026-12-16",
+     "heure": "07:49",
+     "texte": "Ukraine: face aux frappes russes, l’industrie fait appel à la défense antiaérienne privée",
      "origine": "titre",
      "sources": [
       {
        "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/europe/20261215-la-russie-utilise-l-%C3%A9cole-pour-effacer-l-identit%C3%A9-ukrainienne-d%C3%A9nonce-l-onu"
+       "url": "https://www.rfi.fr/fr/europe/20261216-ukraine-face-aux-frappes-russes-l-industrie-fait-appel-%C3%A0-la-d%C3%A9fense-antia%C3%A9rienne-priv%C3%A9e"
       }
      ]
     },
     {
-     "date": "2026-12-15",
-     "heure": "15:00",
-     "texte": "Sommet du G20: Donald Trump appelle Vladimir Poutine et Volodymyr Zelensky à «s'assoir» et «négocier»",
+     "date": "2026-12-16",
+     "heure": "07:34",
+     "texte": "Au G20, Donald Trump estime que Vladimir Poutine \"veut un accord\", mais doute de Volodymyr Zelensky",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/g20/au-g20-donald-trump-estime-que-vladimir-poutine-veut-un-accord-mais-doute-de-volodymyr-zelensky_8331474.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "07:06",
+     "texte": "Guerre en Ukraine : sept morts à Kyiv, les émissaires de Trump au Bélarus pour un échange de prisonniers",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/europe/guerre-en-ukraine-sept-morts-a-kyiv-les-emissaires-de-trump-au-belarus-pour-un-echange-de-prisonniers-20261216_HL2QKISSCZAFHF6J5KC3H7CZDY/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "06:42",
+     "texte": "Au G20 de Miami, Donald Trump épargne Poutine et accentue la pression sur Zelensky",
      "origine": "titre",
      "sources": [
       {
        "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261215-sommet-du-g20-les-dirigeants-se-retrouvent-pour-une-deuxi%C3%A8me-journ%C3%A9e-des-accords-commerciaux-attendus"
+       "url": "https://www.rfi.fr/fr/monde/20261216-au-g20-de-miami-donald-trump-%C3%A9pargne-poutine-et-accentue-la-pression-sur-zelensky"
       }
      ]
     }
@@ -229,6 +229,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-15",
+     "heure": "18:02",
+     "texte": "Guerre en Iran : Pour Trump, la hausse de l’essence était « un petit prix à payer »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/etats-unis/4270306-20261215-guerre-iran-trump-hausse-essence-petit-prix-payer?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
      "heure": "06:30",
      "texte": "«Ce chemin de fer, c’était comme Suez ou Ormuz» : Le Hedjaz, un train de légende à l’épreuve de la reconstruction syrienne",
      "origine": "titre",
@@ -284,18 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/moyen-orient/20261214-en-direct-iran-cible-koweit-centre-controle-drones-americains-gaza-israel"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "00:51",
-     "texte": "Poutine, IA, Iran… Le point sur les dossiers sensibles du G20 chez Trump",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4269722-20261214-poutine-ia-iran-point-dossiers-sensibles-g20-chez-trump?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -365,6 +365,42 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-16",
+     "heure": "04:25",
+     "texte": "La Jordanie, lieu d’exil temporaire des mutilés de Gaza : «J’y ai trouvé une deuxième maison et un sentiment d’appartenance»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/la-jordanie-lieu-dexil-temporaire-des-mutiles-de-gaza-jy-ai-trouve-une-deuxieme-maison-et-un-sentiment-dappartenance-20261216_KRS3NQA5RNAUZEOIIR2JHJWKSY/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "23:01",
+     "texte": "Pour Imad Rehad, amputé à Gaza et évacué en Jordanie, raconter l’horreur est un devoir",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/pour-imad-rehad-ampute-a-gaza-et-evacue-en-jordanie-raconter-lhorreur-est-un-devoir-20261216_YEVLGWLE35A3JCNRZZXYVRL37A/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "18:24",
+     "texte": "Gaza : jusqu’où Gadi Eisenkot rompra-t-il avec l’ère Nétanyahou ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/gaza-jusquou-gadi-eisenkot-rompra-t-il-avec-lere-netanyahou-20261215_GKQAPXTQKBFXZP5KKCRYHY4K44/"
+      }
+     ]
+    },
+    {
      "date": "2026-12-14",
      "heure": "20:22",
      "texte": "Guerre au Moyen-Orient : frappe meurtrière à Gaza… Ce qu’il faut retenir du lundi 14 décembre",
@@ -397,42 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/israel/4269907-20261214-gaza-tragedie-humaine-nouveau-gouvernement-israel-change-sept-morts-frappes?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "04:51",
-     "texte": "Guerre au Moyen-Orient : sept morts à Gaza, le nouveau gouvernement israélien parle de « tragédie humaine » sur place… le point sur la nuit",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/proche-orient/guerre-au-moyen-orient-sept-morts-a-gaza-le-nouveau-gouvernement-israelien-reconnait-la-tragedie-humaine-a-gaza-le-point-sur-la-nuit-bdd54574-f73b-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "04:03",
-     "texte": "«Einsenkot ou Netanyahu, la politique contre nous reste la même»: à Gaza sous les bombes, les Palestiniens résignés",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261214-einsenkot-ou-netanyahu-la-politique-contre-nous-reste-la-m%C3%AAme-%C3%A0-gaza-sous-les-bombes-les-palestiniens-r%C3%A9sign%C3%A9s"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "19:36",
-     "texte": "Gaza : changement de ton de la diplomatie israélienne sous l’impulsion du nouveau gouvernement, qui qualifie « la souffrance » des Gazaouis de « tragédie humaine »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/13/changement-de-ton-de-la-diplomatie-israelienne-sous-l-impulsion-du-nouveau-gouvernement-qui-reconnait-la-tragedie-humaine-a-gaza_6821417_3210.html"
       }
      ]
     }
@@ -507,6 +507,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-15",
+     "heure": "18:07",
+     "texte": "« Le 1er janvier, ça sera l’inconnue » : pour le dernier Noël des casques bleus, les Libanais veulent garder espoir",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/religion/le-1er-janvier-ca-sera-l-inconnue-pour-le-dernier-noel-des-casques-bleus-les-libanais-veulent-garder-espoir-20261215"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
      "heure": "09:53",
      "texte": "Israël mène des frappes au Liban, et dit avoir visé des infrastructures du Hezbollah",
      "origine": "titre",
@@ -562,18 +574,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/moyen-orient/20261213-liban-la-mobilisation-du-hezbollah-contre-le-pouvoir-s-%C3%A9tend-violents-affrontements-%C3%A0-beyrouth"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "13:14",
-     "texte": "Sabyl Ghoussoub : \"Je ne suis pas libanais, je n'arrive pas à être français\" • FRANCE 24",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/avec-judith/20261212-sabyl-ghoussoub-je-ne-suis-pas-libanais-je-n-arrive-pas-%C3%A0-%C3%AAtre-fran%C3%A7ais-%E2%80%A2-france-24"
       }
      ]
     }
@@ -1043,6 +1043,42 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-15",
+     "heure": "23:14",
+     "texte": "En RD Congo, la mode se mobilise contre Ebola à la Kivu Fashion Week",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-en-rd-congo-la-mode-se-mobilise-contre-ebola-%C3%A0-la-kivu-fashion-week"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "23:08",
+     "texte": "RD Congo et Rwanda s’opposent sur les conditions d’une trêve dans l’Est",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-rd-congo-et-rwanda-s-opposent-sur-les-conditions-d-une-tr%C3%AAve-dans-l-est"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "20:47",
+     "texte": "RDC-Belgique: questions autour des perquisitions dans le cercle familial du président Tshisekedi",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261215-rdc-belgique-questions-autour-des-perquisitions-dans-le-cercle-familial-du-pr%C3%A9sident-tshisekedi"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
      "heure": "13:39",
      "texte": "RD Congo : les grands défis du pays au cœur du discours annuel de Tshisekedi",
      "origine": "titre",
@@ -1074,42 +1110,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261214-rdc-dans-son-discours-%C3%A0-la-nation-f%C3%A9lix-tshisekedi-d%C3%A9nonce-le-frn-et-tend-la-main-%C3%A0-l-opposition"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "15:43",
-     "texte": "RDC: ce que la Symocel recommande pour la prochaine Céni, en vue des prochaines élections",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261213-rdc-ce-que-la-symocel-recommande-pour-la-prochaine-c%C3%A9ni-en-vue-des-prochaines-%C3%A9lections"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "04:09",
-     "texte": "Est de la RDC: les combats récents ont déplacé 150 000 personnes, selon Ocha",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261212-est-de-la-rdc-les-combats-r%C3%A9cents-ont-d%C3%A9plac%C3%A9-150-000-personnes-selon-ocha"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "14:19",
-     "texte": "Ebola : l’espoir des candidats-vaccins en RDC",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-ebola-l-espoir-des-candidats-vaccins-en-rdc"
       }
      ]
     }
@@ -1187,6 +1187,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-15",
+     "heure": "18:02",
+     "texte": "Au Nigeria, l'arrivée de nomades arabes Mahamid expulsés du Niger suscite des inquiétudes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261215-au-nigeria-l-arriv%C3%A9e-de-nomades-arabes-mahamid-expuls%C3%A9s-du-niger-suscite-des-inqui%C3%A9tudes"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
      "heure": "16:15",
      "texte": "Sahel : l’Europe divisée sur un éventuel réengagement avec les Etats de la région",
      "origine": "titre",
@@ -1194,6 +1206,18 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/afrique/article/2026/12/15/sahel-l-europe-divisee-sur-un-eventuel-reengagement-avec-les-etats-de-la-region_6821875_3212.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "15:27",
+     "texte": "Expulsion des Mahamid du Niger: «On est en train de créer une crise supplémentaire»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261215-expulsion-des-mahamid-du-niger-on-est-en-train-de-cr%C3%A9er-une-crise-suppl%C3%A9mentaire"
       }
      ]
     },
@@ -1230,30 +1254,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/afrique/article/2026/12/14/en-libye-et-au-sahel-le-chef-de-la-diplomatie-iranienne-cherche-a-renforcer-ses-alliances_6821628_3212.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "18:14",
-     "texte": "Près de 13 000 nomades arabes expulsés du Niger se sont réfugiés au Nigeria",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/14/pres-de-13-000-nomades-arabes-expulses-du-niger-se-sont-refugies-au-nigeria_6821616_3212.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "14:51",
-     "texte": "Mali: nouvel enlèvement d'un militant prodémocratie par la Sécurité d'État",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261214-mali-nouvel-enl%C3%A8vement-d-un-militant-prod%C3%A9mocratie-par-la-s%C3%A9curit%C3%A9-d-%C3%A9tat"
       }
      ]
     }
@@ -1746,6 +1746,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-16",
+     "heure": "03:07",
+     "texte": "En Haïti, trois soldats salvadoriens trouvent la mort dans un affrontement avec des gangs",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-haiti-trois-soldats-salvadoriens-tues-affrontement-gangs"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "20:30",
+     "texte": "Quartiers repris, espoir pour la population civile : à Port-au-Prince, les Salvadoriens mènent la guerre contre les gangs",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/quartiers-repris-espoir-pour-la-population-civile-a-port-au-prince-les-salvadoriens-menent-la-guerre-contre-les-gangs-20261215"
+      }
+     ]
+    },
+    {
      "date": "2026-12-15",
      "heure": "14:55",
      "texte": "Haïti : près de 300 morts en neuf jours dans une opération des autorités contre les gangs, rapporte l’ONU",
@@ -1782,38 +1806,14 @@ window.VIGIE_DATA={
      ]
     },
     {
-     "date": "2026-12-13",
-     "heure": "13:06",
-     "texte": "Haïti: «Il y a une sorte de rupture du contrat de confiance entre le peuple et le pouvoir»",
+     "date": "2026-12-15",
+     "heure": "12:00",
+     "texte": "Haïti : les soutiens des gangs échappent encore largement aux sanctions",
      "origine": "titre",
      "sources": [
       {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261213-ha%C3%AFti-il-y-a-une-sorte-de-rupture-du-contrat-de-confiance-entre-le-peuple-et-le-pouvoir"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "14:58",
-     "texte": "Haïti : les combats provoquent de nouveaux déplacements à Carrefour",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-ha%C3%AFti-les-combats-provoquent-de-nouveaux-d%C3%A9placements-%C3%A0-carrefour"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "17:33",
-     "texte": "Haïti : malgré l'intervention armée “la population est prise en otage” par les gangs",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261211-ha%C3%AFti-intervention-arm%C3%A9e-population-otage-gangs"
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160018"
       }
      ]
     }
@@ -2429,6 +2429,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-15",
+     "heure": "12:00",
+     "texte": "En Libye, cinq ans de blocage électoral et une économie qui se dégrade",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160020"
+      }
+     ]
+    },
+    {
      "date": "2026-12-14",
      "heure": "19:50",
      "texte": "En Libye et au Sahel, le chef de la diplomatie iranienne cherche à renforcer ses alliances",
@@ -2485,18 +2497,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/afrique/article/2026/12/08/libye-la-france-annonce-rouvrir-un-consulat-a-benghazi-qu-elle-avait-ferme-depuis-plus-de-quarante-ans_6819520_3212.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "15:37",
-     "texte": "Le sommet Union africaine-Turquie reporté sur fond de tensions autour de la Libye",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261208-le-sommet-union-africaine-turquie-report%C3%A9-sur-fond-de-tensions-autour-de-la-libye"
       }
      ]
     }
@@ -2603,6 +2603,18 @@ window.VIGIE_DATA={
      ]
     },
     {
+     "date": "2026-12-14",
+     "heure": "12:00",
+     "texte": "Syrie : de nouvelles découvertes révèlent l’ampleur de l’héritage chimique d’Al-Assad",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160011"
+      }
+     ]
+    },
+    {
      "date": "2026-12-11",
      "heure": "12:00",
      "texte": "Au Liban, des réfugiés syriens réduits à brûler du plastique pour se chauffer",
@@ -2611,18 +2623,6 @@ window.VIGIE_DATA={
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1159997"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "12:00",
-     "texte": "Syrie : quatre millions de retours, mais une transition encore fragile",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160002"
       }
      ]
     }
@@ -2692,6 +2692,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-16",
+     "heure": "07:13",
+     "texte": "Accord avec le Vatican : Cuba annonce une grâce présidentielle pour plus de 700 prisonniers",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/accord-avec-le-vatican-cuba-annonce-une-grace-presidentielle-pour-plus-de-700-prisonniers-20261216"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "01:34",
+     "texte": "Cuba : avant Noël, plus de 700 prisonniers bénéficient d'une grâce présidentielle",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-cuba-annonce-grace-presidentielle-700-prisonniers"
+      }
+     ]
+    },
+    {
      "date": "2026-12-15",
      "heure": "11:23",
      "texte": "La Colombie rompt ses relations diplomatiques avec Cuba et le Nicaragua",
@@ -2738,30 +2762,6 @@ window.VIGIE_DATA={
        "url": "https://www.ouest-france.fr/monde/cuba/survol-de-cuba-en-avionnette-les-rocambolesques-aventures-de-sexi-kurt-rivers-et-de-son-chien-mexicali-a59a05f2-f2eb-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "07:30",
-     "texte": "Cuba : Le pilote d’avion qui avait lancé des tracts pour l’indépendance s’est écrasé aux États-Unis",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4268334-20261207-cuba-pilote-avion-lance-tracts-independance-ecrase-etats-unis?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "20:00",
-     "texte": "« Ce sera toujours mieux qu’ici » : à Cuba, le prix exorbitant de la résistance aux sanctions de Donald Trump",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/ce-sera-toujours-mieux-qu-ici-a-cuba-le-prix-exorbitant-de-la-resistance-aux-sanctions-de-donald-trump-20261205"
-      }
-     ]
     }
    ]
   },
@@ -2804,6 +2804,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-15",
+     "heure": "19:00",
+     "texte": "Guet-apens, élections reportées, soutien américain : au Venezuela, l’opposition désemparée face aux tenants du régime",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/guet-apens-elections-reportees-soutien-americain-au-venezuela-l-opposition-desemparee-face-aux-tenants-du-regime-20261215"
+      }
+     ]
+    },
     {
      "date": "2026-12-15",
      "heure": "16:15",
@@ -2861,18 +2873,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261211-le-budget-du-venezuela-en-hausse-sous-l-effet-des-investissements-p%C3%A9troliers"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "21:30",
-     "texte": "Venezuela : 36 milliards de dollars de corruption attribués au couple Maduro, selon une ONG",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/venezuela-36-milliards-de-dollars-de-corruption-attribues-au-couple-maduro-selon-une-ong-20261207"
       }
      ]
     }
