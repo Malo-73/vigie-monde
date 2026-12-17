@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere": "2026-12-16T18:58:42+00:00",
-  "verification": "2026-12-16T18:58:42+00:00",
+  "genere": "2026-12-17T00:57:43+00:00",
+  "verification": "2026-12-17T00:57:43+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -87,69 +87,69 @@
    ],
    "depeches": [
     {
-     "date": "2026-12-16",
-     "heure": "18:53",
-     "texte": "Guerre en Ukraine : tout comprendre au projet de défense antibalistique « Freyja »",
+     "date": "2026-12-17",
+     "heure": "00:13",
+     "texte": "Guerre en Ukraine: Smila, ville d'accueil pour des milliers de personnes déplacées",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/video/2026/12/16/guerre-en-ukraine-tout-comprendre-au-projet-de-defense-antibalistique-freyja_6822265_3210.html"
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261217-guerre-en-ukraine-smila-ville-d-accueil-pour-des-milliers-de-personnes-d%C3%A9plac%C3%A9es"
       }
      ]
     },
     {
      "date": "2026-12-16",
-     "heure": "18:46",
-     "texte": "Guerre en Ukraine : Macron monte au créneau pour répondre à Trump, de nouveaux prisonniers libérés",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4270462-20261216-guerre-ukraine-macron-monte-creneau-repondre-trump-nouveaux-prisonniers-liberes?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "18:03",
-     "texte": "\"Particulièrement cynique\" : les photos de chasse de l'influenceuse française Johanna Clermont en Ukraine provoquent un tollé",
+     "heure": "22:32",
+     "texte": "Emmanuel Macron appelle tous les pays qui le peuvent à fournir des intercepteurs de missiles à l'Ukraine",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/biodiversite/chasse-et-braconnage/particulierement-cynique-les-photos-de-chasse-de-l-influenceuse-francaise-johanna-clermont-en-ukraine-provoquent-un-tolle_8331606.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-appelle-tous-les-pays-qui-le-peuvent-a-fournir-des-intercepteurs-de-missiles-a-l-ukraine_8332668.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
      "date": "2026-12-16",
-     "heure": "17:53",
-     "texte": "Lâché par Donald Trump, Volodymyr Zelensky s’appuie sur ses alliés européens",
+     "heure": "21:00",
+     "texte": "La Libye divisée, une arène favorable pour l’Ukraine et la Russie",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/lache-par-donald-trump-volodymyr-zelensky-s-appuie-sur-ses-allies-europeens-20261216"
+       "url": "https://www.lefigaro.fr/international/la-libye-divisee-une-arene-favorable-pour-l-ukraine-et-la-russie-20261216"
       }
      ]
     },
     {
      "date": "2026-12-16",
-     "heure": "17:47",
-     "texte": "«Le spectacle de Trump» : la presse internationale raconte le G20 à Miami, du dîner de Mar-a-Lago aux divisions sur l’Ukraine",
+     "heure": "20:28",
+     "texte": "Au lendemain du G20, Emmanuel Macron affiche son soutien à l'Ukraine",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/le-spectacle-de-trump-la-presse-internationale-raconte-le-g20-a-miami-du-diner-de-mar-a-lago-aux-divisions-sur-l-ukraine-20261216"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-lendemain-du-g20-emmanuel-macron-affiche-son-soutien-a-l-ukraine_8332563.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
      "date": "2026-12-16",
-     "heure": "17:45",
-     "texte": "Guerre en Ukraine : Zelensky au sommet de l’UE ; échange des prisonniers entre Kiev et Moscou",
+     "heure": "20:27",
+     "texte": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky souhaite qu’un cessez-le-feu durable découle des trêves prévues pour les fêtes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-volodymyr-zelensky-souhaite-qu-un-cessez-le-feu-durable-debouche-des-treves-prevues-pour-les-fetes_6821338_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "20:17",
+     "texte": "Guerre en Ukraine : Zelensky au sommet de l’UE… Le bilan du mercredi 16 décembre",
      "origine": "titre",
      "sources": [
       {
@@ -228,6 +228,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-16",
+     "heure": "23:15",
+     "texte": "Le Canada implique l'Iran dans des tirs contre la communauté juive et un consulat américain",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-canada-implique-iran-tirs-contre-communaute-juive-un-consulat-americain"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "22:34",
+     "texte": "Canada : les services de renseignement pointent l’implication de l’Iran dans des attaques contre des sites juifs et le consulat américain à Toronto",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/16/canada-les-services-de-renseignement-pointent-l-implication-de-l-iran-dans-des-attaques-contre-des-sites-juifs-et-le-consulat-americain-a-toronto_6822283_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-15",
      "heure": "18:02",
      "texte": "Guerre en Iran : Pour Trump, la hausse de l’essence était « un petit prix à payer »",
@@ -272,30 +296,6 @@
       {
        "nom": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/en-voulant-eteindre-nos-voix-le-regime-ne-fait-que-les-amplifier-bravant-les-dangers-les-iraniennes-chantent-pour-resister-20261214"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "13:40",
-     "texte": "Sabotage des réfrigérateurs : L’UE annonce de nouvelles sanctions contre l’Iran",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4269973-20261214-sabotage-refrigerateurs-ue-annonce-nouvelles-sanctions-contre-iran?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "04:24",
-     "texte": "En direct : l'Iran dit avoir ciblé au Koweït un centre de contrôle de drones américains",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261214-en-direct-iran-cible-koweit-centre-controle-drones-americains-gaza-israel"
       }
      ]
     }
@@ -1695,6 +1695,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-17",
+     "heure": "00:08",
+     "texte": "Au Soudan du Sud, des combats violents font plusieurs morts et provoquent des déplacements de population",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/17/au-soudan-du-sud-des-combats-violents-font-plusieurs-morts-et-provoquent-des-deplacements-de-population_6822292_3212.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-14",
      "heure": "12:00",
      "texte": "Soudan du Sud : l’ONU appelle à un dialogue inclusif avant les premières élections",
@@ -1783,6 +1795,18 @@
    "depeches": [
     {
      "date": "2026-12-16",
+     "heure": "16:37",
+     "texte": "Haïtiens expulsés des États-Unis: «Dans de telles conditions, il est difficile de reconstruire sa vie»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261216-ha%C3%AFtiens-expuls%C3%A9s-des-%C3%A9tats-unis-dans-de-telles-conditions-il-est-difficile-de-reconstruire-sa-vie"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
      "heure": "12:00",
      "texte": "Haïti : plus de 30.000 déplacés en deux semaines à Carrefour et Port-au-Prince",
      "origine": "titre",
@@ -1838,18 +1862,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/15/en-haiti-pres-de-300-morts-en-neuf-jours-dans-une-operation-contre-les-gangs-selon-les-nations-unies_6821835_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "12:18",
-     "texte": "Haïti: l'ONU dénonce la mort de près de 300 personnes en 9 jours dans une opération contre les gangs",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261215-ha%C3%AFti-l-onu-d%C3%A9nonce-pr%C3%A8s-de-300-morts-en-9-jours-dans-une-op%C3%A9ration-des-autorit%C3%A9s-contre-les-gangs"
       }
      ]
     }
@@ -2477,6 +2489,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-16",
+     "heure": "21:00",
+     "texte": "La Libye divisée, une arène favorable pour l’Ukraine et la Russie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/la-libye-divisee-une-arene-favorable-pour-l-ukraine-et-la-russie-20261216"
+      }
+     ]
+    },
+    {
      "date": "2026-12-15",
      "heure": "12:00",
      "texte": "En Libye, cinq ans de blocage électoral et une économie qui se dégrade",
@@ -2533,18 +2557,6 @@
       {
        "nom": "Ouest-France",
        "url": "https://www.ouest-france.fr/politique/nicolas-sarkozy/info-ouest-france-proces-libyen-nicolas-sarkozy-et-ses-ex-ministres-ont-forme-un-pourvoi-en-cassation-alexandre-djouhri-renonce-a15cec48-f25a-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "16:42",
-     "texte": "Libye : la France annonce rouvrir un consulat à Benghazi, qu’elle avait fermé depuis plus de quarante ans",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/08/libye-la-france-annonce-rouvrir-un-consulat-a-benghazi-qu-elle-avait-ferme-depuis-plus-de-quarante-ans_6819520_3212.html"
       }
      ]
     }
@@ -2604,6 +2616,30 @@
    "depeches": [
     {
      "date": "2026-12-16",
+     "heure": "20:02",
+     "texte": "🔴 Syrie : quatre Casques bleus népalais tués dans une frappe \"accidentelle\" israélienne sur une position de l'ONU",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261216-en-syrie-deux-casques-bleus-n%C3%A9palais-tu%C3%A9s-dans-une-frappe-accidentelle-isra%C3%A9lienne"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "19:28",
+     "texte": "Deux casques bleus tués dans une frappe israélienne \"par erreur\" en Syrie, Gadi Eisenkot exprime de \"profonds regrets\"",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/syrie/deux-casques-bleus-tues-dans-une-frappe-israelienne-par-erreur-en-syrie-gadi-eisenkot-exprime-de-profonds-regrets_8332254.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
      "heure": "18:45",
      "texte": "Syrie : deux soldats de l’ONU tués dans une frappe israélienne, l’armée plaide «l’accident»",
      "origine": "titre",
@@ -2628,20 +2664,8 @@
     },
     {
      "date": "2026-12-16",
-     "heure": "17:00",
-     "texte": "Deux casques bleus tués dans une frappe israélienne \"par erreur\" en Syrie, Gadi Eisenkot exprime de \"profonds regrets\"",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/syrie/deux-casques-bleus-tues-dans-une-frappe-israelienne-par-erreur-en-syrie-gadi-eisenkot-exprime-de-profonds-regrets_8332254.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
      "heure": "16:13",
-     "texte": "Syrie: deux Casques bleus de l'ONU tués dans une frappe accidentelle d'Israël",
+     "texte": "Syrie: au moins quatre Casques bleus de l'ONU tués dans une frappe accidentelle d'Israël",
      "origine": "titre",
      "sources": [
       {
@@ -2659,18 +2683,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/16/des-casques-bleus-nepalais-tues-en-syrie-par-un-tir-accidentel-des-forces-israeliennes_6822234_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "15:00",
-     "texte": "En Syrie, l’intégration en ordre dispersé des anciennes forces kurdes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/15/en-syrie-l-integration-en-ordre-disperse-des-anciennes-forces-kurdes_6821858_3210.html"
       }
      ]
     }
@@ -2854,6 +2866,18 @@
    "depeches": [
     {
      "date": "2026-12-16",
+     "heure": "21:00",
+     "texte": "Est-ce l’heure de la réconciliation au Venezuela ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/venezuela/est-ce-l-heure-de-la-reconciliation-au-venezuela_8332464.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
      "heure": "13:58",
      "texte": "Venezuela : Qui sont les personnalités graciées par la présidente par intérim Delcy Rodriguez ?",
      "origine": "titre",
@@ -2909,18 +2933,6 @@
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/venezuela/la-presidente-par-interim-du-venezuela-gracie-1-200-personnes-en-majorite-poursuivies-pour-motifs-politiques_8329695.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "02:05",
-     "texte": "Le Venezuela gracie 1 200 personnes, dont des prisonniers politiques",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-venezuela-grace-1-200-personnes-prisonniers-politiques-delcy-rodriguez"
       }
      ]
     }
