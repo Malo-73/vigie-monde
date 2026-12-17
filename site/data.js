@@ -1,9 +1,9 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-17T19:46:43+00:00",
-  "verification": "2026-12-17T19:46:43+00:00",
+  "genere": "2026-12-17T23:40:31+00:00",
+  "verification": "2026-12-17T23:40:31+00:00",
   "mode": "mots-cles",
-  "sources_ok": 9,
+  "sources_ok": 10,
   "sources_total": 10
  },
  "situations": [
@@ -88,8 +88,20 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-17",
-     "heure": "19:30",
-     "texte": "Guerre en Ukraine : l’UE réaffirme son soutien à Zelensky, accusé par Trump de ne pas vouloir la paix",
+     "heure": "22:44",
+     "texte": "Le Premier ministre israélien Gadi Eisenkot et le président ukrainien Volodymyr Zelensky ont convenu au téléphone de se rencontrer prochainement",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-et-le-president-ukrainien-volodymyr-zelensky-ont-convenu-au-telephone-de-se-rencontrer-prochainement_8334213.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "20:10",
+     "texte": "Guerre en Ukraine : Zelensky et Eisenkot se rencontreront « prochainement »… Le bilan du jeudi 17 décembre",
      "origine": "titre",
      "sources": [
       {
@@ -124,6 +136,18 @@ window.VIGIE_DATA={
     },
     {
      "date": "2026-12-17",
+     "heure": "17:32",
+     "texte": "Ukraine : l'UE accélère le rapprochement avec Kiev après le G20",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-ukraine-l-ue-acc%C3%A9l%C3%A8re-le-rapprochement-avec-kiev-apr%C3%A8s-le-g20"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
      "heure": "17:30",
      "texte": "L’Union européenne ouvre un peu plus la porte à l’adhésion de l’Ukraine",
      "origine": "titre",
@@ -131,30 +155,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/l-union-europeenne-ouvre-un-peu-plus-la-porte-a-l-adhesion-de-l-ukraine-20261217"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "16:27",
-     "texte": "Zelensky à Bruxelles: l'UE ouvre à l'Ukraine les derniers chapitres de ses négociations d'adhésion",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/europe/20261217-zelensky-%C3%A0-bruxelles-l-ue-ouvre-%C3%A0-l-ukraine-les-derniers-chapitres-de-ses-n%C3%A9gociations-d-adh%C3%A9sion"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "15:32",
-     "texte": "Russie : Une entreprise utilise des outils IA pour recruter des étrangers pour combattre en Ukraine… et se fait arnaquer",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4270749-20261217-russie-entreprise-utilise-outils-ia-recruter-etrangers-combattre-ukraine-fait-arnaquer?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -229,6 +229,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-17",
+     "heure": "20:32",
+     "texte": "Iran: l'économie s'effondre sous l'effet de la guerre et du blocus américain",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261217-iran-l-%C3%A9conomie-s-effondre-sous-l-effet-de-la-guerre-et-du-blocus-am%C3%A9ricain"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
      "heure": "11:52",
      "texte": "TÉMOIGNAGES. Médicaments rares, soins hors de prix… En Iran, ils racontent comment se soigner est devenu un « fardeau »",
      "origine": "titre",
@@ -284,18 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/ce-chemin-de-fer-c-etait-comme-suez-ou-ormuz-le-hedjaz-un-train-de-legende-a-l-epreuve-de-la-reconstruction-syrienne-20261215"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "19:50",
-     "texte": "En Libye et au Sahel, le chef de la diplomatie iranienne cherche à renforcer ses alliances",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/14/en-libye-et-au-sahel-le-chef-de-la-diplomatie-iranienne-cherche-a-renforcer-ses-alliances_6821628_3212.html"
       }
      ]
     }
@@ -507,6 +507,30 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-17",
+     "heure": "21:00",
+     "texte": "Liban : bras de fer entre l'État et le Hezbollah",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/liban-bras-de-fer-entre-l-etat-et-le-hezbollah_8333496.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "17:29",
+     "texte": "Liban : après 47 ans, les Casques bleus sur le départ",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-liban-apr%C3%A8s-47-ans-les-casques-bleus-sur-le-d%C3%A9part"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
      "heure": "11:49",
      "texte": "Au Liban, quel avenir pour les Casques bleus français de la Finul ?",
      "origine": "titre",
@@ -550,30 +574,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/proche-orient/liban/israel-dit-avoir-vise-des-infrastructures-du-hezbollah-au-liban_8329701.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "12:45",
-     "texte": "Au Liban, le bras de fer entre le Hezbollah et le gouvernement ravive les craintes d’un affrontement armé",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261214-au-liban-le-bras-de-fer-entre-le-hezbollah-et-le-gouvernement-ravive-les-craintes-d-un-affrontement-arm%C3%A9"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "11:17",
-     "texte": "Manifestations du Hezbollah, explosion en Serbie, gouvernement israélien : la semaine en images",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261213-manifestations-hezbollah-explosion-serbie-gouvernement-isra%C3%A9lien-semaine-en-images"
       }
      ]
     }
@@ -1199,6 +1199,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-17",
+     "heure": "21:44",
+     "texte": "Burkina Faso : Ibrahim Traoré a-t-il vraiment reçu des missiles Satan 2 de la Russie ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261217-burkina-faso-ibrahim-traor%C3%A9-a-t-il-vraiment-re%C3%A7u-des-missiles-satan-2-de-la-russie"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
      "heure": "12:36",
      "texte": "Mali: l'armée affirme avoir libéré dix-huit otages chinois, opération ou rançon?",
      "origine": "titre",
@@ -1254,18 +1266,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/afrique/article/2026/12/15/sahel-l-europe-divisee-sur-un-eventuel-reengagement-avec-les-etats-de-la-region_6821875_3212.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "15:27",
-     "texte": "Expulsion des Mahamid du Niger: «On est en train de créer une crise supplémentaire»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261215-expulsion-des-mahamid-du-niger-on-est-en-train-de-cr%C3%A9er-une-crise-suppl%C3%A9mentaire"
       }
      ]
     }
@@ -2369,6 +2369,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-17",
+     "heure": "19:45",
+     "texte": "« L’armée russe a enclenché ses préparatifs en vue d’une possible attaque contre l’Otan » : l’alerte de Martin Herem, ministre estonien de la Défense",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/l-armee-russe-a-enclenche-ses-preparatifs-en-vue-d-une-possible-attaque-contre-l-otan-l-alerte-de-martin-herem-ministre-estonien-de-la-defense-20261217"
+      }
+     ]
+    },
+    {
      "date": "2026-12-16",
      "heure": "16:10",
      "texte": "REPORTAGE. \"Je n'ai jamais vraiment subi de cyberattaques\" : l'Estonie, le bon élève de l'Europe en matière de cybersécurité",
@@ -2425,18 +2437,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-menace-russe-la-france-participe-%C3%A0-des-exercices-militaires-en-estonie-sous-mandat-de-l-otan"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "13:43",
-     "texte": "EN DIRECT, guerre en Ukraine : « La sécurité de l’Estonie, c’est la sécurité de la France », dit Jean-Noël Barrot",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-le-nombre-de-visas-de-touristes-delivres-par-la-france-aux-ressortissants-russes-va-baisser-de-50-en-2027-par-rapport-a-2025_6816226_3210.html"
       }
      ]
     }
@@ -2764,6 +2764,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-17",
+     "heure": "21:06",
+     "texte": "Cuba dénonce une intensification des vols de reconnaissance militaire américains en 2026",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/17/cuba-denonce-une-intensification-des-vols-de-reconnaissance-militaire-americains-en-2026_6822622_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-16",
      "heure": "18:10",
      "texte": "« Donald Trump ne va pas le tolérer longtemps » : à Cuba, la Chine avance méthodiquement ses pions",
@@ -2820,18 +2832,6 @@ window.VIGIE_DATA={
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1160023"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "11:23",
-     "texte": "La Colombie rompt ses relations diplomatiques avec Cuba et le Nicaragua",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261215-la-colombie-rompt-ses-relations-diplomatiques-avec-cuba-et-le-nicaragua"
       }
      ]
     }
