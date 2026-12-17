@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere": "2026-12-17T14:29:02+00:00",
-  "verification": "2026-12-17T14:29:02+00:00",
+  "genere": "2026-12-17T19:46:43+00:00",
+  "verification": "2026-12-17T19:46:43+00:00",
   "mode": "mots-cles",
   "sources_ok": 9,
   "sources_total": 10
@@ -88,19 +88,7 @@
    "depeches": [
     {
      "date": "2026-12-17",
-     "heure": "13:56",
-     "texte": "EN DIRECT, guerre en Ukraine : la mer Noire ne sera pas concernée par les trêves de Noël et du Nouvel An, selon le Kremlin",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-la-mer-noire-ne-sera-pas-concernee-par-les-treves-de-noel-et-du-nouvel-an-selon-le-kremlin_6821338_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "12:33",
+     "heure": "19:30",
      "texte": "Guerre en Ukraine : l’UE réaffirme son soutien à Zelensky, accusé par Trump de ne pas vouloir la paix",
      "origine": "titre",
      "sources": [
@@ -112,49 +100,61 @@
     },
     {
      "date": "2026-12-17",
-     "heure": "10:34",
-     "texte": "Guerre en Ukraine : \"L'urgence absolue, c'est de donner à l'Ukraine les moyens de défendre son ciel\", souligne la ministre déléguée auprès de la ministre des Armées",
+     "heure": "18:45",
+     "texte": "Guerre en Ukraine : Poutine tente de rassurer les Européens sur ses intentions, la Biélorussie veut la paix",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-urgence-absolue-c-est-de-donner-a-l-ukraine-les-moyens-de-defendre-son-ciel-souligne-la-ministre-deleguee-aupres-de-la-ministre-des-armees_8333313.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4270801-20261217-guerre-ukraine-poutine-tente-rassurer-europeens-intentions-bielorussie-veut-paix?at_medium=display&at_campaign=149"
       }
      ]
     },
     {
      "date": "2026-12-17",
-     "heure": "10:31",
-     "texte": "UE : \"L'Ukraine progresse pas à pas vers notre Union\" (Ursula von der Leyen)",
+     "heure": "18:26",
+     "texte": "EN DIRECT, guerre en Ukraine : la Russie est « prête » à se défendre contre toute attaque, répète Vladimir Poutine",
      "origine": "titre",
      "sources": [
       {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-ue-l-ukraine-progresse-pas-%C3%A0-pas-vers-notre-union-ursula-von-der-leyen"
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-la-russie-est-prete-a-se-defendre-contre-toute-attaque-repete-vladimir-poutine_6821338_3210.html"
       }
      ]
     },
     {
      "date": "2026-12-17",
-     "heure": "10:30",
-     "texte": "Guerre en Ukraine, concurrence de Starlink... On vous explique pourquoi les satellites d'Eutelsat sont présentés comme stratégiques pour la souveraineté européenne",
+     "heure": "17:30",
+     "texte": "L’Union européenne ouvre un peu plus la porte à l’adhésion de l’Ukraine",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/sciences/espace/guerre-en-ukraine-concurrence-de-starlink-on-vous-explique-pourquoi-les-satellites-d-eutelsat-sont-presentes-comme-strategiques-pour-la-souverainete-europeenne_8332350.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/l-union-europeenne-ouvre-un-peu-plus-la-porte-a-l-adhesion-de-l-ukraine-20261217"
       }
      ]
     },
     {
      "date": "2026-12-17",
-     "heure": "10:26",
-     "texte": "Guerre en Ukraine : l'Union européenne affiche son soutien à Volodymyr Zelensky, malmené au G20",
+     "heure": "16:27",
+     "texte": "Zelensky à Bruxelles: l'UE ouvre à l'Ukraine les derniers chapitres de ses négociations d'adhésion",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-union-europeenne-affiche-son-soutien-a-volodymyr-zelensky-malmene-au-g20_8332899.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/europe/20261217-zelensky-%C3%A0-bruxelles-l-ue-ouvre-%C3%A0-l-ukraine-les-derniers-chapitres-de-ses-n%C3%A9gociations-d-adh%C3%A9sion"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "15:32",
+     "texte": "Russie : Une entreprise utilise des outils IA pour recruter des étrangers pour combattre en Ukraine… et se fait arnaquer",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4270749-20261217-russie-entreprise-utilise-outils-ia-recruter-etrangers-combattre-ukraine-fait-arnaquer?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -643,6 +643,18 @@
    "depeches": [
     {
      "date": "2026-12-17",
+     "heure": "12:00",
+     "texte": "Yémen : un million de civils pris au piège dans Taëz assiégée",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160030"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
      "heure": "09:29",
      "texte": "Un tanker frappé au large de Djibouti, sept disparus et la piste des Houthis",
      "origine": "titre",
@@ -698,18 +710,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-les-houthis-du-y%C3%A9men-annoncent-avoir-frapp%C3%A9-riyad-et-le-port-saoudien-de-jeddah"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "21:45",
-     "texte": "Nouvelles frappes des Houthis en Arabie saoudite, après une attaque meurtrière à Aden au Yémen",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261212-nouvelles-frappes-des-houthis-en-arabie-saoudite-apr%C3%A8s-une-attaque-meurtri%C3%A8re-%C3%A0-aden-au-y%C3%A9men"
       }
      ]
     }
@@ -796,6 +796,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-17",
+     "heure": "12:00",
+     "texte": "Corne de l’Afrique : le chef de l’ONU s’inquiète des répercussions régionales de la guerre au Soudan",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160032"
+      }
+     ]
+    },
+    {
      "date": "2026-12-16",
      "heure": "16:03",
      "texte": "Soudan: les pays du G7 s’inquiètent de la présence de troupes à la frontière éthiopienne",
@@ -852,18 +864,6 @@
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1160005"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "12:00",
-     "texte": "Au Soudan, le refuge fragile d’El-Obeid dans un pays en guerre : « C’est une autre lutte ici, tout est difficile »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/au-soudan-le-refuge-fragile-d-el-obeid-dans-un-pays-en-guerre-cest-une-autre-lutte-ici-tout-est-difficile-20261211"
       }
      ]
     }
@@ -1055,6 +1055,18 @@
    "depeches": [
     {
      "date": "2026-12-17",
+     "heure": "16:22",
+     "texte": "Radioactivité près des mines de cobalt en RDC: «Les populations exposées à ce risque ne sont pas informées»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261217-radioactivit%C3%A9-pr%C3%A8s-des-mines-de-cobalt-en-rdc-les-populations-expos%C3%A9es-%C3%A0-ce-risque-ne-sont-pas-inform%C3%A9es"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
      "heure": "10:35",
      "texte": "RD Congo : les combats perturbent l'approvisionnement des marchés à Uvira",
      "origine": "titre",
@@ -1110,18 +1122,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/afrique/article/2026/12/16/ebola-en-rdc-des-manifestants-denoncent-la-gestion-de-l-epidemie-dans-l-est_6822242_3212.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "14:36",
-     "texte": "RDC: le pessimisme des Congolais n'efface pas la popularité de Félix Tshisekedi, selon un sondage",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261216-rdc-le-pessimisme-des-congolais-n-efface-pas-la-popularit%C3%A9-de-f%C3%A9lix-tshisekedi-selon-un-sondage"
       }
      ]
     }
@@ -2628,6 +2628,18 @@
    "depeches": [
     {
      "date": "2026-12-17",
+     "heure": "18:00",
+     "texte": "La mort de casques bleus en Syrie met en lumière l’expansion de l’occupation israélienne dans le sud du pays",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/17/la-mort-de-casques-bleus-en-syrie-met-en-lumiere-l-expansion-de-l-occupation-israelienne-dans-le-sud-du-pays_6822606_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
      "heure": "08:41",
      "texte": "Syrie : quatre soldats de l’ONU tués dans une frappe israélienne, l’armée plaide «l’accident»",
      "origine": "titre",
@@ -2683,18 +2695,6 @@
       {
        "nom": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/syrie/4270514-20261216-israel-casques-bleus-tues-frappe-accidentelle-regrets-passe-sud-syrie?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "16:13",
-     "texte": "Syrie: au moins quatre Casques bleus de l'ONU tués dans une frappe accidentelle d'Israël",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261216-syrie-des-membres-de-l-onu-tu%C3%A9s-dans-une-frappe-accidentelle-d-isra%C3%ABl"
       }
      ]
     }
@@ -2877,6 +2877,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-17",
+     "heure": "17:49",
+     "texte": "La Cour pénale internationale rend publics des mandats d’arrêt contre deux hauts responsables vénézuéliens proches de l’ex-président Maduro",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/17/la-cour-penale-internationale-rend-public-des-mandats-d-arret-contre-deux-hauts-responsables-venezueliens-proches-de-l-ex-president-maduro_6822604_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "14:58",
+     "texte": "CPI: deux ex-responsables vénézuéliens visés par des mandats d'arrêt",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-cpi-deux-ex-responsables-v%C3%A9n%C3%A9zu%C3%A9liens-vis%C3%A9s-par-des-mandats-d-arr%C3%AAt"
+      }
+     ]
+    },
+    {
      "date": "2026-12-16",
      "heure": "21:00",
      "texte": "Est-ce l’heure de la réconciliation au Venezuela ?",
@@ -2921,30 +2945,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/15/au-venezuela-la-presidente-interimaire-delcy-rodriguez-organise-la-plus-grande-grace-de-l-histoire_6821876_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "13:51",
-     "texte": "Venezuela : 1 200 personnes graciées, dont une majorité de prisonniers politiques",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/venezuela-1-200-personnes-graciees-en-majorite-poursuivies-pour-motifs-politiques-20261215"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "10:01",
-     "texte": "La présidente par intérim du Venezuela gracie 1 200 personnes, en majorité poursuivies pour motifs politiques",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/venezuela/la-presidente-par-interim-du-venezuela-gracie-1-200-personnes-en-majorite-poursuivies-pour-motifs-politiques_8329695.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
