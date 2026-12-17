@@ -1,9 +1,9 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-17T00:57:43+00:00",
-  "verification": "2026-12-17T00:57:43+00:00",
+  "genere": "2026-12-17T07:21:47+00:00",
+  "verification": "2026-12-17T07:21:47+00:00",
   "mode": "mots-cles",
-  "sources_ok": 10,
+  "sources_ok": 9,
   "sources_total": 10
  },
  "situations": [
@@ -88,73 +88,73 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-17",
-     "heure": "00:13",
-     "texte": "Guerre en Ukraine: Smila, ville d'accueil pour des milliers de personnes déplacées",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261217-guerre-en-ukraine-smila-ville-d-accueil-pour-des-milliers-de-personnes-d%C3%A9plac%C3%A9es"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "22:32",
-     "texte": "Emmanuel Macron appelle tous les pays qui le peuvent à fournir des intercepteurs de missiles à l'Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-appelle-tous-les-pays-qui-le-peuvent-a-fournir-des-intercepteurs-de-missiles-a-l-ukraine_8332668.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "21:00",
-     "texte": "La Libye divisée, une arène favorable pour l’Ukraine et la Russie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/la-libye-divisee-une-arene-favorable-pour-l-ukraine-et-la-russie-20261216"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "20:28",
-     "texte": "Au lendemain du G20, Emmanuel Macron affiche son soutien à l'Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-lendemain-du-g20-emmanuel-macron-affiche-son-soutien-a-l-ukraine_8332563.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "20:27",
-     "texte": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky souhaite qu’un cessez-le-feu durable découle des trêves prévues pour les fêtes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-volodymyr-zelensky-souhaite-qu-un-cessez-le-feu-durable-debouche-des-treves-prevues-pour-les-fetes_6821338_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "20:17",
-     "texte": "Guerre en Ukraine : Zelensky au sommet de l’UE… Le bilan du mercredi 16 décembre",
+     "heure": "06:49",
+     "texte": "« La première mondiale d’une œuvre jusqu’ici ignorée » : Le « baiser » à l’Ukraine de l’Opéra de Montpellier",
      "origine": "titre",
      "sources": [
       {
        "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1757-point-conflit-ukrainien-poutine-aujourdhui-20261216"
+       "url": "https://www.la-croix.com/culture/la-premiere-mondiale-d-une-ouvre-jusquici-ignoree-le-baiser-a-lukraine-de-lopera-de-montpellier-20261217"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "06:02",
+     "texte": "Guerre en Ukraine : Volodymyr Zelensky recadre Donald Trump, les Européens affichent leur soutien à l’Ukraine… Le point sur la nuit",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-volodymyr-zelensky-recadre-donald-trump-les-europeens-affichent-leur-soutien-a-lukraine-le-point-sur-la-nuit-ae9c1936-f9c3-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "05:58",
+     "texte": "EN DIRECT, guerre en Ukraine : les Etats-Unis démentent exercer des pressions sur Kiev pour obtenir des concessions territoriales",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-nous-preservons-notre-unite-se-felicite-volodymyr-zelensky-apres-le-sommet-de-l-union-europeenne_6821338_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "05:33",
+     "texte": "«Je n’ai pas les mots»: en Ukraine, l'émotion des prisonniers de guerre de retour dans leur pays",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/europe/20261217-je-n-ai-pas-les-mots-en-ukraine-l-%C3%A9motion-des-prisonniers-de-guerre-de-retour-dans-leur-pays"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "05:10",
+     "texte": "EN DIRECT Guerre en Ukraine : Ursula von der Leyen espère que la trêve de Noël débouche sur une « paix durable »…",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4270586-20261217-direct-guerre-ukraine-ursula-von-der-leyen-espere-treve-noel-debouche-paix-durable?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "04:39",
+     "texte": "Guerre en Ukraine : un sommet européen express pour faire bloc derrière Volodymyr Zelensky",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/17/guerre-en-ukraine-un-sommet-europeen-express-pour-faire-bloc-derriere-volodymyr-zelensky_6822498_3210.html"
       }
      ]
     }
@@ -365,6 +365,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-17",
+     "heure": "06:24",
+     "texte": "L'Égypte se prépare-t-elle à former des Palestiniens pour assurer la sécurité à Gaza?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261217-l-%C3%A9gypte-se-pr%C3%A9pare-t-elle-%C3%A0-former-des-palestiniens-pour-assurer-la-s%C3%A9curit%C3%A9-%C3%A0-gaza"
+      }
+     ]
+    },
+    {
      "date": "2026-12-16",
      "heure": "04:25",
      "texte": "La Jordanie, lieu d’exil temporaire des mutilés de Gaza : «J’y ai trouvé une deuxième maison et un sentiment d’appartenance»",
@@ -421,18 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/russie/cnews-650-000-euros-d-amende-pour-des-sequences-sur-gaza-et-l-ukraine_8329272.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "09:10",
-     "texte": "Gaza : « Une tragédie humaine »… Le nouveau gouvernement d’Israël change de ton mais frappe encore",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/israel/4269907-20261214-gaza-tragedie-humaine-nouveau-gouvernement-israel-change-sept-morts-frappes?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -506,6 +506,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-17",
+     "heure": "05:15",
+     "texte": "Dans le sud du Liban occupé par l’armée israélienne, ONG et habitants enclavés redoutent la fin de la Finul",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/dans-le-sud-du-liban-occupe-par-larmee-israelienne-ong-et-habitants-enclaves-redoutent-la-fin-de-la-finul-20261217_BUD6CULKJJEDRDMKFB2IXBOB3A/"
+      }
+     ]
+    },
+    {
      "date": "2026-12-15",
      "heure": "18:07",
      "texte": "« Le 1er janvier, ça sera l’inconnue » : pour le dernier Noël des casques bleus, les Libanais veulent garder espoir",
@@ -562,18 +574,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/un-vide-n-est-dans-linteret-de-personne-le-casse-tete-de-lapres-finul-dans-le-sud-du-liban-20261213"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "06:30",
-     "texte": "Liban: la mobilisation du Hezbollah contre le pouvoir s'étend, violents affrontements à Beyrouth",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261213-liban-la-mobilisation-du-hezbollah-contre-le-pouvoir-s-%C3%A9tend-violents-affrontements-%C3%A0-beyrouth"
       }
      ]
     }
@@ -642,6 +642,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-17",
+     "heure": "05:00",
+     "texte": "« Riyad est sûre, sinon je ne serais pas là » : dans la capitale saoudienne, la vie continue malgré la menace houthiste",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/17/riyad-est-sure-sinon-je-ne-serais-pas-la-dans-la-capitale-saoudienne-la-vie-continue-malgre-la-menace-houthiste_6822501_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-13",
      "heure": "16:31",
      "texte": "Conflit au Yémen : les Houthis et Riyad se rendent coup pour coup",
@@ -698,18 +710,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/proche-orient/yemen/au-yemen-des-frappes-sur-une-prison-font-plus-de-50-morts_8326527.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "12:39",
-     "texte": "Au Yémen, 55 morts dans le bombardement d’une prison, selon les houthistes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/12/au-yemen-55-morts-dans-le-bombardement-d-une-prison-selon-les-houthistes_6821162_3210.html"
       }
      ]
     }
@@ -1054,6 +1054,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-17",
+     "heure": "05:00",
+     "texte": "En République démocratique du Congo, les abords dangereusement radioactifs des mines de cobalt",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-16",
      "heure": "17:23",
      "texte": "RD Congo : le Rwanda rejette la demande de trêve de Kinshasa dans l'Est",
@@ -1110,18 +1122,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-en-rd-congo-la-mode-se-mobilise-contre-ebola-%C3%A0-la-kivu-fashion-week"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "23:08",
-     "texte": "RD Congo et Rwanda s’opposent sur les conditions d’une trêve dans l’Est",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-rd-congo-et-rwanda-s-opposent-sur-les-conditions-d-une-tr%C3%AAve-dans-l-est"
       }
      ]
     }
@@ -1198,6 +1198,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-17",
+     "heure": "05:10",
+     "texte": "L’UE approuve une mission de sécurité au Sahel avec un déploiement initial en Mauritanie et au Tchad",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261217-l-ue-approuve-une-mission-de-s%C3%A9curit%C3%A9-au-sahel-avec-un-d%C3%A9ploiement-initial-en-mauritanie-et-au-tchad"
+      }
+     ]
+    },
+    {
      "date": "2026-12-16",
      "heure": "13:33",
      "texte": "Mali: deux anciens combattants de Wagner et de l'Africa Corps russe racontent les exactions",
@@ -1254,18 +1266,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261215-mali-plusieurs-civils-tu%C3%A9s-%C3%A0-m%C3%A9naka-le-groupe-%C3%A9tat-islamique-au-sahel-est-de-plus-en-plus-fort"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "13:46",
-     "texte": "Au Niger, la communauté Mahamid dans le collimateur de Niamey, cherche l'exil dans les pays voisins",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261215-au-niger-la-communaut%C3%A9-mahamid-dans-le-collimateur-de-niamey-cherche-l-exil-dans-les-pays-voisins"
       }
      ]
     }
@@ -2615,6 +2615,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-17",
+     "heure": "06:42",
+     "texte": "Mort de quatre Casques bleus en Syrie : Israël exprime ses « regrets »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-292-moyen-orient-bilan-resume-aujourdhui-20261217"
+      }
+     ]
+    },
+    {
      "date": "2026-12-16",
      "heure": "20:02",
      "texte": "🔴 Syrie : quatre Casques bleus népalais tués dans une frappe \"accidentelle\" israélienne sur une position de l'ONU",
@@ -2671,18 +2683,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/moyen-orient/20261216-syrie-des-membres-de-l-onu-tu%C3%A9s-dans-une-frappe-accidentelle-d-isra%C3%ABl"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "16:11",
-     "texte": "Deux casques bleus népalais tués en Syrie par un tir accidentel des forces israéliennes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/16/des-casques-bleus-nepalais-tues-en-syrie-par-un-tir-accidentel-des-forces-israeliennes_6822234_3210.html"
       }
      ]
     }
