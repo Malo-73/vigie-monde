@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-18T18:10:36+00:00",
-  "verification": "2026-12-18T18:10:36+00:00",
+  "genere": "2026-12-18T22:07:10+00:00",
+  "verification": "2026-12-18T22:07:10+00:00",
   "mode": "mots-cles",
   "sources_ok": 9,
   "sources_total": 10
@@ -88,13 +88,61 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-18",
-     "heure": "18:00",
+     "heure": "20:18",
+     "texte": "Guerre en Ukraine : le pont de Crimée de nouveau ciblé… Le bilan du vendredi 18 décembre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1759-point-conflit-ukrainien-poutine-aujourdhui-20261218"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "20:01",
+     "texte": "EN DIRECT, guerre en Ukraine : Valeri Zaloujny, ambassadeur ukrainien au Royaume-Uni et rival de Volodymyr Zelensky, démissionne",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-valeri-zaloujny-ambassadeur-ukrainien-au-royaume-uni-et-rival-de-volodymyr-zelensky-demissionne_6821338_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "19:56",
      "texte": "Vitali Klitschko, maire de Kiev : « L’armée russe cherche à briser l’esprit de résistance du peuple ukrainien »",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/vitali-klitschko-maire-de-kiev-l-armee-russe-cherche-a-briser-l-esprit-de-resistance-du-peuple-ukrainien-20261218"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "19:45",
+     "texte": "«Pourquoi déménager? De toute façon, c’est dangereux partout» : à Kiev et Izyoum, les Ukrainiens pris au piège de l’hiver de la guerre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/pourquoi-demenager-de-toute-facon-c-est-dangereux-partout-a-kiev-et-izyoum-les-ukrainiens-pris-au-piege-de-l-hiver-de-la-guerre-20261218"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "18:50",
+     "texte": "Guerre en Ukraine : Zelensky veut croire à une paix imminente, Kiev se rapproche d’une adhésion à l’UE",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4270967-20261218-guerre-ukraine-zelensky-veut-croire-paix-imminente-kiev-rapproche-ue?at_medium=display&at_campaign=149"
       }
      ]
     },
@@ -107,54 +155,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/18/oleg-orlov-dissident-en-exil-bien-qu-opposant-a-poutine-en-tant-que-citoyen-russe-j-ai-ma-part-de-responsabilite-dans-la-guerre-atroce-contre-l-ukraine_6822865_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "16:34",
-     "texte": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dit avoir proposé à Donald Trump d’allonger le cessez-le-feu",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-volodymyr-zelensky-dit-avoir-propose-a-donald-trump-d-allonger-le-cessez-le-feu_6821338_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "15:50",
-     "texte": "\"L'Ukraine rave encore\" : malgré la guerre, la jeunesse résiste en musique",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-l-ukraine-rave-encore-malgr%C3%A9-la-guerre-la-jeunesse-r%C3%A9siste-en-musique"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "15:07",
-     "texte": "Guerre en Ukraine : La Russie a-t-elle payé des jeunes filles pour étrangler ou empoisonner des soldats ennemis ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4270959-20261218-guerre-ukraine-russie-paye-jeunes-filles-etrangler-empoisonner-soldats-ennemis?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "14:43",
-     "texte": "Guerre en Ukraine : le pont de Crimée à nouveau ciblé ; frappe sur Louhansk",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1759-point-conflit-ukrainien-poutine-aujourdhui-20261218"
       }
      ]
     }
@@ -229,6 +229,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-18",
+     "heure": "19:25",
+     "texte": "Dans le détroit d’Ormuz, au moins 200 attaques contre des navires commerciaux depuis le début de la guerre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/18/dans-le-detroit-d-ormuz-au-moins-200-attaques-contre-des-navires-commerciaux-depuis-le-debut-de-la-guerre_6822884_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
      "heure": "17:38",
      "texte": "Une attaque près d’une mosquée en Iran fait quatre morts et huit blessés, l’assaillant arrêté",
      "origine": "titre",
@@ -284,18 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/16/canada-les-services-de-renseignement-pointent-l-implication-de-l-iran-dans-des-attaques-contre-des-sites-juifs-et-le-consulat-americain-a-toronto_6822283_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "18:02",
-     "texte": "Guerre en Iran : Pour Trump, la hausse de l’essence était « un petit prix à payer »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4270306-20261215-guerre-iran-trump-hausse-essence-petit-prix-payer?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -366,6 +366,30 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-18",
+     "heure": "20:46",
+     "texte": "Tsahal voué à «rester très longtemps» à Gaza selon Eisenkot, appel au calme après les manifestations pro-Nétanyahou… L’actu en Israël ce vendredi 18 décembre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/tsahal-voue-a-rester-tres-longtemps-a-gaza-selon-eisenkot-appel-au-calme-apres-les-manifestations-pro-netanyahou-lactu-en-israel-ce-vendredi-18-decembre-20261218_Q3ZILRSXXZGLVMIFHWNZZCXQPI/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "18:52",
+     "texte": "\"Ce dispositif est appelé à durer très longtemps\" : le Premier ministre israélien, Gadi Eisenkot, affirme qu'Israël ne quittera pas Gaza dans un \"avenir proche\"",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_8335704.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
      "heure": "14:51",
      "texte": "Gadi Eisenkot affirme qu’Israël ne quittera pas Gaza dans un « avenir proche »",
      "origine": "titre",
@@ -409,30 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/palestine/gaza/temoignages-une-trentaine-de-personnes-ces-derniers-jours-a-gaza-le-froid-et-la-pluie-favorisent-le-developpement-des-maladies-respiratoires_8334693.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "08:14",
-     "texte": "Maladies à Gaza, Trump Vs Congrès et Pixar récompensée par PETA : ça dit quoi ce 18 décembre ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/maladies-a-gaza-trump-vs-congres-et-pixar-recompensee-par-peta-ca-dit-quoi-ce-18-decembre_8325951.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "07:41",
-     "texte": "« Le décor de notre vie : des décombres et des détritus » : à Gaza, le dénuement sans fin",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/le-decor-de-notre-vie-des-decombres-et-des-detritus-a-gaza-le-denuement-sans-fin-20261218"
       }
      ]
     }
@@ -507,6 +507,54 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-18",
+     "heure": "19:53",
+     "texte": "Liban : le Conseil de sécurité de l’ONU autorise la Finul à continuer certaines missions en 2027",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/18/liban-le-conseil-de-securite-de-l-onu-autorise-la-finul-a-continuer-certaines-missions-en-2027_6822888_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "19:23",
+     "texte": "Vote à l’ONU sur l’avenir de la Finul au Liban : Paris gagne du temps, mais perd du terrain",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/vote-a-lonu-sur-lavenir-de-la-finul-paris-gagne-du-temps-mais-perd-du-terrain-20261218_C77D3CAG45AJLPCMUBDHIW5KBM/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "19:08",
+     "texte": "Liban: le Conseil de sécurité de l'ONU autorise la Finul à continuer certaines missions en 2027",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261218-liban-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-autorise-la-finul-%C3%A0-continuer-certaines-missions-en-2027"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "18:12",
+     "texte": "Liban : l’ONU autorise la Finul à poursuivre quatre missions pendant son retrait jusqu’en 2027",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/liban-l-onu-autorise-la-finul-a-poursuivre-quatre-missions-pendant-son-retrait-jusquen-2027-20261218"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
      "heure": "18:08",
      "texte": "Liban : la Finul autorisée à poursuivre certaines de ses missions en 2027",
      "origine": "titre",
@@ -526,54 +574,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/proche-orient/liban/liban-bras-de-fer-entre-l-etat-et-le-hezbollah_8333496.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "17:29",
-     "texte": "Liban : après 47 ans, les Casques bleus sur le départ",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-liban-apr%C3%A8s-47-ans-les-casques-bleus-sur-le-d%C3%A9part"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "11:49",
-     "texte": "Au Liban, quel avenir pour les Casques bleus français de la Finul ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/au-liban-quel-avenir-pour-les-casques-bleus-francais-de-la-finul-20261217_A2WB74AQGRCNBDHCHNSYFCQXB4/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "05:15",
-     "texte": "Dans le sud du Liban occupé par l’armée israélienne, ONG et habitants enclavés redoutent la fin de la Finul",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/dans-le-sud-du-liban-occupe-par-larmee-israelienne-ong-et-habitants-enclaves-redoutent-la-fin-de-la-finul-20261217_BUD6CULKJJEDRDMKFB2IXBOB3A/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "18:07",
-     "texte": "« Le 1er janvier, ça sera l’inconnue » : pour le dernier Noël des casques bleus, les Libanais veulent garder espoir",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/religion/le-1er-janvier-ca-sera-l-inconnue-pour-le-dernier-noel-des-casques-bleus-les-libanais-veulent-garder-espoir-20261215"
       }
      ]
     }
@@ -1199,6 +1199,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-18",
+     "heure": "20:30",
+     "texte": "«C’est un pari, mais pas plus risqué que celui de l’isolement» : pourquoi l’Europe veut renouer avec les États du Sahel",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/c-est-un-pari-mais-pas-plus-risque-que-celui-de-l-isolement-pourquoi-l-europe-veut-renouer-avec-les-etats-du-sahel-20261218"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
      "heure": "16:52",
      "texte": "Niger : chassés de leur pays, des nomades arabes trouvent un accueil incertain au Nigeria",
      "origine": "titre",
@@ -1254,18 +1266,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261217-mali-l-arm%C3%A9e-affirme-avoir-lib%C3%A9r%C3%A9-dix-huit-otages-chinois-op%C3%A9ration-ou-ran%C3%A7on"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "05:10",
-     "texte": "L’UE approuve une mission de sécurité au Sahel avec un déploiement initial en Mauritanie et au Tchad",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261217-l-ue-approuve-une-mission-de-s%C3%A9curit%C3%A9-au-sahel-avec-un-d%C3%A9ploiement-initial-en-mauritanie-et-au-tchad"
       }
      ]
     }
