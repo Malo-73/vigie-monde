@@ -1,9 +1,9 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-18T12:56:20+00:00",
-  "verification": "2026-12-18T12:56:20+00:00",
+  "genere": "2026-12-18T18:10:36+00:00",
+  "verification": "2026-12-18T18:10:36+00:00",
   "mode": "mots-cles",
-  "sources_ok": 10,
+  "sources_ok": 9,
   "sources_total": 10
  },
  "situations": [
@@ -88,73 +88,73 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-18",
-     "heure": "11:44",
-     "texte": "Guerre en Ukraine : Le Kremlin aurait commencé à sonder la population sur l’usage de l’arme nucléaire",
+     "heure": "18:00",
+     "texte": "Vitali Klitschko, maire de Kiev : « L’armée russe cherche à briser l’esprit de résistance du peuple ukrainien »",
      "origine": "titre",
      "sources": [
       {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4270915-20261218-guerre-ukraine-kremlin-commence-sonder-population-usage-arme-nucleaire?at_medium=display&at_campaign=149"
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/vitali-klitschko-maire-de-kiev-l-armee-russe-cherche-a-briser-l-esprit-de-resistance-du-peuple-ukrainien-20261218"
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "heure": "11:35",
-     "texte": "EN DIRECT, guerre en Ukraine : reprise du trafic ferroviaire sur le pont de Crimée",
+     "heure": "17:00",
+     "texte": "Oleg Orlov, dissident en exil : « Bien qu’opposant à Poutine, en tant que citoyen russe, j’ai ma part de responsabilité dans la guerre atroce contre l’Ukraine »",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-reprise-du-trafic-ferroviaire-sur-le-pont-de-crimee_6821338_3210.html"
+       "url": "https://www.lemonde.fr/international/article/2026/12/18/oleg-orlov-dissident-en-exil-bien-qu-opposant-a-poutine-en-tant-que-citoyen-russe-j-ai-ma-part-de-responsabilite-dans-la-guerre-atroce-contre-l-ukraine_6822865_3210.html"
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "heure": "09:27",
-     "texte": "Malgré la guerre, l'Ukraine rave encore",
+     "heure": "16:34",
+     "texte": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dit avoir proposé à Donald Trump d’allonger le cessez-le-feu",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-volodymyr-zelensky-dit-avoir-propose-a-donald-trump-d-allonger-le-cessez-le-feu_6821338_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "15:50",
+     "texte": "\"L'Ukraine rave encore\" : malgré la guerre, la jeunesse résiste en musique",
      "origine": "titre",
      "sources": [
       {
        "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/reporters/20261218-malgr%C3%A9-la-guerre-l-ukraine-rave-encore-techno"
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-l-ukraine-rave-encore-malgr%C3%A9-la-guerre-la-jeunesse-r%C3%A9siste-en-musique"
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "heure": "08:52",
-     "texte": "Une nouvelle guerre qui oppose hommes et machines : sur la ligne de front, les robots ukrainiens mènent la vie dure aux forces russes",
+     "heure": "15:07",
+     "texte": "Guerre en Ukraine : La Russie a-t-elle payé des jeunes filles pour étrangler ou empoisonner des soldats ennemis ?",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/europe/ukraine/sur-la-ligne-de-front-les-robots-ukrainiens-menent-la-vie-dure-aux-russes-64616c76-f7cb-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4270959-20261218-guerre-ukraine-russie-paye-jeunes-filles-etrangler-empoisonner-soldats-ennemis?at_medium=display&at_campaign=149"
       }
      ]
     },
     {
      "date": "2026-12-18",
-     "heure": "08:21",
-     "texte": "L’Ukraine frappe de nouveau le pont de Crimée",
+     "heure": "14:43",
+     "texte": "Guerre en Ukraine : le pont de Crimée à nouveau ciblé ; frappe sur Louhansk",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/europe/lukraine-frappe-de-nouveau-le-pont-de-crimee-20261218_SN4VMOMWWFC2TKZT6DVO7FTYGY/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "07:54",
-     "texte": "Une frappe ukrainienne a fait trois morts en territoire occupé par la Russie, affirment les autorités prorusses de Lougansk",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-ukrainienne-a-fait-trois-morts-en-territoire-occupe-par-la-russie-affirment-les-autorites-prorusses-de-lougansk_8334645.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1759-point-conflit-ukrainien-poutine-aujourdhui-20261218"
       }
      ]
     }
@@ -229,8 +229,8 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-18",
-     "heure": "11:49",
-     "texte": "Iran : au moins deux morts et douze blessés dans une attaque près d’une mosquée, l’assaillant arrêté",
+     "heure": "17:38",
+     "texte": "Une attaque près d’une mosquée en Iran fait quatre morts et huit blessés, l’assaillant arrêté",
      "origine": "titre",
      "sources": [
       {
@@ -366,6 +366,30 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-18",
+     "heure": "14:51",
+     "texte": "Gadi Eisenkot affirme qu’Israël ne quittera pas Gaza dans un « avenir proche »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/18/gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_6822842_6325529.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "14:27",
+     "texte": "Israël ne quittera pas Gaza dans un « futur proche », affirme le nouveau Premier ministre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/israel/4270963-20261218-israel-quittera-gaza-futur-proche-affirme-nouveau-premier-ministre?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
      "heure": "09:37",
      "texte": "L'Egypte va former la nouvelle police de Gaza, annonce le \"Conseil de paix\" de Donald Trump",
      "origine": "titre",
@@ -409,30 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/le-decor-de-notre-vie-des-decombres-et-des-detritus-a-gaza-le-denuement-sans-fin-20261218"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "05:10",
-     "texte": "Israël : sur Gaza, un nouveau discours, mais une continuité sur le terrain",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/israel-sur-gaza-un-nouveau-discours-mais-une-continuite-sur-le-terrain-20261217"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "06:24",
-     "texte": "L'Égypte se prépare-t-elle à former des Palestiniens pour assurer la sécurité à Gaza?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261217-l-%C3%A9gypte-se-pr%C3%A9pare-t-elle-%C3%A0-former-des-palestiniens-pour-assurer-la-s%C3%A9curit%C3%A9-%C3%A0-gaza"
       }
      ]
     }
@@ -506,6 +506,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-18",
+     "heure": "18:08",
+     "texte": "Liban : la Finul autorisée à poursuivre certaines de ses missions en 2027",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261218-liban-finul-autoris%C3%A9e-poursuivre-certaines-missions-2027-onu-r%C3%A9solution-france"
+      }
+     ]
+    },
+    {
      "date": "2026-12-17",
      "heure": "21:00",
      "texte": "Liban : bras de fer entre l'État et le Hezbollah",
@@ -562,18 +574,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/religion/le-1er-janvier-ca-sera-l-inconnue-pour-le-dernier-noel-des-casques-bleus-les-libanais-veulent-garder-espoir-20261215"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "09:53",
-     "texte": "Israël mène des frappes au Liban, et dit avoir visé des infrastructures du Hezbollah",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/israel-dit-avoir-vise-des-infrastructures-du-hezbollah-au-liban_8329701.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -643,6 +643,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-18",
+     "heure": "15:59",
+     "texte": "Yémen : les Houthis asphyxient Taëz… et utilisent des influenceurs pour le nier",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/les-observateurs/20261218-yemen-houthis-asphyxient-ta%C3%ABz-blocus-humanitaire-influenceurs"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
      "heure": "06:25",
      "texte": "Yémen: l'ONU redoute une «catastrophe humanitaire» dans la ville assiégée de Taëz",
      "origine": "titre",
@@ -698,18 +710,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/17/riyad-est-sure-sinon-je-ne-serais-pas-la-dans-la-capitale-saoudienne-la-vie-continue-malgre-la-menace-houthiste_6822501_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "16:31",
-     "texte": "Conflit au Yémen : les Houthis et Riyad se rendent coup pour coup",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/conflit-au-yemen-les-houthis-et-riyad-se-rendent-coup-pour-coup-20261213_7O3NBVFXAZDYZND7OIOK6PDYEI/"
       }
      ]
     }
@@ -1055,6 +1055,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-18",
+     "heure": "17:00",
+     "texte": "En RDC, TV5Monde suspendue pour sa couverture de l’enquête belge visant des proches de Félix Tshisekedi",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/18/en-rdc-tv5monde-suspendue-pour-sa-couverture-de-l-enquete-belge-visant-des-proches-de-felix-tshisekedi_6822867_3212.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
      "heure": "04:05",
      "texte": "RDC: le projet de cantonnement des combattants du FDLR à Kitona divise Kinshasa et Kigali",
      "origine": "titre",
@@ -1110,18 +1122,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "17:23",
-     "texte": "RD Congo : le Rwanda rejette la demande de trêve de Kinshasa dans l'Est",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-rd-congo-le-rwanda-rejette-la-demande-de-tr%C3%AAve-de-kinshasa-dans-l-est"
       }
      ]
     }
@@ -1199,6 +1199,30 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-18",
+     "heure": "16:52",
+     "texte": "Niger : chassés de leur pays, des nomades arabes trouvent un accueil incertain au Nigeria",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-niger-chass%C3%A9s-de-leur-pays-des-nomades-arabes-trouvent-un-accueil-incertain-au-nigeria"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "16:45",
+     "texte": "L’Union européenne relance sa coopération sécuritaire au Sahel, malgré ses divisions",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/18/l-union-europeenne-relance-sa-cooperation-securitaire-au-sahel-malgre-ses-divisions_6822862_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
      "heure": "04:10",
      "texte": "Mali: les jihadistes du Jnim maintiennent le blocus de Tonka depuis trois semaines, l'armée poursuit ses opérations",
      "origine": "titre",
@@ -1242,30 +1266,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261217-l-ue-approuve-une-mission-de-s%C3%A9curit%C3%A9-au-sahel-avec-un-d%C3%A9ploiement-initial-en-mauritanie-et-au-tchad"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "13:33",
-     "texte": "Mali: deux anciens combattants de Wagner et de l'Africa Corps russe racontent les exactions",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261216-mali-deux-anciens-combattants-de-wagner-et-de-l-africa-corps-russe-racontent-les-exactions"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "18:02",
-     "texte": "Au Nigeria, l'arrivée de nomades arabes Mahamid expulsés du Niger suscite des inquiétudes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261215-au-nigeria-l-arriv%C3%A9e-de-nomades-arabes-mahamid-expuls%C3%A9s-du-niger-suscite-des-inqui%C3%A9tudes"
       }
      ]
     }
@@ -2038,6 +2038,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-18",
+     "heure": "14:30",
+     "texte": "Le Japon dévoile une refonte de sa politique sécuritaire, qu’il présente comme « défensive »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/18/le-japon-devoile-une-refonte-de-sa-politique-securitaire-qu-il-presente-comme-defensive_6822838_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-13",
      "heure": "04:57",
      "texte": "La Corée du Nord met un gros coup de pression militaire sur le Japon",
@@ -2525,6 +2537,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-18",
+     "heure": "15:29",
+     "texte": "Huit femmes et sept enfants meurent dans un naufrage à Lampedusa après être partis de Libye",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/migrants/huit-femmes-et-sept-enfants-meurent-dans-un-naufrage-a-lampedusa-apres-etre-partis-de-libye_8335209.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
      "date": "2026-12-16",
      "heure": "21:00",
      "texte": "La Libye divisée, une arène favorable pour l’Ukraine et la Russie",
@@ -2581,18 +2605,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/les-deboires-de-la-turquie-en-libye-20261209"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "16:43",
-     "texte": "INFO OUEST-FRANCE. Procès du financement libyen : Nicolas Sarkozy et ses ex-ministres se pourvoient en cassation, Alexandre Djouhri renonce",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/politique/nicolas-sarkozy/info-ouest-france-proces-libyen-nicolas-sarkozy-et-ses-ex-ministres-ont-forme-un-pourvoi-en-cassation-alexandre-djouhri-renonce-a15cec48-f25a-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -2788,6 +2800,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-18",
+     "heure": "17:44",
+     "texte": "L’armée américaine préparerait une opération militaire sur Cuba, selon les médias américains",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/l-armee-americaine-preparerait-une-operation-militaire-sur-cuba-selon-les-medias-americains-20261218"
+      }
+     ]
+    },
+    {
      "date": "2026-12-17",
      "heure": "23:38",
      "texte": "Cuba : des dirigeants du régime communiste ont demandé l'aide des États-Unis pour fuir",
@@ -2846,18 +2870,6 @@ window.VIGIE_DATA={
        "url": "https://www.la-croix.com/international/accord-avec-le-vatican-cuba-annonce-une-grace-presidentielle-pour-plus-de-700-prisonniers-20261216"
       }
      ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "01:34",
-     "texte": "Cuba : avant Noël, plus de 700 prisonniers bénéficient d'une grâce présidentielle",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-cuba-annonce-grace-presidentielle-700-prisonniers"
-      }
-     ]
     }
    ]
   },
@@ -2900,6 +2912,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-18",
+     "heure": "14:00",
+     "texte": "Au Venezuela, la drôle de campagne de l’opposante rentrée d’exil, Maria Corina Machado",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/18/au-venezuela-la-drole-de-campagne-de-l-opposante-rentree-d-exil-maria-corina-machado_6822835_3210.html"
+      }
+     ]
+    },
     {
      "date": "2026-12-18",
      "heure": "09:16",
@@ -2957,18 +2981,6 @@ window.VIGIE_DATA={
       {
        "nom": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/4270454-20261216-venezuela-personnalites-graciees-presidente-interim-delcy-rodriguez?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "19:00",
-     "texte": "Guet-apens, élections reportées, soutien américain : au Venezuela, l’opposition désemparée face aux tenants du régime",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/guet-apens-elections-reportees-soutien-americain-au-venezuela-l-opposition-desemparee-face-aux-tenants-du-regime-20261215"
       }
      ]
     }
