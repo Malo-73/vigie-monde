@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-17T23:40:31+00:00",
-  "verification": "2026-12-17T23:40:31+00:00",
+  "genere": "2026-12-18T05:31:47+00:00",
+  "verification": "2026-12-18T05:31:47+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -87,6 +87,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-18",
+     "heure": "05:27",
+     "texte": "Ukraine: la presse indépendante sous pression face au risque de mobilisation de ses journalistes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/europe/20261218-ukraine-la-presse-ind%C3%A9pendante-sous-pression-face-au-risque-de-mobilisation-de-ses-journalistes"
+      }
+     ]
+    },
+    {
      "date": "2026-12-17",
      "heure": "22:44",
      "texte": "Le Premier ministre israélien Gadi Eisenkot et le président ukrainien Volodymyr Zelensky ont convenu au téléphone de se rencontrer prochainement",
@@ -143,18 +155,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-ukraine-l-ue-acc%C3%A9l%C3%A8re-le-rapprochement-avec-kiev-apr%C3%A8s-le-g20"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "17:30",
-     "texte": "L’Union européenne ouvre un peu plus la porte à l’adhésion de l’Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/l-union-europeenne-ouvre-un-peu-plus-la-porte-a-l-adhesion-de-l-ukraine-20261217"
       }
      ]
     }
@@ -365,6 +365,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-18",
+     "heure": "05:10",
+     "texte": "Israël : sur Gaza, un nouveau discours, mais une continuité sur le terrain",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/israel-sur-gaza-un-nouveau-discours-mais-une-continuite-sur-le-terrain-20261217"
+      }
+     ]
+    },
+    {
      "date": "2026-12-17",
      "heure": "06:24",
      "texte": "L'Égypte se prépare-t-elle à former des Palestiniens pour assurer la sécurité à Gaza?",
@@ -421,18 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-289-moyen-orient-bilan-resume-aujourdhui-20261214"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "18:57",
-     "texte": "CNews : 650 000 euros d'amende pour des séquences sur Gaza et l'Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/russie/cnews-650-000-euros-d-amende-pour-des-sequences-sur-gaza-et-l-ukraine_8329272.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -642,6 +642,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-18",
+     "heure": "05:00",
+     "texte": "Au Yémen, au cœur des derniers bastions qui résistent à la puissante armée des rebelles houthis : le récit des envoyées spéciales du Figaro Magazine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/au-yemen-au-coeur-des-derniers-bastions-qui-resistent-a-la-puissante-armee-des-rebelles-houthis-le-recit-des-envoyees-speciales-du-figaro-magazine-20261218"
+      }
+     ]
+    },
+    {
      "date": "2026-12-17",
      "heure": "12:00",
      "texte": "Yémen : un million de civils pris au piège dans Taëz assiégée",
@@ -698,18 +710,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-y%C3%A9men-on-assiste-%C3%A0-un-statu-quo"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "15:35",
-     "texte": "Les Houthis du Yémen annoncent avoir frappé Riyad et le port saoudien de Jeddah",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-les-houthis-du-y%C3%A9men-annoncent-avoir-frapp%C3%A9-riyad-et-le-port-saoudien-de-jeddah"
       }
      ]
     }
@@ -1054,6 +1054,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-18",
+     "heure": "04:05",
+     "texte": "RDC: le projet de cantonnement des combattants du FDLR à Kitona divise Kinshasa et Kigali",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261218-rdc-le-projet-de-cantonnement-des-combattants-du-fdlr-%C3%A0-kitona-divise-kinshasa-et-kigali"
+      }
+     ]
+    },
+    {
      "date": "2026-12-17",
      "heure": "16:22",
      "texte": "Radioactivité près des mines de cobalt en RDC: «Les populations exposées à ce risque ne sont pas informées»",
@@ -1110,18 +1122,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-ebola-en-rdc-la-mode-comme-outil-de-sensibilisation"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "16:53",
-     "texte": "Ebola en RDC : des manifestants dénoncent la gestion de l’épidémie dans l’Est",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/16/ebola-en-rdc-des-manifestants-denoncent-la-gestion-de-l-epidemie-dans-l-est_6822242_3212.html"
       }
      ]
     }
@@ -1198,6 +1198,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-18",
+     "heure": "04:10",
+     "texte": "Mali: les jihadistes du Jnim maintiennent le blocus de Tonka depuis trois semaines, l'armée poursuit ses opérations",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261218-mali-les-jihadistes-du-jnim-maintiennent-le-blocus-de-tonka-depuis-trois-semaines-l-arm%C3%A9e-poursuit-ses-op%C3%A9rations"
+      }
+     ]
+    },
+    {
      "date": "2026-12-17",
      "heure": "21:44",
      "texte": "Burkina Faso : Ibrahim Traoré a-t-il vraiment reçu des missiles Satan 2 de la Russie ?",
@@ -1254,18 +1266,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261215-au-nigeria-l-arriv%C3%A9e-de-nomades-arabes-mahamid-expuls%C3%A9s-du-niger-suscite-des-inqui%C3%A9tudes"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "16:15",
-     "texte": "Sahel : l’Europe divisée sur un éventuel réengagement avec les Etats de la région",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/15/sahel-l-europe-divisee-sur-un-eventuel-reengagement-avec-les-etats-de-la-region_6821875_3212.html"
       }
      ]
     }
@@ -2765,6 +2765,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-17",
+     "heure": "23:38",
+     "texte": "Cuba : des dirigeants du régime communiste ont demandé l'aide des États-Unis pour fuir",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-cuba-dirigeants-cubains-demande-aide-etats-unis-fuir-miguel-diaz-canel-marco-rubio-donald-trump-intervention"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
      "heure": "21:06",
      "texte": "Cuba dénonce une intensification des vols de reconnaissance militaire américains en 2026",
      "origine": "titre",
@@ -2820,18 +2832,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-cuba-annonce-grace-presidentielle-700-prisonniers"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "12:00",
-     "texte": "À Cuba, la crise économique vire à l’urgence humanitaire",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160023"
       }
      ]
     }
