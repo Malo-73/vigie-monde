@@ -1,9 +1,9 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-19T14:16:53+00:00",
-  "verification": "2026-12-19T14:16:53+00:00",
+  "genere": "2026-12-19T18:30:35+00:00",
+  "verification": "2026-12-19T18:30:35+00:00",
   "mode": "mots-cles",
-  "sources_ok": 9,
+  "sources_ok": 10,
   "sources_total": 10
  },
  "situations": [
@@ -88,6 +88,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-19",
+     "heure": "15:40",
+     "texte": "EN DIRECT, guerre en Ukraine : l’UE apporte son soutien à la Roumanie et prépare un protocole d’urgence après l’attaque de navires marchands en mer Noire",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-emmanuel-macron-denonce-la-poursuite-de-l-escalade-russe-en-mer-noire-apres-l-attaque-de-navires-marchands_6821338_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
      "heure": "13:33",
      "texte": "Immigration, audiovisuel public, aide à l’Ukraine : après le «choc» de l’élection d’Ulrich Siegmund en Saxe-Anhalt, l’AfD à l’épreuve du pouvoir",
      "origine": "titre",
@@ -143,18 +155,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/pourquoi-demenager-de-toute-facon-c-est-dangereux-partout-a-kiev-et-izyoum-les-ukrainiens-pris-au-piege-de-l-hiver-de-la-guerre-20261218"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "10:48",
-     "texte": "Au G20 de Miami, Vladimir Poutine défend sa guerre en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-au-g20-de-miami-vladimir-poutine-d%C3%A9fend-sa-guerre-en-ukraine"
       }
      ]
     }
@@ -366,6 +366,30 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-19",
+     "heure": "15:39",
+     "texte": "Gaza : plusieurs morts, dont des enfants, dans de nouvelles frappes israéliennes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-plusieurs-morts-dont-des-enfants-dans-de-nouvelles-frappes-isra%C3%A9liennes"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "14:09",
+     "texte": "Gaza : sous les bombes israéliennes, les habitants affrontent aussi les inondations",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-sous-les-bombes-isra%C3%A9liennes-les-habitants-affrontent-aussi-les-inondations"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
      "heure": "14:08",
      "texte": "Le Hamas dénonce un \"mépris flagrant\" du cessez-le-feu après les propos de Gadi Eisenkot, qui ne veut pas quitter Gaza dans un \"avenir proche\"",
      "origine": "titre",
@@ -373,6 +397,18 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/palestine/gaza/le-hamas-denonce-un-mepris-flagrant-du-cessez-le-feu-a-gaza-apres-les-propos-de-gadi-eisenkot_8336553.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "12:45",
+     "texte": "Gaza : le Hamas accuse Gadi Eisenkot de ne pas tenir ses engagements sur le cessez-le-feu",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261219-bande-de-gaza-le-hamas-accuse-gadi-eisenkot-de-ne-pas-tenir-ses-engagements-de-cessez-le-feu"
       }
      ]
     },
@@ -397,42 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/19/a-gaza-plusieurs-membres-d-une-meme-famille-tues-par-un-bombardement-israelien_6823413_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "10:57",
-     "texte": "Gaza : l’hiver dans les tentes aggrave encore la crise humanitaire",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-l-hiver-dans-les-tentes-aggrave-encore-la-crise-humanitaire"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "10:02",
-     "texte": "Gaza : Eisenkot exclut un retrait israélien dans \"un avenir proche\"",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-eisenkot-exclut-un-retrait-isra%C3%A9lien-dans-un-avenir-proche"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "05:48",
-     "texte": "Guerre au Moyen-Orient : pas de départ prochain de Gaza, les États-Unis vendent pour 7 milliards d’armes à Israël… le point sur la nuit",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/proche-orient/guerre-au-moyen-orient-pas-de-depart-prochain-de-gaza-les-etats-unis-vendent-pour-7-milliards-darmes-a-israel-le-point-sur-la-nuit-f769c876-fb2f-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -1091,6 +1091,18 @@ window.VIGIE_DATA={
     },
     {
      "date": "2026-12-18",
+     "heure": "12:00",
+     "texte": "En RDC, le Conseil de sécurité ouvre la voie à un retour des Casques bleus au Sud-Kivu",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160045"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
      "heure": "04:05",
      "texte": "RDC: le projet de cantonnement des combattants du FDLR à Kitona divise Kinshasa et Kigali",
      "origine": "titre",
@@ -1110,18 +1122,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261217-radioactivit%C3%A9-pr%C3%A8s-des-mines-de-cobalt-en-rdc-les-populations-expos%C3%A9es-%C3%A0-ce-risque-ne-sont-pas-inform%C3%A9es"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "12:00",
-     "texte": "RDC : Ebola recule dans les provinces épargnées par l’insécurité, mais persiste dans les zones de violences",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160034"
       }
      ]
     }
@@ -1596,6 +1596,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-19",
+     "heure": "17:42",
+     "texte": "États-Unis: l'administration Trump ouvre la voie à l'expulsion de milliers de réfugiés somaliens",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-l-administration-trump-ouvre-la-voie-%C3%A0-l-expulsion-de-milliers-de-r%C3%A9fugi%C3%A9s-somaliens"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
      "heure": "02:40",
      "texte": "Les Etats-Unis ouvrent la voie à l’expulsion de milliers de réfugiés somaliens n’ayant pas le statut de résident permanent",
      "origine": "titre",
@@ -1651,18 +1663,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-somalie-l-incertitude-plane-sur-baidoa-apr%C3%A8s-les-combats"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "15:23",
-     "texte": "Somalie : après la bataille de Baidoa, l’Etat fédéral en voie de dislocation",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/afrique/somalie-apres-la-bataille-de-baidoa-letat-federal-en-voie-de-dislocation-20261210_G6CPZOQJLFES3DPLR674LYEBQE/"
       }
      ]
     }
