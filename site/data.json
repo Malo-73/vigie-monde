@@ -1,9 +1,9 @@
 {
  "meta": {
-  "genere": "2026-12-18T22:07:10+00:00",
-  "verification": "2026-12-18T22:07:10+00:00",
+  "genere": "2026-12-19T01:23:15+00:00",
+  "verification": "2026-12-19T01:23:15+00:00",
   "mode": "mots-cles",
-  "sources_ok": 9,
+  "sources_ok": 10,
   "sources_total": 10
  },
  "situations": [
@@ -366,6 +366,18 @@
    "depeches": [
     {
      "date": "2026-12-18",
+     "heure": "22:51",
+     "texte": "Gaza : Gadi Eisenkot exclut un retrait israélien «dans un avenir proche»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261218-gaza-gadi-eisenkot-exclut-un-retrait-isra%C3%A9lien-dans-un-avenir-proche"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
      "heure": "20:46",
      "texte": "Tsahal voué à «rester très longtemps» à Gaza selon Eisenkot, appel au calme après les manifestations pro-Nétanyahou… L’actu en Israël ce vendredi 18 décembre",
      "origine": "titre",
@@ -421,18 +433,6 @@
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/l-egypte-va-former-la-nouvelle-police-de-gaza-annonce-le-conseil-de-paix_8334411.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "08:54",
-     "texte": "TEMOIGNAGES. \"Une trentaine de personnes ces derniers jours\" : à Gaza, le froid et la pluie favorisent le développement des maladies respiratoires",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/palestine/gaza/temoignages-une-trentaine-de-personnes-ces-derniers-jours-a-gaza-le-froid-et-la-pluie-favorisent-le-developpement-des-maladies-respiratoires_8334693.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -2269,6 +2269,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-19",
+     "heure": "01:07",
+     "texte": "Etats-Unis : Trump annonce une rencontre avec Kim Jong-un « l’année prochaine »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/etats-unis/4271058-20261219-etats-unis-trump-annonce-rencontre-kim-jong-annee-prochaine?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
      "date": "2026-12-18",
      "heure": "12:29",
      "texte": "Des sanctions européennes contre la Corée du Nord ont-elles été prises sans preuves suffisantes?",
@@ -2325,18 +2337,6 @@
       {
        "nom": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/coree_du_nord/4269644-20261213-coree-nord-met-gros-coup-pression-militaire-japon?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "09:00",
-     "texte": "Kim Jong-un : comment le jeune tyran de la Corée du Nord a mis le monde à ses pieds",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/kim-jong-un-comment-le-jeune-tyran-de-la-coree-du-nord-a-mis-le-monde-a-ses-pieds-20261211"
       }
      ]
     }
@@ -2800,6 +2800,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-19",
+     "heure": "00:17",
+     "texte": "Sous pression américaine et en pleine crise sociale et énergétique, Cuba vit un recul économique pire que pendant le Covid",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/cuba/sous-pression-americaine-et-en-pleine-crise-sociale-et-energetique-cuba-vit-un-recul-economique-pire-que-pendant-le-covid-9567b11a-fb2a-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "23:03",
+     "texte": "À Cuba, la crise énergétique accélère la transition vers le solaire",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261218-%C3%A0-cuba-la-crise-%C3%A9nerg%C3%A9tique-acc%C3%A9l%C3%A8re-la-transition-vers-le-solaire"
+      }
+     ]
+    },
+    {
      "date": "2026-12-18",
      "heure": "17:44",
      "texte": "L’armée américaine préparerait une opération militaire sur Cuba, selon les médias américains",
@@ -2844,30 +2868,6 @@
       {
        "nom": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/donald-trump-ne-va-pas-le-tolerer-longtemps-a-cuba-la-chine-avance-methodiquement-ses-pions-20261216"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "09:57",
-     "texte": "Cuba libère 700 prisonniers : le Vatican, médiateur de l’ombre depuis 60 ans",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/cuba-libere-51-prisonniers-le-vatican-mediateur-de-l-ombre-depuis-60-ans-20260313"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "07:13",
-     "texte": "Accord avec le Vatican : Cuba annonce une grâce présidentielle pour plus de 700 prisonniers",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/accord-avec-le-vatican-cuba-annonce-une-grace-presidentielle-pour-plus-de-700-prisonniers-20261216"
       }
      ]
     }
