@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere": "2026-12-19T07:59:56+00:00",
-  "verification": "2026-12-19T07:59:56+00:00",
+  "genere": "2026-12-19T14:16:53+00:00",
+  "verification": "2026-12-19T14:16:53+00:00",
   "mode": "mots-cles",
   "sources_ok": 9,
   "sources_total": 10
@@ -88,73 +88,73 @@
    "depeches": [
     {
      "date": "2026-12-19",
-     "heure": "07:00",
-     "texte": "Débris de drones, hérissons antichars, carcasses de dauphins, nids de flamants roses abandonnés… Au cœur du parc national des limans de Touzly, les ravages de la guerre en Ukraine",
+     "heure": "13:33",
+     "texte": "Immigration, audiovisuel public, aide à l’Ukraine : après le «choc» de l’élection d’Ulrich Siegmund en Saxe-Anhalt, l’AfD à l’épreuve du pouvoir",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/19/debris-de-drones-herissons-antichars-carcasses-de-dauphins-nids-de-flamants-roses-abandonnes-au-c-ur-du-parc-national-des-limans-de-touzly-les-ravages-de-la-guerre-en-ukraine_6823389_4500055.html"
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/immigration-audiovisuel-public-aide-a-l-ukraine-apres-le-choc-de-l-election-d-ulrich-siegmund-en-saxe-anhalt-l-afd-a-l-epreuve-du-pouvoir-20261219"
       }
      ]
     },
     {
      "date": "2026-12-19",
-     "heure": "05:41",
-     "texte": "EN DIRECT, guerre en Ukraine : les attaques russes menées sur Zaporijia vendredi soir font un mort",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-le-point-sur-la-situation_6821338_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "04:28",
-     "texte": "Guerre en Ukraine : Zelensky espère un cessez-le-feu grâce aux trêves hivernales, plus d’effectifs pour l’armée russe… le point sur la nuit",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-zelensky-espere-un-cessez-le-feu-grace-aux-treves-poutine-accroit-les-effectifs-de-larmee-russe-le-point-sur-la-nuit-21e5f616-fb61-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "20:18",
-     "texte": "Guerre en Ukraine : le pont de Crimée de nouveau ciblé… Le bilan du vendredi 18 décembre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1759-point-conflit-ukrainien-poutine-aujourdhui-20261218"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "20:01",
-     "texte": "EN DIRECT, guerre en Ukraine : Valeri Zaloujny, ambassadeur ukrainien au Royaume-Uni et rival de Volodymyr Zelensky, démissionne",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-valeri-zaloujny-ambassadeur-ukrainien-au-royaume-uni-et-rival-de-volodymyr-zelensky-demissionne_6821338_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "19:56",
+     "heure": "12:37",
      "texte": "Vitali Klitschko, maire de Kiev : « L’armée russe cherche à briser l’esprit de résistance du peuple ukrainien »",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/vitali-klitschko-maire-de-kiev-l-armee-russe-cherche-a-briser-l-esprit-de-resistance-du-peuple-ukrainien-20261218"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "11:42",
+     "texte": "En Ukraine, des femmes colombiennes rejoignent les rangs de l’armée de Kiev",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-en-ukraine-des-femmes-colombiennes-rejoignent-les-rangs-de-l-arm%C3%A9e-de-kiev"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "11:29",
+     "texte": "EN DIRECT, guerre en Ukraine : l’Union européenne condamne des attaques de drones russes contre des navires marchands près des côtes roumaines",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-les-dernieres-informations_6821338_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "11:11",
+     "texte": "«Pourquoi déménager ? De toute façon, c’est dangereux partout» : à Kiev et Izyoum, les Ukrainiens pris au piège de l’hiver de la guerre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/pourquoi-demenager-de-toute-facon-c-est-dangereux-partout-a-kiev-et-izyoum-les-ukrainiens-pris-au-piege-de-l-hiver-de-la-guerre-20261218"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "10:48",
+     "texte": "Au G20 de Miami, Vladimir Poutine défend sa guerre en Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-au-g20-de-miami-vladimir-poutine-d%C3%A9fend-sa-guerre-en-ukraine"
       }
      ]
     }
@@ -366,6 +366,66 @@
    "depeches": [
     {
      "date": "2026-12-19",
+     "heure": "14:08",
+     "texte": "Le Hamas dénonce un \"mépris flagrant\" du cessez-le-feu après les propos de Gadi Eisenkot, qui ne veut pas quitter Gaza dans un \"avenir proche\"",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/palestine/gaza/le-hamas-denonce-un-mepris-flagrant-du-cessez-le-feu-a-gaza-apres-les-propos-de-gadi-eisenkot_8336553.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "12:42",
+     "texte": "Plusieurs membres d'une même famille tués dans une frappe israélienne à Gaza",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/plusieurs-membres-d-une-meme-famille-tues-dans-une-frappe-israelienne-a-gaza_8336367.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "11:18",
+     "texte": "A Gaza, plusieurs membres d’une même famille tués par un bombardement israélien",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/19/a-gaza-plusieurs-membres-d-une-meme-famille-tues-par-un-bombardement-israelien_6823413_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "10:57",
+     "texte": "Gaza : l’hiver dans les tentes aggrave encore la crise humanitaire",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-l-hiver-dans-les-tentes-aggrave-encore-la-crise-humanitaire"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "10:02",
+     "texte": "Gaza : Eisenkot exclut un retrait israélien dans \"un avenir proche\"",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-eisenkot-exclut-un-retrait-isra%C3%A9lien-dans-un-avenir-proche"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
      "heure": "05:48",
      "texte": "Guerre au Moyen-Orient : pas de départ prochain de Gaza, les États-Unis vendent pour 7 milliards d’armes à Israël… le point sur la nuit",
      "origine": "titre",
@@ -373,66 +433,6 @@
       {
        "nom": "Ouest-France",
        "url": "https://www.ouest-france.fr/monde/proche-orient/guerre-au-moyen-orient-pas-de-depart-prochain-de-gaza-les-etats-unis-vendent-pour-7-milliards-darmes-a-israel-le-point-sur-la-nuit-f769c876-fb2f-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "05:42",
-     "texte": "À Gaza, plus de 6000 personnes sont toujours dans l'attente d'une prothèse alerte l'OMS",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261219-%C3%A0-gaza-plus-de-6000-personnes-sont-toujours-dans-l-attente-d-une-proth%C3%A8se-alerte-l-oms"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "22:51",
-     "texte": "Gaza : Gadi Eisenkot exclut un retrait israélien «dans un avenir proche»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261218-gaza-gadi-eisenkot-exclut-un-retrait-isra%C3%A9lien-dans-un-avenir-proche"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "20:46",
-     "texte": "Tsahal voué à «rester très longtemps» à Gaza selon Eisenkot, appel au calme après les manifestations pro-Nétanyahou… L’actu en Israël ce vendredi 18 décembre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/tsahal-voue-a-rester-tres-longtemps-a-gaza-selon-eisenkot-appel-au-calme-apres-les-manifestations-pro-netanyahou-lactu-en-israel-ce-vendredi-18-decembre-20261218_Q3ZILRSXXZGLVMIFHWNZZCXQPI/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "18:52",
-     "texte": "\"Ce dispositif est appelé à durer très longtemps\" : le Premier ministre israélien, Gadi Eisenkot, affirme qu'Israël ne quittera pas Gaza dans un \"avenir proche\"",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_8335704.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "14:51",
-     "texte": "Gadi Eisenkot affirme qu’Israël ne quittera pas Gaza dans un « avenir proche »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/18/gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_6822842_6325529.html"
       }
      ]
     }
@@ -507,6 +507,42 @@
    "depeches": [
     {
      "date": "2026-12-19",
+     "heure": "13:00",
+     "texte": "Au Liban, l’épreuve de force entre le Hezbollah et les autorités ravive les fractures de la société : « Pourquoi jouer la carte de la rue ? »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-epreuve-de-force-entre-le-hezbollah-et-les-autorites-ravive-les-fractures-de-la-societe-pourquoi-jouer-la-carte-de-la-rue_6823423_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "10:07",
+     "texte": "Au Liban, Byblos se pare de lumières pour célébrer Noël",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-au-liban-byblos-se-pare-de-lumi%C3%A8res-pour-c%C3%A9l%C3%A9brer-no%C3%ABl"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "10:06",
+     "texte": "Liban : le mandat de la FINUL prolongé en 2027 faute d’accord sur sa succession",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-liban-le-mandat-de-la-finul-prolong%C3%A9-en-2027-faute-d-accord-sur-sa-succession"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
      "heure": "07:27",
      "texte": "Au Liban, l’ONU acte le retrait d’une Finul affaiblie, laissant craindre un « vide sécuritaire » dans le sud du pays",
      "origine": "titre",
@@ -538,42 +574,6 @@
       {
        "nom": "Libération",
        "url": "https://www.liberation.fr/international/moyen-orient/vote-a-lonu-sur-lavenir-de-la-finul-paris-gagne-du-temps-mais-perd-du-terrain-20261218_C77D3CAG45AJLPCMUBDHIW5KBM/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "19:08",
-     "texte": "Liban: le Conseil de sécurité de l'ONU autorise la Finul à continuer certaines missions en 2027",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261218-liban-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-autorise-la-finul-%C3%A0-continuer-certaines-missions-en-2027"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "18:12",
-     "texte": "Liban : l’ONU autorise la Finul à poursuivre quatre missions pendant son retrait jusqu’en 2027",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/liban-l-onu-autorise-la-finul-a-poursuivre-quatre-missions-pendant-son-retrait-jusquen-2027-20261218"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "18:08",
-     "texte": "Liban : la Finul autorisée à poursuivre certaines de ses missions en 2027",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261218-liban-finul-autoris%C3%A9e-poursuivre-certaines-missions-2027-onu-r%C3%A9solution-france"
       }
      ]
     }
@@ -1054,6 +1054,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-19",
+     "heure": "09:19",
+     "texte": "Ebola : en RD-Congo, les chercheurs s’activent pour retracer l’origine de l’épidémie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/ebola-en-rd-congo-les-chercheurs-s-activent-pour-retracer-lorigine-de-lepidemie-20261219"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "09:00",
+     "texte": "Ebola : le photographe Philémon Barbier raconte l’épicentre de l’épidémie en République démocratique du Congo",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/videos/video/2026/12/19/ebola-le-photographe-philemon-barbier-raconte-l-epicentre-de-l-epidemie-en-republique-democratique-du-congo_6823400_1669088.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-18",
      "heure": "17:00",
      "texte": "En RDC, TV5Monde suspendue pour sa couverture de l’enquête belge visant des proches de Félix Tshisekedi",
@@ -1098,30 +1122,6 @@
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1160034"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "10:35",
-     "texte": "RD Congo : les combats perturbent l'approvisionnement des marchés à Uvira",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-rd-congo-les-combats-perturbent-l-approvisionnement-des-march%C3%A9s-%C3%A0-uvira"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "05:00",
-     "texte": "En République démocratique du Congo, les abords dangereusement radioactifs des mines de cobalt",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html"
       }
      ]
     }
@@ -1842,6 +1842,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-19",
+     "heure": "11:14",
+     "texte": "Haïti : trois militaires salvadoriens tués dans une offensive contre les gangs",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-ha%C3%AFti-trois-militaires-salvadoriens-tu%C3%A9s-dans-une-offensive-contre-les-gangs"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "09:12",
+     "texte": "Face à « l’étau de la violence » en Haïti, les Nations unis appellent à ouvrir un accès humanitaire pour la population",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/haiti/face-a-letau-de-la-violence-en-haiti-les-nations-unis-appellent-a-ouvrir-un-acces-humanitaire-pour-la-population-a16f558c-fb41-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-18",
      "heure": "09:45",
      "texte": "En Martinique, l'armée française forme des soldats haïtiens",
@@ -1886,30 +1910,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-haiti-trois-soldats-salvadoriens-tues-affrontement-gangs"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "20:30",
-     "texte": "Quartiers repris, espoir pour la population civile : à Port-au-Prince, les Salvadoriens mènent la guerre contre les gangs",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/quartiers-repris-espoir-pour-la-population-civile-a-port-au-prince-les-salvadoriens-menent-la-guerre-contre-les-gangs-20261215"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "14:55",
-     "texte": "Haïti : près de 300 morts en neuf jours dans une opération des autorités contre les gangs, rapporte l’ONU",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/haiti-pres-de-300-morts-en-neuf-jours-dans-une-operation-des-autorites-contre-les-gangs-rapporte-lonu-20261215_OWO7S5CJOZFSVJW7UI7YCCZW4I/"
       }
      ]
     }
