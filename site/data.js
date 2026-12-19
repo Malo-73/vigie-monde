@@ -1,9 +1,9 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-19T01:23:15+00:00",
-  "verification": "2026-12-19T01:23:15+00:00",
+  "genere": "2026-12-19T07:59:56+00:00",
+  "verification": "2026-12-19T07:59:56+00:00",
   "mode": "mots-cles",
-  "sources_ok": 10,
+  "sources_ok": 9,
   "sources_total": 10
  },
  "situations": [
@@ -87,6 +87,42 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-19",
+     "heure": "07:00",
+     "texte": "Débris de drones, hérissons antichars, carcasses de dauphins, nids de flamants roses abandonnés… Au cœur du parc national des limans de Touzly, les ravages de la guerre en Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/19/debris-de-drones-herissons-antichars-carcasses-de-dauphins-nids-de-flamants-roses-abandonnes-au-c-ur-du-parc-national-des-limans-de-touzly-les-ravages-de-la-guerre-en-ukraine_6823389_4500055.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "05:41",
+     "texte": "EN DIRECT, guerre en Ukraine : les attaques russes menées sur Zaporijia vendredi soir font un mort",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-le-point-sur-la-situation_6821338_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "04:28",
+     "texte": "Guerre en Ukraine : Zelensky espère un cessez-le-feu grâce aux trêves hivernales, plus d’effectifs pour l’armée russe… le point sur la nuit",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-zelensky-espere-un-cessez-le-feu-grace-aux-treves-poutine-accroit-les-effectifs-de-larmee-russe-le-point-sur-la-nuit-21e5f616-fb61-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-18",
      "heure": "20:18",
      "texte": "Guerre en Ukraine : le pont de Crimée de nouveau ciblé… Le bilan du vendredi 18 décembre",
@@ -119,42 +155,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/vitali-klitschko-maire-de-kiev-l-armee-russe-cherche-a-briser-l-esprit-de-resistance-du-peuple-ukrainien-20261218"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "19:45",
-     "texte": "«Pourquoi déménager? De toute façon, c’est dangereux partout» : à Kiev et Izyoum, les Ukrainiens pris au piège de l’hiver de la guerre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/pourquoi-demenager-de-toute-facon-c-est-dangereux-partout-a-kiev-et-izyoum-les-ukrainiens-pris-au-piege-de-l-hiver-de-la-guerre-20261218"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "18:50",
-     "texte": "Guerre en Ukraine : Zelensky veut croire à une paix imminente, Kiev se rapproche d’une adhésion à l’UE",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4270967-20261218-guerre-ukraine-zelensky-veut-croire-paix-imminente-kiev-rapproche-ue?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "17:00",
-     "texte": "Oleg Orlov, dissident en exil : « Bien qu’opposant à Poutine, en tant que citoyen russe, j’ai ma part de responsabilité dans la guerre atroce contre l’Ukraine »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/18/oleg-orlov-dissident-en-exil-bien-qu-opposant-a-poutine-en-tant-que-citoyen-russe-j-ai-ma-part-de-responsabilite-dans-la-guerre-atroce-contre-l-ukraine_6822865_3210.html"
       }
      ]
     }
@@ -228,6 +228,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-19",
+     "heure": "06:18",
+     "texte": "Irak: une localité tenue par une milice pro-Iran retourne sous le giron gouvernemental",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261219-irak-une-localit%C3%A9-tenue-par-une-milice-pro-iran-retourne-sous-le-giron-gouvernemental"
+      }
+     ]
+    },
+    {
      "date": "2026-12-18",
      "heure": "19:25",
      "texte": "Dans le détroit d’Ormuz, au moins 200 attaques contre des navires commerciaux depuis le début de la guerre",
@@ -284,18 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-canada-implique-iran-tirs-contre-communaute-juive-un-consulat-americain"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "22:34",
-     "texte": "Canada : les services de renseignement pointent l’implication de l’Iran dans des attaques contre des sites juifs et le consulat américain à Toronto",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/16/canada-les-services-de-renseignement-pointent-l-implication-de-l-iran-dans-des-attaques-contre-des-sites-juifs-et-le-consulat-americain-a-toronto_6822283_3210.html"
       }
      ]
     }
@@ -365,6 +365,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-19",
+     "heure": "05:48",
+     "texte": "Guerre au Moyen-Orient : pas de départ prochain de Gaza, les États-Unis vendent pour 7 milliards d’armes à Israël… le point sur la nuit",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/proche-orient/guerre-au-moyen-orient-pas-de-depart-prochain-de-gaza-les-etats-unis-vendent-pour-7-milliards-darmes-a-israel-le-point-sur-la-nuit-f769c876-fb2f-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "05:42",
+     "texte": "À Gaza, plus de 6000 personnes sont toujours dans l'attente d'une prothèse alerte l'OMS",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261219-%C3%A0-gaza-plus-de-6000-personnes-sont-toujours-dans-l-attente-d-une-proth%C3%A8se-alerte-l-oms"
+      }
+     ]
+    },
+    {
      "date": "2026-12-18",
      "heure": "22:51",
      "texte": "Gaza : Gadi Eisenkot exclut un retrait israélien «dans un avenir proche»",
@@ -409,30 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/18/gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_6822842_6325529.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "14:27",
-     "texte": "Israël ne quittera pas Gaza dans un « futur proche », affirme le nouveau Premier ministre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/israel/4270963-20261218-israel-quittera-gaza-futur-proche-affirme-nouveau-premier-ministre?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "09:37",
-     "texte": "L'Egypte va former la nouvelle police de Gaza, annonce le \"Conseil de paix\" de Donald Trump",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/l-egypte-va-former-la-nouvelle-police-de-gaza-annonce-le-conseil-de-paix_8334411.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -506,6 +506,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-19",
+     "heure": "07:27",
+     "texte": "Au Liban, l’ONU acte le retrait d’une Finul affaiblie, laissant craindre un « vide sécuritaire » dans le sud du pays",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-onu-acte-le-retrait-d-une-finul-affaiblie-laissant-craindre-un-vide-securitaire-dans-le-sud-du-pays_6823391_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-18",
      "heure": "19:53",
      "texte": "Liban : le Conseil de sécurité de l’ONU autorise la Finul à continuer certaines missions en 2027",
@@ -562,18 +574,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/moyen-orient/20261218-liban-finul-autoris%C3%A9e-poursuivre-certaines-missions-2027-onu-r%C3%A9solution-france"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "21:00",
-     "texte": "Liban : bras de fer entre l'État et le Hezbollah",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/liban-bras-de-fer-entre-l-etat-et-le-hezbollah_8333496.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -1594,6 +1594,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-19",
+     "heure": "02:40",
+     "texte": "Les Etats-Unis ouvrent la voie à l’expulsion de milliers de réfugiés somaliens n’ayant pas le statut de résident permanent",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/19/les-etats-unis-ouvrent-la-voie-a-l-expulsion-de-milliers-de-refugies-somaliens-n-ayant-pas-le-statut-de-resident-permanent_6823084_3210.html"
+      }
+     ]
+    },
     {
      "date": "2026-12-17",
      "heure": "10:37",
