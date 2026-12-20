@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-20T13:28:31+00:00",
-  "verification": "2026-12-20T13:28:31+00:00",
+  "genere": "2026-12-20T18:32:14+00:00",
+  "verification": "2026-12-20T18:32:14+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,73 +88,73 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-20",
-     "heure": "13:00",
-     "texte": "Guerre en Ukraine : « L’objectif de Vladimir Poutine est de faire entériner le principe qu’un Etat peut obtenir, par la seule force, une modification officielle des frontières »",
+     "heure": "17:34",
+     "texte": "Guerre en Ukraine : Le pont de Crimée à nouveau attaqué, le maire de Sloviansk appelle à évacuer…",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/idees/article/2026/12/20/guerre-en-ukraine-l-objectif-de-vladimir-poutine-est-de-faire-enteriner-le-principe-qu-un-etat-peut-obtenir-par-la-seule-force-une-modification-officielle-des-frontieres_6823742_3232.html"
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4271181-20261220-guerre-ukraine-pont-crimee-nouveau-attaque-maire-sloviansk-appelle-evacuer?at_medium=display&at_campaign=149"
       }
      ]
     },
     {
      "date": "2026-12-20",
-     "heure": "11:07",
-     "texte": "Quatre morts à Zaporijia, bombardement du pont de Crimée, frappe contre l’Alliance française… L’actu de la guerre en Ukraine ce dimanche 20 décembre",
+     "heure": "16:51",
+     "texte": "Ordre de Poutine : à Kyiv, Noël se termine à 23 h 01",
      "origine": "titre",
      "sources": [
       {
        "nom": "Libération",
-       "url": "https://www.liberation.fr/international/europe/quatre-morts-a-zaporijia-bombardement-du-pont-de-crimee-frappe-contre-lalliance-francaise-lactu-de-la-guerre-en-ukraine-ce-dimanche-20-decembre-20261220_4LBXHJHGJ5FFNFPXVHNDWCRNQI/"
+       "url": "https://www.liberation.fr/idees-et-debats/tribunes/ordre-de-poutine-a-kyiv-noel-se-termine-a-23-h-01-20261220_Z3UJKMENGJAVNFF6DT3JZEBMXI/"
       }
      ]
     },
     {
      "date": "2026-12-20",
-     "heure": "10:33",
-     "texte": "Funérailles de Raoni, statue en or de Trump, soldats ukrainiens libérés : la semaine en images",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261220-fun%C3%A9railles-de-raoni-statue-en-or-de-trump-soldats-ukrainiens-lib%C3%A9r%C3%A9s-la-semaine-en-images"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "10:02",
-     "texte": "EN DIRECT, guerre en Ukraine : Le pape, Léon XIV, dit espérer un « cessez-le-feu » définitif en Ukraine après les trêves prévues pour les fêtes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-la-ville-de-zaporijia-est-soumise-a-des-bombardements-constants-et-brutaux-de-la-part-de-la-russie-deplore-volodymyr-zelensky_6823647_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "08:25",
-     "texte": "À la Une: la guerre en Ukraine responsable d'un désastre écologique",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/revue-de-presse-des-hebdomadaires-fran%C3%A7ais/20261220-%C3%A0-la-une-la-guerre-en-ukraine-responsable-d-un-d%C3%A9sastre-%C3%A9cologique"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "07:08",
-     "texte": "Le pont de Crimée de nouveau attaqué par l'Ukraine, selon un responsable russe",
+     "heure": "16:02",
+     "texte": "En Ukraine, le maire de Sloviansk exhorte les familles à évacuer la ville pendant la trêve de Noël entre Kiev et Moscou",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-selon-un-responsable-russe_8337240.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-maire-de-sloviansk-exhorte-les-familles-a-evacuer-la-ville-pendant-la-treve-de-noel-entre-kiev-et-moscou_8337657.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "15:09",
+     "texte": "Ukraine: le pont de Crimée visé par de nouvelles frappes, l'armée ukrainienne revendique l'attaque",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/europe/20261220-ukraine-le-pont-de-crim%C3%A9e-vis%C3%A9-par-de-nouvelles-frappes-l-arm%C3%A9e-ukrainienne-revendique-l-attaque"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "15:00",
+     "texte": "A Kramatorsk, dans l’est de l’Ukraine, le récit en photos d’une journée avec les « chasseurs de drones »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/20/a-kramatorsk-dans-l-est-de-l-ukraine-le-recit-en-photos-d-une-journee-avec-les-chasseurs-de-drones_6823758_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "14:39",
+     "texte": "L'Ukraine revendique une nouvelle attaque \"massive\" sur le pont de Crimée",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261220-l-ukraine-revendique-une-nouvelle-attaque-massive-sur-le-pont-de-crim%C3%A9e"
       }
      ]
     }
@@ -229,6 +229,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-20",
+     "heure": "14:50",
+     "texte": "L’Iran fermera ses administrations mardi afin d’« économiser l’énergie », en raison des pénuries de gaz",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/20/l-iran-fermera-ses-administrations-mardi-afin-d-economiser-l-energie-en-raison-des-penuries-de-gaz_6823755_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
      "heure": "10:58",
      "texte": "Charbon : sur fond de guerre en Iran, nouveau record de consommation dans le monde en 2026",
      "origine": "titre",
@@ -236,6 +248,18 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/economie/charbon-sur-fond-de-guerre-en-iran-nouveau-record-de-consommation-dans-le-monde-en-2026-20261220"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "08:44",
+     "texte": "En Irak, l'éventuelle fermeture des postes-frontières avec l'Iran inquiète les voyageurs",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261220-en-irak-l-%C3%A9ventuelle-fermeture-des-postes-fronti%C3%A8res-avec-l-irak-inqui%C3%A8te-les-voyageurs"
       }
      ]
     },
@@ -272,30 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "Ouest-France",
        "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-le-senat-americain-va-enqueter-sur-la-guerre-en-iran-une-dizaine-de-morts-a-gaza-les-dernieres-infos-a5aa0186-fa71-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "06:18",
-     "texte": "Irak: une localité tenue par une milice pro-Iran retourne sous le giron gouvernemental",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261219-irak-une-localit%C3%A9-tenue-par-une-milice-pro-iran-retourne-sous-le-giron-gouvernemental"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "19:25",
-     "texte": "Dans le détroit d’Ormuz, au moins 200 attaques contre des navires commerciaux depuis le début de la guerre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/18/dans-le-detroit-d-ormuz-au-moins-200-attaques-contre-des-navires-commerciaux-depuis-le-debut-de-la-guerre_6822884_3210.html"
       }
      ]
     }
@@ -366,6 +366,42 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-20",
+     "heure": "17:16",
+     "texte": "Quatre bébés sont morts de froid à Gaza depuis novembre, selon le ministère de la Santé palestinien",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/palestine/gaza/quatre-bebes-sont-morts-de-froid-a-gaza-depuis-novembre-selon-le-ministere-de-la-sante-palestinien_8337738.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "17:11",
+     "texte": "Gaza : des drones israéliens font trois morts, selon les secours palestiniens",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/20/gaza-des-drones-israeliens-font-trois-morts-selon-les-secours-palestiniens_6823774_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "16:08",
+     "texte": "En visite en Israël, Jean-Noël Barrot dénonce la poursuite «des bombardements contre les civils à Gaza»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/en-visite-en-israel-jean-noel-barrot-denonce-la-poursuite-des-bombardements-contre-les-civils-a-gaza-20261220_BU4OQUAOLVHL3KB4V7KIMTGESA/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
      "heure": "05:01",
      "texte": "Guerre au Moyen-Orient : le Sénat américain va enquêter sur la guerre en Iran, une dizaine de morts à Gaza… Les dernières infos",
      "origine": "titre",
@@ -397,42 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-plusieurs-morts-dont-des-enfants-dans-de-nouvelles-frappes-isra%C3%A9liennes"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "14:09",
-     "texte": "Gaza : sous les bombes israéliennes, les habitants affrontent aussi les inondations",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-sous-les-bombes-isra%C3%A9liennes-les-habitants-affrontent-aussi-les-inondations"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "14:08",
-     "texte": "Le Hamas dénonce un \"mépris flagrant\" du cessez-le-feu après les propos de Gadi Eisenkot, qui ne veut pas quitter Gaza dans un \"avenir proche\"",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/palestine/gaza/le-hamas-denonce-un-mepris-flagrant-du-cessez-le-feu-a-gaza-apres-les-propos-de-gadi-eisenkot_8336553.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "12:45",
-     "texte": "Gaza : le Hamas accuse Gadi Eisenkot de ne pas tenir ses engagements sur le cessez-le-feu",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261219-bande-de-gaza-le-hamas-accuse-gadi-eisenkot-de-ne-pas-tenir-ses-engagements-de-cessez-le-feu"
       }
      ]
     }
@@ -507,73 +507,73 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-20",
-     "heure": "13:26",
-     "texte": "Liban: face à son désarmement, le Hezbollah réagit «dans la rue, et par la force»",
+     "heure": "18:17",
+     "texte": "Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul",
      "origine": "titre",
      "sources": [
       {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261220-liban-face-%C3%A0-son-d%C3%A9sarmement-le-hezbollah-r%C3%A9agit-dans-la-rue-et-par-la-force"
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus"
       }
      ]
     },
     {
      "date": "2026-12-20",
-     "heure": "12:29",
-     "texte": "Liban : plus de 75 000 manifestants protestent contre le désarmement du Hezbollah dans le centre de Beyrouth",
+     "heure": "18:05",
+     "texte": "Liban : pour Noël, Emmanuel Macron en voyage d’adieu à Beyrouth et à la Finul",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/liban-pour-noel-emmanuel-macron-en-voyage-d-adieu-a-beyrouth-et-a-la-finul-20261220"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "17:56",
+     "texte": "A Beyrouth, un rassemblement d’un Hezbollah aussi puissant que solitaire",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/a-beyrouth-un-hezbollah-aussi-puissant-que-solitaire-20261220_N72MSZONARH7JBWF57QNEYKKXU/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "17:13",
+     "texte": "Liban : le Hezbollah en démonstration de force dans les rues de Beyrouth",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/liban-le-hezbollah-en-demonstration-de-force-dans-les-rues-de-beyrouth-20261220"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "17:00",
+     "texte": "Emmanuel Macron attendu lundi au Liban pour une visite officielle",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-attendu-lundi-au-liban-pour-une-visite-officielle_8337612.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "16:42",
+     "texte": "Au Liban, près de 200 000 personnes ont protesté contre le désarmement du Hezbollah dans le centre de Beyrouth",
      "origine": "titre",
      "sources": [
       {
        "nom": "Ouest-France",
        "url": "https://www.ouest-france.fr/monde/liban/liban-plus-de-75-000-manifestants-protestent-contre-le-desarmement-du-hezbollah-dans-le-centre-de-beyrouth-eb84aefa-fc69-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "10:44",
-     "texte": "Liban : le Hezbollah organise un « grand rassemblement populaire » près du siège du gouvernement à Beyrouth",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/20/liban-le-hezbollah-organise-un-grand-rassemblement-populaire-pres-du-siege-du-gouvernement-a-beyrouth_6823734_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "10:12",
-     "texte": "EN DIRECT - Au Liban, le chef du Hezbollah s'en prend au gouvernement et aux États-Unis devant plus de 150000 personnes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261220-en-direct-au-liban-le-hezbollah-appelle-ses-partisans-%C3%A0-manifester-dans-tout-le-pays"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "10:09",
-     "texte": "À Beyrouth, le Hezbollah organise une démonstration de force",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-%C3%A0-beyrouth-le-hezbollah-affiche-sa-force-face-au-projet-de-d%C3%A9sarmement"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "03:06",
-     "texte": "Liban : le Hezbollah organise une démonstration de force dans le centre de Beyrouth",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/liban/liban-le-hezbollah-organise-une-demonstration-de-force-dans-le-centre-de-beyrouth-ebfd0b10-fc0b-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -643,6 +643,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-20",
+     "heure": "15:36",
+     "texte": "Un site gazier de Djeddah visé par une attaque des houthis, annonce la coalition dirigée par l'Arabie saoudite",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/moyen-orient/un-site-gazier-a-djeddah-vise-par-une-attaque-houthie-annonce-la-coalition-dirigee-par-l-arabie-saoudite_8337618.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
      "heure": "11:05",
      "texte": "Au Yémen, au cœur des derniers bastions qui résistent à la puissante armée des rebelles houthis",
      "origine": "titre",
@@ -698,18 +710,6 @@ window.VIGIE_DATA={
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1160030"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "09:29",
-     "texte": "Un tanker frappé au large de Djibouti, sept disparus et la piste des Houthis",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4270612-20261217-tanker-frappe-large-djibouti-sept-disparus-piste-houthis?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -796,6 +796,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-20",
+     "heure": "17:56",
+     "texte": "Soudan : des dizaines de morts, dont enfants tués en plein match de football dans un camp",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "15:48",
+     "texte": "Au Soudan, des attaques de drones font des dizaines de morts, dont des enfants, dans un camp de déplacés du Darfour",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/20/au-soudan-des-attaques-de-drones-font-des-dizaines-de-morts-dont-des-enfants-dans-un-camp-de-deplaces-du-darfour_6823762_3212.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-17",
      "heure": "12:00",
      "texte": "Corne de l’Afrique : le chef de l’ONU s’inquiète des répercussions régionales de la guerre au Soudan",
@@ -840,30 +864,6 @@ window.VIGIE_DATA={
       {
        "nom": "Libération",
        "url": "https://www.liberation.fr/idees-et-debats/tribunes/monsieur-le-president-si-vous-soutenez-vraiment-le-peuple-soudanais-opposez-vous-a-la-nomination-de-lana-nusseibeh-a-la-tete-de-lonu-20261215_XWCUSDOIFNBX7BYHAVHAKSOB5E/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "18:00",
-     "texte": "Candidature de Lana Nusseibeh à l’ONU : « Le Conseil de sécurité est à nouveau sur le point de trahir les femmes soudanaises »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/idees/article/2026/12/14/candidature-de-lana-nusseibeh-a-l-onu-le-conseil-de-securite-est-a-nouveau-sur-le-point-de-trahir-les-femmes-soudanaises_6821615_3232.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "12:00",
-     "texte": "Soudan : des milliers de déplacés dans le Nil Bleu, les enfants frappés par la malnutrition",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160005"
       }
      ]
     }
@@ -1054,6 +1054,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-20",
+     "heure": "16:34",
+     "texte": "RD Congo : près de 7 000 morts d’Ebola, le patron de l’OMS sur place",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-rd-congo-pr%C3%A8s-de-7-000-morts-d-ebola-le-patron-de-l-oms-sur-place"
+      }
+     ]
+    },
+    {
      "date": "2026-12-19",
      "heure": "19:34",
      "texte": "RDC: le FMI débloque 755 millions de dollars pour soutenir l'économie et la lutte contre Ebola",
@@ -1110,18 +1122,6 @@ window.VIGIE_DATA={
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1160045"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "04:05",
-     "texte": "RDC: le projet de cantonnement des combattants du FDLR à Kitona divise Kinshasa et Kigali",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261218-rdc-le-projet-de-cantonnement-des-combattants-du-fdlr-%C3%A0-kitona-divise-kinshasa-et-kigali"
       }
      ]
     }
@@ -1198,6 +1198,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-20",
+     "heure": "16:28",
+     "texte": "Au Mali, une frappe de drone de l’armée fait au moins dix morts civils dans le Nord",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-au-mali-une-frappe-de-drone-de-l-arm%C3%A9e-fait-au-moins-dix-morts-civils-dans-le-nord"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "15:48",
+     "texte": "Mali : l’armée soupçonnée d’avoir tué dix civils, dont des enfants",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/mali-l-armee-soupconnee-davoir-tue-dix-civils-dont-des-enfants-20261220"
+      }
+     ]
+    },
+    {
      "date": "2026-12-18",
      "heure": "20:30",
      "texte": "«C’est un pari, mais pas plus risqué que celui de l’isolement» : pourquoi l’Europe veut renouer avec les États du Sahel",
@@ -1242,30 +1266,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261218-mali-les-jihadistes-du-jnim-maintiennent-le-blocus-de-tonka-depuis-trois-semaines-l-arm%C3%A9e-poursuit-ses-op%C3%A9rations"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "21:44",
-     "texte": "Burkina Faso : Ibrahim Traoré a-t-il vraiment reçu des missiles Satan 2 de la Russie ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261217-burkina-faso-ibrahim-traor%C3%A9-a-t-il-vraiment-re%C3%A7u-des-missiles-satan-2-de-la-russie"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "12:36",
-     "texte": "Mali: l'armée affirme avoir libéré dix-huit otages chinois, opération ou rançon?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261217-mali-l-arm%C3%A9e-affirme-avoir-lib%C3%A9r%C3%A9-dix-huit-otages-chinois-op%C3%A9ration-ou-ran%C3%A7on"
       }
      ]
     }
@@ -1968,6 +1968,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-20",
+     "heure": "14:36",
+     "texte": "Au Mexique, les zapatistes marchent aux côtés des familles de disparus",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/20/au-mexique-les-zapatistes-marchent-aux-cotes-des-familles-de-disparus_6823753_3210.html"
+      }
+     ]
+    },
     {
      "date": "2026-12-13",
      "heure": "04:45",
@@ -2813,6 +2825,42 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-20",
+     "heure": "16:38",
+     "texte": "Cuba: le président Miguel Díaz-Canel promet «l'enfer» à Donald Trump en cas d'intervention américaine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-cuba-le-pr%C3%A9sident-miguel-d%C3%ADaz-canel-promet-l-enfer-%C3%A0-donald-trump-en-cas-d-intervention-am%C3%A9ricaine"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "14:36",
+     "texte": "Ukraine, Cuba, Lampedusa : les trois appels de Léon XIV à la veille de Noël",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/religion/ukraine-cuba-lampedusa-les-trois-appels-de-leon-xiv-a-la-veille-de-noel-20261220"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "13:29",
+     "texte": "Face aux menaces de l’administration Trump, le régime communiste de Cuba promet « l’enfer sur terre pour tout envahisseur »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/cuba/face-aux-menaces-americaines-le-regime-communiste-de-cuba-promet-lenfer-sur-terre-pour-tout-envahisseur-601db758-fc73-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
      "heure": "07:13",
      "texte": "Cuba s'apprête à subir une chute drastique de son PIB en raison des sanctions américaines",
      "origine": "titre",
@@ -2844,42 +2892,6 @@ window.VIGIE_DATA={
       {
        "nom": "Ouest-France",
        "url": "https://www.ouest-france.fr/monde/cuba/cuba-riposte-aux-menaces-de-donald-trump-en-promettant-lenfer-sur-terre-a-tout-agresseur-b6a6420c-fbf1-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "21:19",
-     "texte": "Cuba met en garde contre une intervention américaine, promettant « l’enfer sur terre pour tout envahisseur »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/19/cuba-met-en-garde-contre-une-intervention-americaine-promettant-l-enfer-sur-terre-pour-tout-envahisseur_6823448_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "00:17",
-     "texte": "Sous pression américaine et en pleine crise sociale et énergétique, Cuba vit un recul économique pire que pendant le Covid",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/cuba/sous-pression-americaine-et-en-pleine-crise-sociale-et-energetique-cuba-vit-un-recul-economique-pire-que-pendant-le-covid-9567b11a-fb2a-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "23:03",
-     "texte": "À Cuba, la crise énergétique accélère la transition vers le solaire",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261218-%C3%A0-cuba-la-crise-%C3%A9nerg%C3%A9tique-acc%C3%A9l%C3%A8re-la-transition-vers-le-solaire"
       }
      ]
     }
@@ -2924,6 +2936,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-20",
+     "heure": "16:20",
+     "texte": "Noël au Venezuela : avec le chef Luis Machado, la tradition des hallacas",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/cuisiniers-d-ailleurs/noel-au-venezuela-avec-le-chef-luis-machado-la-tradition-des-hallacas_8320182.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
     {
      "date": "2026-12-18",
      "heure": "14:00",
@@ -2981,18 +3005,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/venezuela/est-ce-l-heure-de-la-reconciliation-au-venezuela_8332464.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "13:58",
-     "texte": "Venezuela : Qui sont les personnalités graciées par la présidente par intérim Delcy Rodriguez ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4270454-20261216-venezuela-personnalites-graciees-presidente-interim-delcy-rodriguez?at_medium=display&at_campaign=149"
       }
      ]
     }
