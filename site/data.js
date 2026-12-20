@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-20T06:30:25+00:00",
-  "verification": "2026-12-20T06:30:25+00:00",
+  "genere": "2026-12-20T13:28:31+00:00",
+  "verification": "2026-12-20T13:28:31+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,73 +88,73 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-20",
-     "heure": "06:01",
-     "texte": "Comment sont pris en charge les prisonniers de guerre ukrainiens de retour de captivité en Russie ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/comment-sont-pris-en-charge-les-prisonniers-de-guerre-ukrainiens-de-retour-de-captivite-en-russie_8334780.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "05:00",
-     "texte": "La koutia, une dessert typique des fêtes de Noël ukrainienne",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/la-koutia-une-dessert-typique-des-fetes-de-noel-ukrainienne_8335608.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "04:31",
-     "texte": "EN DIRECT, guerre en Ukraine : les attaques de drones contre trois navires marchands en mer Noire, attribuées à la Russie, continuent de susciter des réactions",
+     "heure": "13:00",
+     "texte": "Guerre en Ukraine : « L’objectif de Vladimir Poutine est de faire entériner le principe qu’un Etat peut obtenir, par la seule force, une modification officielle des frontières »",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-les-attaques-de-drones-contre-trois-navires-marchands-en-mer-noire-attribuees-a-la-russie-continue-de-susciter-des-reactions_6823647_3210.html"
+       "url": "https://www.lemonde.fr/idees/article/2026/12/20/guerre-en-ukraine-l-objectif-de-vladimir-poutine-est-de-faire-enteriner-le-principe-qu-un-etat-peut-obtenir-par-la-seule-force-une-modification-officielle-des-frontieres_6823742_3232.html"
       }
      ]
     },
     {
      "date": "2026-12-20",
-     "heure": "02:40",
-     "texte": "Guerre en Ukraine : Une Alliance française endommagée par une frappe russe sur le sol ukrainien",
+     "heure": "11:07",
+     "texte": "Quatre morts à Zaporijia, bombardement du pont de Crimée, frappe contre l’Alliance française… L’actu de la guerre en Ukraine ce dimanche 20 décembre",
      "origine": "titre",
      "sources": [
       {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4271144-20261220-guerre-ukraine-alliance-francaise-endommagee-frappe-russe-sol-ukrainien?at_medium=display&at_campaign=149"
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/europe/quatre-morts-a-zaporijia-bombardement-du-pont-de-crimee-frappe-contre-lalliance-francaise-lactu-de-la-guerre-en-ukraine-ce-dimanche-20-decembre-20261220_4LBXHJHGJ5FFNFPXVHNDWCRNQI/"
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "heure": "23:57",
-     "texte": "L'Ukraine rave encore : \"On voulait montrer cette soif de vivre\" en Ukraine",
+     "date": "2026-12-20",
+     "heure": "10:33",
+     "texte": "Funérailles de Raoni, statue en or de Trump, soldats ukrainiens libérés : la semaine en images",
      "origine": "titre",
      "sources": [
       {
        "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-l-ukraine-rave-encore-on-voulait-montrer-cette-soif-de-vivre-en-ukraine"
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261220-fun%C3%A9railles-de-raoni-statue-en-or-de-trump-soldats-ukrainiens-lib%C3%A9r%C3%A9s-la-semaine-en-images"
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "heure": "22:26",
-     "texte": "Ukraine: soupçonnée de braconnage, une influenceuse chasse française visée par une enquête après la mort d'un cerf",
+     "date": "2026-12-20",
+     "heure": "10:02",
+     "texte": "EN DIRECT, guerre en Ukraine : Le pape, Léon XIV, dit espérer un « cessez-le-feu » définitif en Ukraine après les trêves prévues pour les fêtes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-la-ville-de-zaporijia-est-soumise-a-des-bombardements-constants-et-brutaux-de-la-part-de-la-russie-deplore-volodymyr-zelensky_6823647_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "08:25",
+     "texte": "À la Une: la guerre en Ukraine responsable d'un désastre écologique",
      "origine": "titre",
      "sources": [
       {
        "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/europe/20261219-ukraine-soup%C3%A7onn%C3%A9e-de-braconnage-une-influenceuse-chasse-fran%C3%A7aise-vis%C3%A9e-par-une-enqu%C3%AAte"
+       "url": "https://www.rfi.fr/fr/podcasts/revue-de-presse-des-hebdomadaires-fran%C3%A7ais/20261220-%C3%A0-la-une-la-guerre-en-ukraine-responsable-d-un-d%C3%A9sastre-%C3%A9cologique"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "07:08",
+     "texte": "Le pont de Crimée de nouveau attaqué par l'Ukraine, selon un responsable russe",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-selon-un-responsable-russe_8337240.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -229,6 +229,42 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-20",
+     "heure": "10:58",
+     "texte": "Charbon : sur fond de guerre en Iran, nouveau record de consommation dans le monde en 2026",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/economie/charbon-sur-fond-de-guerre-en-iran-nouveau-record-de-consommation-dans-le-monde-en-2026-20261220"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "08:27",
+     "texte": "L’Iran interdit « GTA VI » en raison de scènes de nudité, de consommation de drogues et d’activités criminelles",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/pixels/article/2026/12/20/l-iran-interdit-gta-vi-au-motif-des-scenes-de-nudite-de-consommation-de-drogues-et-d-activites-criminelles_6823721_4408996.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "06:52",
+     "texte": "GTA VI : l’Iran interdit le jeu en raison de ses scènes de nudité, de « relations non conventionnelles » et de consommation de drogues",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/gaming/jeux-video/gta-vi-liran-interdit-le-jeu-en-raison-de-ses-scenes-de-nudite-df58f720-fc3d-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
      "heure": "05:01",
      "texte": "Guerre au Moyen-Orient : le Sénat américain va enquêter sur la guerre en Iran, une dizaine de morts à Gaza… Les dernières infos",
      "origine": "titre",
@@ -260,42 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/18/dans-le-detroit-d-ormuz-au-moins-200-attaques-contre-des-navires-commerciaux-depuis-le-debut-de-la-guerre_6822884_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "17:38",
-     "texte": "Une attaque près d’une mosquée en Iran fait quatre morts et huit blessés, l’assaillant arrêté",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/iran/iran-au-moins-deux-morts-et-douze-blesses-dans-une-attaque-pres-dune-mosquee-lassaillant-arrete-d67cbdc2-fad4-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "20:32",
-     "texte": "Iran: l'économie s'effondre sous l'effet de la guerre et du blocus américain",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261217-iran-l-%C3%A9conomie-s-effondre-sous-l-effet-de-la-guerre-et-du-blocus-am%C3%A9ricain"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "11:52",
-     "texte": "TÉMOIGNAGES. Médicaments rares, soins hors de prix… En Iran, ils racontent comment se soigner est devenu un « fardeau »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/iran/temoignages-medicaments-rares-soins-hors-de-prix-en-iran-ils-racontent-comment-se-soigner-est-devenu-un-fardeau-1464551e-f963-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -507,6 +507,66 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-20",
+     "heure": "13:26",
+     "texte": "Liban: face à son désarmement, le Hezbollah réagit «dans la rue, et par la force»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261220-liban-face-%C3%A0-son-d%C3%A9sarmement-le-hezbollah-r%C3%A9agit-dans-la-rue-et-par-la-force"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "12:29",
+     "texte": "Liban : plus de 75 000 manifestants protestent contre le désarmement du Hezbollah dans le centre de Beyrouth",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/liban/liban-plus-de-75-000-manifestants-protestent-contre-le-desarmement-du-hezbollah-dans-le-centre-de-beyrouth-eb84aefa-fc69-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "10:44",
+     "texte": "Liban : le Hezbollah organise un « grand rassemblement populaire » près du siège du gouvernement à Beyrouth",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/20/liban-le-hezbollah-organise-un-grand-rassemblement-populaire-pres-du-siege-du-gouvernement-a-beyrouth_6823734_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "10:12",
+     "texte": "EN DIRECT - Au Liban, le chef du Hezbollah s'en prend au gouvernement et aux États-Unis devant plus de 150000 personnes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261220-en-direct-au-liban-le-hezbollah-appelle-ses-partisans-%C3%A0-manifester-dans-tout-le-pays"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "10:09",
+     "texte": "À Beyrouth, le Hezbollah organise une démonstration de force",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-%C3%A0-beyrouth-le-hezbollah-affiche-sa-force-face-au-projet-de-d%C3%A9sarmement"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
      "heure": "03:06",
      "texte": "Liban : le Hezbollah organise une démonstration de force dans le centre de Beyrouth",
      "origine": "titre",
@@ -514,66 +574,6 @@ window.VIGIE_DATA={
       {
        "nom": "Ouest-France",
        "url": "https://www.ouest-france.fr/monde/liban/liban-le-hezbollah-organise-une-demonstration-de-force-dans-le-centre-de-beyrouth-ebfd0b10-fc0b-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "18:33",
-     "texte": "Au Liban, une frappe israélienne fait deux morts dans le sud du pays",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-une-frappe-israelienne-fait-deux-morts-dans-le-sud-du-pays_8336805.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "13:00",
-     "texte": "Au Liban, l’épreuve de force entre le Hezbollah et les autorités ravive les fractures de la société : « Pourquoi jouer la carte de la rue ? »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-epreuve-de-force-entre-le-hezbollah-et-les-autorites-ravive-les-fractures-de-la-societe-pourquoi-jouer-la-carte-de-la-rue_6823423_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "10:07",
-     "texte": "Au Liban, Byblos se pare de lumières pour célébrer Noël",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-au-liban-byblos-se-pare-de-lumi%C3%A8res-pour-c%C3%A9l%C3%A9brer-no%C3%ABl"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "10:06",
-     "texte": "Liban : le mandat de la FINUL prolongé en 2027 faute d’accord sur sa succession",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-liban-le-mandat-de-la-finul-prolong%C3%A9-en-2027-faute-d-accord-sur-sa-succession"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "07:27",
-     "texte": "Au Liban, l’ONU acte le retrait d’une Finul affaiblie, laissant craindre un « vide sécuritaire » dans le sud du pays",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-onu-acte-le-retrait-d-une-finul-affaiblie-laissant-craindre-un-vide-securitaire-dans-le-sud-du-pays_6823391_3210.html"
       }
      ]
     }
@@ -642,6 +642,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-20",
+     "heure": "11:05",
+     "texte": "Au Yémen, au cœur des derniers bastions qui résistent à la puissante armée des rebelles houthis",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/au-yemen-au-coeur-des-derniers-bastions-qui-resistent-a-la-puissante-armee-des-rebelles-houthis-le-recit-des-envoyees-speciales-du-figaro-magazine-20261218"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "09:15",
+     "texte": "Arabie saoudite: les Houthis ciblent un site gazier du port de Jeddah, au bord de la mer Rouge",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261220-arabie-saoudite-les-houthis-ciblent-un-site-gazier-du-port-de-jeddah-au-bord-de-la-mer-rouge"
+      }
+     ]
+    },
+    {
      "date": "2026-12-18",
      "heure": "15:59",
      "texte": "Yémen : les Houthis asphyxient Taëz… et utilisent des influenceurs pour le nier",
@@ -666,18 +690,6 @@ window.VIGIE_DATA={
      ]
     },
     {
-     "date": "2026-12-18",
-     "heure": "05:00",
-     "texte": "Au Yémen, au cœur des derniers bastions qui résistent à la puissante armée des rebelles houthis : le récit des envoyées spéciales du Figaro Magazine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/au-yemen-au-coeur-des-derniers-bastions-qui-resistent-a-la-puissante-armee-des-rebelles-houthis-le-recit-des-envoyees-speciales-du-figaro-magazine-20261218"
-      }
-     ]
-    },
-    {
      "date": "2026-12-17",
      "heure": "12:00",
      "texte": "Yémen : un million de civils pris au piège dans Taëz assiégée",
@@ -698,18 +710,6 @@ window.VIGIE_DATA={
       {
        "nom": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/4270612-20261217-tanker-frappe-large-djibouti-sept-disparus-piste-houthis?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "05:00",
-     "texte": "« Riyad est sûre, sinon je ne serais pas là » : dans la capitale saoudienne, la vie continue malgré la menace houthiste",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/17/riyad-est-sure-sinon-je-ne-serais-pas-la-dans-la-capitale-saoudienne-la-vie-continue-malgre-la-menace-houthiste_6822501_3210.html"
       }
      ]
     }
@@ -1324,6 +1324,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-20",
+     "heure": "10:43",
+     "texte": "Thaïlande : plus de 120 personnes originaires du Bangladesh et de Birmanie découvertes sur une île ; une enquête pour traite d’êtres humains ouverte",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/20/thailande-plus-de-120-personnes-originaires-du-bangladesh-et-de-birmanie-decouvertes-sur-une-ile-une-enquete-pour-traite-d-etres-humains-ouverte_6823733_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-10",
      "heure": "12:00",
      "texte": "Myanmar : les cultures d’opium explosent sur fond de guerre",
@@ -1380,18 +1392,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/idees/article/2026/12/07/la-cour-internationale-de-justice-reconnait-le-genocide-des-rohingya-pourquoi-l-europe-refuse-t-elle-de-le-nommer_6819104_3232.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "02:34",
-     "texte": "La Malaisie entame une nouvelle vague d’expulsions de migrants vers la Birmanie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/malaisie/la-malaisie-entame-une-nouvelle-vague-dexpulsions-de-migrants-vers-la-birmanie-c164989e-f1e5-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -2812,6 +2812,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-20",
+     "heure": "07:13",
+     "texte": "Cuba s'apprête à subir une chute drastique de son PIB en raison des sanctions américaines",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-cuba-s-appr%C3%AAte-%C3%A0-subir-une-chute-drastique-de-son-pib-en-raison-des-sanctions-am%C3%A9ricaines"
+      }
+     ]
+    },
+    {
      "date": "2026-12-19",
      "heure": "21:35",
      "texte": "\"Il faut qu'on résiste, c'est tout\" : Cuba, un pays asphyxié par la crise",
@@ -2868,18 +2880,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261218-%C3%A0-cuba-la-crise-%C3%A9nerg%C3%A9tique-acc%C3%A9l%C3%A8re-la-transition-vers-le-solaire"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "17:44",
-     "texte": "L’armée américaine préparerait une opération militaire sur Cuba, selon les médias américains",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/l-armee-americaine-preparerait-une-operation-militaire-sur-cuba-selon-les-medias-americains-20261218"
       }
      ]
     }
