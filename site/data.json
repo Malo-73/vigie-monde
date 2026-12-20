@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere": "2026-12-20T18:32:14+00:00",
-  "verification": "2026-12-20T18:32:14+00:00",
+  "genere": "2026-12-20T22:30:46+00:00",
+  "verification": "2026-12-20T22:30:46+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,6 +88,18 @@
    "depeches": [
     {
      "date": "2026-12-20",
+     "heure": "19:19",
+     "texte": "EN DIRECT, guerre en Ukraine : Kiev visée par des frappes russes ; le pont de Kerch de nouveau endommagé par des bombardements ukrainiens",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-kiev-visee-par-des-frappes-russes-le-pont-de-kerch-de-nouveau-endommage-par-des-bombardements-ukrainiens_6823647_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
      "heure": "17:34",
      "texte": "Guerre en Ukraine : Le pont de Crimée à nouveau attaqué, le maire de Sloviansk appelle à évacuer…",
      "origine": "titre",
@@ -143,18 +155,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/20/a-kramatorsk-dans-l-est-de-l-ukraine-le-recit-en-photos-d-une-journee-avec-les-chasseurs-de-drones_6823758_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "14:39",
-     "texte": "L'Ukraine revendique une nouvelle attaque \"massive\" sur le pont de Crimée",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261220-l-ukraine-revendique-une-nouvelle-attaque-massive-sur-le-pont-de-crim%C3%A9e"
       }
      ]
     }
@@ -229,6 +229,42 @@
    "depeches": [
     {
      "date": "2026-12-20",
+     "heure": "20:18",
+     "texte": "\"Il faut beaucoup de courage pour faire ce qu'elle a fait\" : en Iran, la vidéo d'une adolescente sans voile dans un stade de football devient virale",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/iran/en-iran-le-courage-d-une-jeune-fille-dans-un-stade-de-football-bouleverse-le-pays_8337876.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "19:07",
+     "texte": "Une jeune Iranienne de 13 ans, Arefeh Azimi, saluée pour avoir osé pénétrer sur un terrain de foot et enlacer un joueur",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/une-jeune-iranienne-de-13-ans-arefeh-azimi-saluee-pour-avoir-ose-penetrer-sur-un-terrain-de-foot-et-enlacer-un-joueur-20261220_AN6L5ZKRXFGM5HJ67LJ4B6MBWA/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "18:34",
+     "texte": "En Iran, l’audace d’une jeune fille qui a osé pénétrer sur un terrain de football saluée par la Prix Nobel de la paix Narges Mohammadi",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/20/en-iran-l-audace-d-une-jeune-fille-qui-a-ose-penetrer-sur-un-terrain-de-football-saluee-par-la-prix-nobel-de-la-paix-narges-mohammadi_6823780_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
      "heure": "14:50",
      "texte": "L’Iran fermera ses administrations mardi afin d’« économiser l’énergie », en raison des pénuries de gaz",
      "origine": "titre",
@@ -260,42 +296,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/moyen-orient/20261220-en-irak-l-%C3%A9ventuelle-fermeture-des-postes-fronti%C3%A8res-avec-l-irak-inqui%C3%A8te-les-voyageurs"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "08:27",
-     "texte": "L’Iran interdit « GTA VI » en raison de scènes de nudité, de consommation de drogues et d’activités criminelles",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/pixels/article/2026/12/20/l-iran-interdit-gta-vi-au-motif-des-scenes-de-nudite-de-consommation-de-drogues-et-d-activites-criminelles_6823721_4408996.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "06:52",
-     "texte": "GTA VI : l’Iran interdit le jeu en raison de ses scènes de nudité, de « relations non conventionnelles » et de consommation de drogues",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/gaming/jeux-video/gta-vi-liran-interdit-le-jeu-en-raison-de-ses-scenes-de-nudite-df58f720-fc3d-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "05:01",
-     "texte": "Guerre au Moyen-Orient : le Sénat américain va enquêter sur la guerre en Iran, une dizaine de morts à Gaza… Les dernières infos",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-le-senat-americain-va-enqueter-sur-la-guerre-en-iran-une-dizaine-de-morts-a-gaza-les-dernieres-infos-a5aa0186-fa71-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -507,73 +507,73 @@
    "depeches": [
     {
      "date": "2026-12-20",
-     "heure": "18:17",
-     "texte": "Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul",
+     "heure": "21:23",
+     "texte": "Emmanuel Macron attendu au Liban auprès des troupes françaises de la Finul",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261220-emmanuel-macron-attendu-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "21:18",
+     "texte": "Karim Emile Bitar : \"le Hezbollah est d'autant plus défiant envers l'Etat qu'il est affaibli\"",
      "origine": "titre",
      "sources": [
       {
        "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus"
+       "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261220-karim-emile-bitar-le-hezbollah-est-d-autant-plus-d%C3%A9fiant-envers-l-etat-qu-il-est-affaibli"
       }
      ]
     },
     {
      "date": "2026-12-20",
-     "heure": "18:05",
-     "texte": "Liban : pour Noël, Emmanuel Macron en voyage d’adieu à Beyrouth et à la Finul",
+     "heure": "21:05",
+     "texte": "Emmanuel Macron attendu lundi au Liban pour le traditionnel Noël des troupes, auprès du contingent français de la Finul",
      "origine": "titre",
      "sources": [
       {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/liban-pour-noel-emmanuel-macron-en-voyage-d-adieu-a-beyrouth-et-a-la-finul-20261220"
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/politique/article/2026/12/20/emmanuel-macron-attendu-lundi-au-liban-pour-le-traditionnel-noel-des-troupes-aupres-du-contingent-francais-de-la-finul_6823786_823448.html"
       }
      ]
     },
     {
      "date": "2026-12-20",
-     "heure": "17:56",
-     "texte": "A Beyrouth, un rassemblement d’un Hezbollah aussi puissant que solitaire",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/a-beyrouth-un-hezbollah-aussi-puissant-que-solitaire-20261220_N72MSZONARH7JBWF57QNEYKKXU/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "17:13",
-     "texte": "Liban : le Hezbollah en démonstration de force dans les rues de Beyrouth",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/liban-le-hezbollah-en-demonstration-de-force-dans-les-rues-de-beyrouth-20261220"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "17:00",
-     "texte": "Emmanuel Macron attendu lundi au Liban pour une visite officielle",
+     "heure": "20:00",
+     "texte": "SUD-LIBAN : le dernier Noël des Casques bleus",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-attendu-lundi-au-liban-pour-une-visite-officielle_8337612.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/sud-liban-le-dernier-noel-des-casques-bleus_8335632.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
      "date": "2026-12-20",
-     "heure": "16:42",
-     "texte": "Au Liban, près de 200 000 personnes ont protesté contre le désarmement du Hezbollah dans le centre de Beyrouth",
+     "heure": "18:50",
+     "texte": "Plus de 150 000 partisans du Hezbollah ont manifesté au Liban, une personne tuée par balle en marge du cortège",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/plus-de-150-000-partisans-du-hezbollah-manifestent-au-liban_8337654.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "18:41",
+     "texte": "Liban : Emmanuel Macron attendu lundi auprès des troupes françaises de la Finul, avant leur retrait en 2027",
      "origine": "titre",
      "sources": [
       {
        "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/liban/liban-plus-de-75-000-manifestants-protestent-contre-le-desarmement-du-hezbollah-dans-le-centre-de-beyrouth-eb84aefa-fc69-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "url": "https://www.ouest-france.fr/monde/liban/liban-emmanuel-macron-attendu-lundi-aupres-des-troupes-francaises-de-la-finul-avant-leur-retrait-en-2027-f2e96742-fc9d-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -643,7 +643,7 @@
    "depeches": [
     {
      "date": "2026-12-20",
-     "heure": "15:36",
+     "heure": "18:47",
      "texte": "Un site gazier de Djeddah visé par une attaque des houthis, annonce la coalition dirigée par l'Arabie saoudite",
      "origine": "titre",
      "sources": [
@@ -797,8 +797,20 @@
    "depeches": [
     {
      "date": "2026-12-20",
+     "heure": "19:08",
+     "texte": "Soudan: des frappes de drones font plusieurs morts dans un camp de déplacés du Darfour",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261220-soudan-des-frappes-de-drones-font-plusieurs-morts-dans-un-camp-de-d%C3%A9plac%C3%A9s-du-darfour"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
      "heure": "17:56",
-     "texte": "Soudan : des dizaines de morts, dont enfants tués en plein match de football dans un camp",
+     "texte": "Soudan : des dizaines de morts, dont des enfants, tués en plein match de football dans un camp",
      "origine": "titre",
      "sources": [
       {
@@ -852,18 +864,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/afrique/article/2026/12/16/soudan-des-frappes-de-drones-de-paramilitaires-a-la-frontiere-avec-l-ethiopie-les-pays-du-g7-et-l-ue-appellent-a-la-desescalade_6822230_3212.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "11:38",
-     "texte": "Monsieur le Président, vous avez les cartes en main pour soutenir le peuple soudanais",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/idees-et-debats/tribunes/monsieur-le-president-si-vous-soutenez-vraiment-le-peuple-soudanais-opposez-vous-a-la-nomination-de-lana-nusseibeh-a-la-tete-de-lonu-20261215_XWCUSDOIFNBX7BYHAVHAKSOB5E/"
       }
      ]
     }
@@ -1199,6 +1199,30 @@
    "depeches": [
     {
      "date": "2026-12-20",
+     "heure": "22:22",
+     "texte": "La junte malienne interdit les ONG critiques des autorités",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261220-la-junte-malienne-interdit-les-ong-critiques-des-autorit%C3%A9s"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "18:25",
+     "texte": "Mali: dix civils d'une même famille tués par un drone, l'armée et Africa Corps mis en cause",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261220-mali-dix-civils-d-une-m%C3%AAme-famille-tu%C3%A9s-par-un-drone-l-arm%C3%A9e-et-africa-corps-mis-en-cause"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
      "heure": "16:28",
      "texte": "Au Mali, une frappe de drone de l’armée fait au moins dix morts civils dans le Nord",
      "origine": "titre",
@@ -1242,30 +1266,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-niger-chass%C3%A9s-de-leur-pays-des-nomades-arabes-trouvent-un-accueil-incertain-au-nigeria"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "16:45",
-     "texte": "L’Union européenne relance sa coopération sécuritaire au Sahel, malgré ses divisions",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/18/l-union-europeenne-relance-sa-cooperation-securitaire-au-sahel-malgre-ses-divisions_6822862_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "04:10",
-     "texte": "Mali: les jihadistes du Jnim maintiennent le blocus de Tonka depuis trois semaines, l'armée poursuit ses opérations",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261218-mali-les-jihadistes-du-jnim-maintiennent-le-blocus-de-tonka-depuis-trois-semaines-l-arm%C3%A9e-poursuit-ses-op%C3%A9rations"
       }
      ]
     }
@@ -2825,6 +2825,18 @@
    "depeches": [
     {
      "date": "2026-12-20",
+     "heure": "18:31",
+     "texte": "Cuba riposte aux menaces de Trump en promettant «l’enfer sur terre» à tout agresseur",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/amerique/cuba-riposte-aux-menaces-de-trump-en-promettant-lenfer-sur-terre-a-tout-agresseur-20261220_RUPUMOBSAZBE3JI2NA3RIGCXKM/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
      "heure": "16:38",
      "texte": "Cuba: le président Miguel Díaz-Canel promet «l'enfer» à Donald Trump en cas d'intervention américaine",
      "origine": "titre",
@@ -2880,18 +2892,6 @@
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/cuba/il-faut-qu-on-resiste-c-est-tout-cuba-un-pays-asphyxie-par-la-crise_8336844.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "21:31",
-     "texte": "Cuba riposte aux menaces de Donald Trump en promettant « l’enfer sur terre » à tout agresseur",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/cuba/cuba-riposte-aux-menaces-de-donald-trump-en-promettant-lenfer-sur-terre-a-tout-agresseur-b6a6420c-fbf1-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
