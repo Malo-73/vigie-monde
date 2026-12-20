@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere": "2026-12-20T01:03:57+00:00",
-  "verification": "2026-12-20T01:03:57+00:00",
+  "genere": "2026-12-20T06:30:25+00:00",
+  "verification": "2026-12-20T06:30:25+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -87,6 +87,54 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-20",
+     "heure": "06:01",
+     "texte": "Comment sont pris en charge les prisonniers de guerre ukrainiens de retour de captivité en Russie ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/comment-sont-pris-en-charge-les-prisonniers-de-guerre-ukrainiens-de-retour-de-captivite-en-russie_8334780.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "05:00",
+     "texte": "La koutia, une dessert typique des fêtes de Noël ukrainienne",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/la-koutia-une-dessert-typique-des-fetes-de-noel-ukrainienne_8335608.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "04:31",
+     "texte": "EN DIRECT, guerre en Ukraine : les attaques de drones contre trois navires marchands en mer Noire, attribuées à la Russie, continuent de susciter des réactions",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-les-attaques-de-drones-contre-trois-navires-marchands-en-mer-noire-attribuees-a-la-russie-continue-de-susciter-des-reactions_6823647_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "02:40",
+     "texte": "Guerre en Ukraine : Une Alliance française endommagée par une frappe russe sur le sol ukrainien",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4271144-20261220-guerre-ukraine-alliance-francaise-endommagee-frappe-russe-sol-ukrainien?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
      "date": "2026-12-19",
      "heure": "23:57",
      "texte": "L'Ukraine rave encore : \"On voulait montrer cette soif de vivre\" en Ukraine",
@@ -107,54 +155,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/europe/20261219-ukraine-soup%C3%A7onn%C3%A9e-de-braconnage-une-influenceuse-chasse-fran%C3%A7aise-vis%C3%A9e-par-une-enqu%C3%AAte"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "20:56",
-     "texte": "Guerre en Ukraine : une frappe russe endommage une Alliance française à Dnipro",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-une-frappe-russe-endommage-une-alliance-francaise-a-dnipro-c7a15c40-fbec-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "18:48",
-     "texte": "EN DIRECT, guerre en Ukraine : après l’attaque de navires marchands en mer Noire, l’UE prépare un « protocole d’urgence »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "18:37",
-     "texte": "Guerre en Ukraine : La Russie soupçonnée de sabotage en Serbie et accusée d’attaques en mer Noire par la Roumanie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4271116-20261219-guerre-ukraine-russie-soupconnee-sabotage-serbie-accusee-attaques-mer-noire-roumanie?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "15:40",
-     "texte": "EN DIRECT, guerre en Ukraine : l’UE apporte son soutien à la Roumanie et prépare un protocole d’urgence après l’attaque de navires marchands en mer Noire",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-emmanuel-macron-denonce-la-poursuite-de-l-escalade-russe-en-mer-noire-apres-l-attaque-de-navires-marchands_6821338_3210.html"
       }
      ]
     }
@@ -228,6 +228,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-20",
+     "heure": "05:01",
+     "texte": "Guerre au Moyen-Orient : le Sénat américain va enquêter sur la guerre en Iran, une dizaine de morts à Gaza… Les dernières infos",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-le-senat-americain-va-enqueter-sur-la-guerre-en-iran-une-dizaine-de-morts-a-gaza-les-dernieres-infos-a5aa0186-fa71-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-19",
      "heure": "06:18",
      "texte": "Irak: une localité tenue par une milice pro-Iran retourne sous le giron gouvernemental",
@@ -284,18 +296,6 @@
       {
        "nom": "Ouest-France",
        "url": "https://www.ouest-france.fr/monde/iran/temoignages-medicaments-rares-soins-hors-de-prix-en-iran-ils-racontent-comment-se-soigner-est-devenu-un-fardeau-1464551e-f963-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "23:15",
-     "texte": "Le Canada implique l'Iran dans des tirs contre la communauté juive et un consulat américain",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-canada-implique-iran-tirs-contre-communaute-juive-un-consulat-americain"
       }
      ]
     }
@@ -365,6 +365,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-20",
+     "heure": "05:01",
+     "texte": "Guerre au Moyen-Orient : le Sénat américain va enquêter sur la guerre en Iran, une dizaine de morts à Gaza… Les dernières infos",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-le-senat-americain-va-enqueter-sur-la-guerre-en-iran-une-dizaine-de-morts-a-gaza-les-dernieres-infos-a5aa0186-fa71-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-19",
      "heure": "20:53",
      "texte": "Rami Abou Jamous : \"la population de Gaza est saturée de problèmes et épuisée\"",
@@ -421,18 +433,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/moyen-orient/20261219-bande-de-gaza-le-hamas-accuse-gadi-eisenkot-de-ne-pas-tenir-ses-engagements-de-cessez-le-feu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "12:42",
-     "texte": "Plusieurs membres d'une même famille tués dans une frappe israélienne à Gaza",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/plusieurs-membres-d-une-meme-famille-tues-dans-une-frappe-israelienne-a-gaza_8336367.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -506,6 +506,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-20",
+     "heure": "03:06",
+     "texte": "Liban : le Hezbollah organise une démonstration de force dans le centre de Beyrouth",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/liban/liban-le-hezbollah-organise-une-demonstration-de-force-dans-le-centre-de-beyrouth-ebfd0b10-fc0b-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-19",
      "heure": "18:33",
      "texte": "Au Liban, une frappe israélienne fait deux morts dans le sud du pays",
@@ -562,18 +574,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-onu-acte-le-retrait-d-une-finul-affaiblie-laissant-craindre-un-vide-securitaire-dans-le-sud-du-pays_6823391_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "19:53",
-     "texte": "Liban : le Conseil de sécurité de l’ONU autorise la Finul à continuer certaines missions en 2027",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/18/liban-le-conseil-de-securite-de-l-onu-autorise-la-finul-a-continuer-certaines-missions-en-2027_6822888_3210.html"
       }
      ]
     }
