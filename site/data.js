@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-19T22:14:56+00:00",
-  "verification": "2026-12-19T22:14:56+00:00",
+  "genere": "2026-12-20T01:03:57+00:00",
+  "verification": "2026-12-20T01:03:57+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,6 +88,30 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-19",
+     "heure": "23:57",
+     "texte": "L'Ukraine rave encore : \"On voulait montrer cette soif de vivre\" en Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-l-ukraine-rave-encore-on-voulait-montrer-cette-soif-de-vivre-en-ukraine"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "22:26",
+     "texte": "Ukraine: soupçonnée de braconnage, une influenceuse chasse française visée par une enquête après la mort d'un cerf",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/europe/20261219-ukraine-soup%C3%A7onn%C3%A9e-de-braconnage-une-influenceuse-chasse-fran%C3%A7aise-vis%C3%A9e-par-une-enqu%C3%AAte"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
      "heure": "20:56",
      "texte": "Guerre en Ukraine : une frappe russe endommage une Alliance française à Dnipro",
      "origine": "titre",
@@ -131,30 +155,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-emmanuel-macron-denonce-la-poursuite-de-l-escalade-russe-en-mer-noire-apres-l-attaque-de-navires-marchands_6821338_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "13:33",
-     "texte": "Immigration, audiovisuel public, aide à l’Ukraine : après le «choc» de l’élection d’Ulrich Siegmund en Saxe-Anhalt, l’AfD à l’épreuve du pouvoir",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/immigration-audiovisuel-public-aide-a-l-ukraine-apres-le-choc-de-l-election-d-ulrich-siegmund-en-saxe-anhalt-l-afd-a-l-epreuve-du-pouvoir-20261219"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "12:37",
-     "texte": "Vitali Klitschko, maire de Kiev : « L’armée russe cherche à briser l’esprit de résistance du peuple ukrainien »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/vitali-klitschko-maire-de-kiev-l-armee-russe-cherche-a-briser-l-esprit-de-resistance-du-peuple-ukrainien-20261218"
       }
      ]
     }
