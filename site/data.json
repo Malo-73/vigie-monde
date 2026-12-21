@@ -1,9 +1,9 @@
 {
  "meta": {
-  "genere": "2026-12-20T22:30:46+00:00",
-  "verification": "2026-12-20T22:30:46+00:00",
+  "genere": "2026-12-21T02:15:51+00:00",
+  "verification": "2026-12-21T02:15:51+00:00",
   "mode": "mots-cles",
-  "sources_ok": 10,
+  "sources_ok": 6,
   "sources_total": 10
  },
  "situations": [
@@ -507,6 +507,18 @@
    "depeches": [
     {
      "date": "2026-12-20",
+     "heure": "22:34",
+     "texte": "Liban : Pas de « limites » à la contestation contre les autorités, avertit le Hezbollah",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4271197-20261220-liban-limites-contestation-contre-autorites-avertit-hezbollah?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
      "heure": "21:23",
      "texte": "Emmanuel Macron attendu au Liban auprès des troupes françaises de la Finul",
      "origine": "titre",
@@ -562,18 +574,6 @@
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/proche-orient/liban/plus-de-150-000-partisans-du-hezbollah-manifestent-au-liban_8337654.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "18:41",
-     "texte": "Liban : Emmanuel Macron attendu lundi auprès des troupes françaises de la Finul, avant leur retrait en 2027",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/liban/liban-emmanuel-macron-attendu-lundi-aupres-des-troupes-francaises-de-la-finul-avant-leur-retrait-en-2027-f2e96742-fc9d-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
