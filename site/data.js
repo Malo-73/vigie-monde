@@ -1,9 +1,9 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-21T02:15:51+00:00",
-  "verification": "2026-12-21T02:15:51+00:00",
+  "genere": "2026-12-21T09:03:25+00:00",
+  "verification": "2026-12-21T09:03:25+00:00",
   "mode": "mots-cles",
-  "sources_ok": 6,
+  "sources_ok": 10,
   "sources_total": 10
  },
  "situations": [
@@ -87,74 +87,74 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
-     "date": "2026-12-20",
-     "heure": "19:19",
-     "texte": "EN DIRECT, guerre en Ukraine : Kiev visée par des frappes russes ; le pont de Kerch de nouveau endommagé par des bombardements ukrainiens",
+     "date": "2026-12-21",
+     "heure": "06:12",
+     "texte": "\"Ici, tu vis l'instant présent\" : Oleh, officier blessé au combat, raconte ses raves à Kiev",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-kiev-visee-par-des-frappes-russes-le-pont-de-kerch-de-nouveau-endommage-par-des-bombardements-ukrainiens_6823647_3210.html"
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261221-ukraine-guerre-oleh-officier-blessure-permission-raves-kiev-front"
       }
      ]
     },
     {
-     "date": "2026-12-20",
-     "heure": "17:34",
-     "texte": "Guerre en Ukraine : Le pont de Crimée à nouveau attaqué, le maire de Sloviansk appelle à évacuer…",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4271181-20261220-guerre-ukraine-pont-crimee-nouveau-attaque-maire-sloviansk-appelle-evacuer?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "16:51",
-     "texte": "Ordre de Poutine : à Kyiv, Noël se termine à 23 h 01",
+     "date": "2026-12-21",
+     "heure": "06:03",
+     "texte": "Guerre en Ukraine : au moins 33 Français ont été tués sur le front, d’après le décompte de «Libération»",
      "origine": "titre",
      "sources": [
       {
        "nom": "Libération",
-       "url": "https://www.liberation.fr/idees-et-debats/tribunes/ordre-de-poutine-a-kyiv-noel-se-termine-a-23-h-01-20261220_Z3UJKMENGJAVNFF6DT3JZEBMXI/"
+       "url": "https://www.liberation.fr/checknews/guerre-en-ukraine-au-moins-33-francais-ont-ete-tues-sur-le-front-dapres-le-decompte-de-liberation-20261221_5T7E6ZFPNRAYVDE5A73OKM3QY4/"
       }
      ]
     },
     {
-     "date": "2026-12-20",
-     "heure": "16:02",
-     "texte": "En Ukraine, le maire de Sloviansk exhorte les familles à évacuer la ville pendant la trêve de Noël entre Kiev et Moscou",
+     "date": "2026-12-21",
+     "heure": "05:59",
+     "texte": "Guerre en Ukraine : À l’approche de la trêve de Noël, des familles appelées à évacuer...",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-maire-de-sloviansk-exhorte-les-familles-a-evacuer-la-ville-pendant-la-treve-de-noel-entre-kiev-et-moscou_8337657.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4271191-20261221-guerre-ukraine-approche-treve-noel-familles-appelees-evacuer?at_medium=display&at_campaign=149"
       }
      ]
     },
     {
-     "date": "2026-12-20",
-     "heure": "15:09",
-     "texte": "Ukraine: le pont de Crimée visé par de nouvelles frappes, l'armée ukrainienne revendique l'attaque",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/europe/20261220-ukraine-le-pont-de-crim%C3%A9e-vis%C3%A9-par-de-nouvelles-frappes-l-arm%C3%A9e-ukrainienne-revendique-l-attaque"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "15:00",
-     "texte": "A Kramatorsk, dans l’est de l’Ukraine, le récit en photos d’une journée avec les « chasseurs de drones »",
+     "date": "2026-12-21",
+     "heure": "05:35",
+     "texte": "EN DIRECT, guerre en Ukraine : en Crimée, la circulation toujours suspendue sur le pont de Kertch, visé par des bombardements ukrainiens",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/20/a-kramatorsk-dans-l-est-de-l-ukraine-le-recit-en-photos-d-une-journee-avec-les-chasseurs-de-drones_6823758_3210.html"
+       "url": "https://www.lemonde.fr/international/live/2026/12/21/en-direct-guerre-en-ukraine-en-crimee-la-circulation-toujours-suspendue-sur-le-pont-de-kertch-vise-par-des-bombardements-ukrainiens_6823647_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "05:21",
+     "texte": "En mer Noire, dans la Baltique et jusqu’en Méditerranée : comment l’Ukraine humilie la prestigieuse marine russe",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/europe/en-mer-noire-dans-la-baltique-et-jusquen-mediterranee-comment-lukraine-humilie-la-prestigieuse-marine-russe-20261221_QWLTLT6KOFG6LAUTJZLSCQXKGE/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "05:00",
+     "texte": "Mykhaïlo Fedorov, ex-ministre de la défense ukrainien : « Nous vivons la dernière guerre faite par des humains »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/21/mykhailo-fedorov-ex-ministre-de-la-defense-ukrainien-nous-vivons-la-derniere-guerre-faite-par-des-humains_6823980_3210.html"
       }
      ]
     }
@@ -228,6 +228,66 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-21",
+     "heure": "07:01",
+     "texte": "Une adolescente iranienne entre sans voile sur un terrain de foot en plein match",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/une-adolescente-iranienne-entre-sans-voile-sur-un-terrain-de-foot-en-plein-match_8319888.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "06:58",
+     "texte": "Iran : Une adolescente s’incruste sur le terrain sans voile pour enlacer un joueur, le stade l’acclame",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4271344-20261221-iran-adolescente-incruste-terrain-voile-enlacer-joueur-stade-acclame?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "06:37",
+     "texte": "Le blocus imposé par les Américains en Iran semble porter ses fruits",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/le-blocus-impose-par-les-americains-en-iran-semble-porter-ses-fruits_8314686.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "05:22",
+     "texte": "Deux navires signalent un incendie à bord dans le détroit d'Ormuz, après des tirs de projectile",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/iran/crise-dans-le-detroit-d-ormuz/deux-navires-signalent-un-incendie-a-bord-dans-le-detroit-d-ormuz-apres-des-tirs-de-projectile_8338092.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "05:03",
+     "texte": "Guerre au Moyen-Orient : navires touchés dans le détroit d’Ormuz, un mort lors du rassemblement du Hezbollah au Liban… Les dernières infos",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-navires-touches-dans-le-detroit-dormuz-un-mort-lors-du-rassemblement-du-hezbollah-au-liban-les-dernieres-infos-8a2b5c90-fc36-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-20",
      "heure": "20:18",
      "texte": "\"Il faut beaucoup de courage pour faire ce qu'elle a fait\" : en Iran, la vidéo d'une adolescente sans voile dans un stade de football devient virale",
@@ -236,66 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/iran/en-iran-le-courage-d-une-jeune-fille-dans-un-stade-de-football-bouleverse-le-pays_8337876.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "19:07",
-     "texte": "Une jeune Iranienne de 13 ans, Arefeh Azimi, saluée pour avoir osé pénétrer sur un terrain de foot et enlacer un joueur",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/une-jeune-iranienne-de-13-ans-arefeh-azimi-saluee-pour-avoir-ose-penetrer-sur-un-terrain-de-foot-et-enlacer-un-joueur-20261220_AN6L5ZKRXFGM5HJ67LJ4B6MBWA/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "18:34",
-     "texte": "En Iran, l’audace d’une jeune fille qui a osé pénétrer sur un terrain de football saluée par la Prix Nobel de la paix Narges Mohammadi",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/20/en-iran-l-audace-d-une-jeune-fille-qui-a-ose-penetrer-sur-un-terrain-de-football-saluee-par-la-prix-nobel-de-la-paix-narges-mohammadi_6823780_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "14:50",
-     "texte": "L’Iran fermera ses administrations mardi afin d’« économiser l’énergie », en raison des pénuries de gaz",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/20/l-iran-fermera-ses-administrations-mardi-afin-d-economiser-l-energie-en-raison-des-penuries-de-gaz_6823755_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "10:58",
-     "texte": "Charbon : sur fond de guerre en Iran, nouveau record de consommation dans le monde en 2026",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/economie/charbon-sur-fond-de-guerre-en-iran-nouveau-record-de-consommation-dans-le-monde-en-2026-20261220"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "08:44",
-     "texte": "En Irak, l'éventuelle fermeture des postes-frontières avec l'Iran inquiète les voyageurs",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261220-en-irak-l-%C3%A9ventuelle-fermeture-des-postes-fronti%C3%A8res-avec-l-irak-inqui%C3%A8te-les-voyageurs"
       }
      ]
     }
@@ -365,74 +365,74 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
-     "date": "2026-12-20",
-     "heure": "17:16",
-     "texte": "Quatre bébés sont morts de froid à Gaza depuis novembre, selon le ministère de la Santé palestinien",
+     "date": "2026-12-21",
+     "heure": "08:59",
+     "texte": "Territoires palestiniens: Jean-Noël Barrot entre brièvement à Gaza, une première depuis le début de la guerre",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/palestine/gaza/quatre-bebes-sont-morts-de-froid-a-gaza-depuis-novembre-selon-le-ministere-de-la-sante-palestinien_8337738.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261221-territoires-palestiniens-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-%C3%A0-gaza-une-premi%C3%A8re-depuis-le-d%C3%A9but-de-la-guerre"
       }
      ]
     },
     {
-     "date": "2026-12-20",
-     "heure": "17:11",
-     "texte": "Gaza : des drones israéliens font trois morts, selon les secours palestiniens",
+     "date": "2026-12-21",
+     "heure": "08:59",
+     "texte": "Guerre au Moyen-Orient : Barrot entre « symboliquement » à Gaza ; Macron en déplacement au Liban",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-296-moyen-orient-bilan-resume-aujourdhui-20261221"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "08:55",
+     "texte": "Gaza : Jean-Noël Barrot entre « symboliquement » dans l’enclave, une première pour un ministre des affaires étrangères depuis le début de la guerre",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/20/gaza-des-drones-israeliens-font-trois-morts-selon-les-secours-palestiniens_6823774_3210.html"
+       "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/21/gaza-jean-noel-barrot-entre-symboliquement-dans-l-enclave-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_6824054_6325529.html"
       }
      ]
     },
     {
-     "date": "2026-12-20",
-     "heure": "16:08",
-     "texte": "En visite en Israël, Jean-Noël Barrot dénonce la poursuite «des bombardements contre les civils à Gaza»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/en-visite-en-israel-jean-noel-barrot-denonce-la-poursuite-des-bombardements-contre-les-civils-a-gaza-20261220_BU4OQUAOLVHL3KB4V7KIMTGESA/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "05:01",
-     "texte": "Guerre au Moyen-Orient : le Sénat américain va enquêter sur la guerre en Iran, une dizaine de morts à Gaza… Les dernières infos",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-le-senat-americain-va-enqueter-sur-la-guerre-en-iran-une-dizaine-de-morts-a-gaza-les-dernieres-infos-a5aa0186-fa71-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "20:53",
-     "texte": "Rami Abou Jamous : \"la population de Gaza est saturée de problèmes et épuisée\"",
+     "date": "2026-12-21",
+     "heure": "08:43",
+     "texte": "🔴En direct : Jean-Noël Barrot entre brièvement dans Gaza pour y acheminer de l'aide humanitaire",
      "origine": "titre",
      "sources": [
       {
        "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261219-rami-abou-jamous-la-population-de-gaza-est-satur%C3%A9e-de-probl%C3%A8mes-et-%C3%A9puis%C3%A9e"
+       "url": "https://www.france24.com/fr/moyen-orient/20261221-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-dans-gaza-pour-acheminer-aide-humanitaire"
       }
      ]
     },
     {
-     "date": "2026-12-19",
-     "heure": "15:39",
-     "texte": "Gaza : plusieurs morts, dont des enfants, dans de nouvelles frappes israéliennes",
+     "date": "2026-12-21",
+     "heure": "08:23",
+     "texte": "Israël : Jean-Noël Barrot entre brièvement à Gaza, une première pour un ministre des Affaires étrangères",
      "origine": "titre",
      "sources": [
       {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-plusieurs-morts-dont-des-enfants-dans-de-nouvelles-frappes-isra%C3%A9liennes"
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/israel/4271353-20261221-israel-jean-noel-barrot-entre-brievement-gaza-premiere-ministre-affaires-etrangeres?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "08:19",
+     "texte": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -506,74 +506,74 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
-     "date": "2026-12-20",
-     "heure": "22:34",
-     "texte": "Liban : Pas de « limites » à la contestation contre les autorités, avertit le Hezbollah",
+     "date": "2026-12-21",
+     "heure": "08:59",
+     "texte": "Guerre au Moyen-Orient : Barrot entre « symboliquement » à Gaza ; Macron en déplacement au Liban",
      "origine": "titre",
      "sources": [
       {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4271197-20261220-liban-limites-contestation-contre-autorites-avertit-hezbollah?at_medium=display&at_campaign=149"
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-296-moyen-orient-bilan-resume-aujourdhui-20261221"
       }
      ]
     },
     {
-     "date": "2026-12-20",
-     "heure": "21:23",
-     "texte": "Emmanuel Macron attendu au Liban auprès des troupes françaises de la Finul",
+     "date": "2026-12-21",
+     "heure": "08:45",
+     "texte": "À la Une: la démonstration de force du Hezbollah à Beyrouth, au Liban",
      "origine": "titre",
      "sources": [
       {
        "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261220-emmanuel-macron-attendu-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul"
+       "url": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261221-%C3%A0-la-une-la-d%C3%A9monstration-de-force-du-hezbollah-%C3%A0-beyrouth-au-liban"
       }
      ]
     },
     {
-     "date": "2026-12-20",
-     "heure": "21:18",
-     "texte": "Karim Emile Bitar : \"le Hezbollah est d'autant plus défiant envers l'Etat qu'il est affaibli\"",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261220-karim-emile-bitar-le-hezbollah-est-d-autant-plus-d%C3%A9fiant-envers-l-etat-qu-il-est-affaibli"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "21:05",
-     "texte": "Emmanuel Macron attendu lundi au Liban pour le traditionnel Noël des troupes, auprès du contingent français de la Finul",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/politique/article/2026/12/20/emmanuel-macron-attendu-lundi-au-liban-pour-le-traditionnel-noel-des-troupes-aupres-du-contingent-francais-de-la-finul_6823786_823448.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "20:00",
-     "texte": "SUD-LIBAN : le dernier Noël des Casques bleus",
+     "date": "2026-12-21",
+     "heure": "07:44",
+     "texte": "REPORTAGE. \"Tout ce qui est autour de nous a été détruit\" : au Sud Liban, au cœur d'une zone dévastée, avec les soldats français de la Finul",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/sud-liban-le-dernier-noel-des-casques-bleus_8335632.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/reportage-tout-ce-qui-est-autour-de-nous-a-ete-detruit-au-sud-liban-au-c-ur-d-une-zone-devastee-avec-les-soldats-francais-de-la-finul_8338221.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-20",
-     "heure": "18:50",
-     "texte": "Plus de 150 000 partisans du Hezbollah ont manifesté au Liban, une personne tuée par balle en marge du cortège",
+     "date": "2026-12-21",
+     "heure": "07:41",
+     "texte": "Liban: le Hezbollah défie le gouvernement dans la rue et refuse de céder sur son désarmement",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261221-liban-le-hezbollah-d%C3%A9fie-le-gouvernement-dans-la-rue-et-refuse-de-c%C3%A9der-sur-son-d%C3%A9sarmement"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "07:15",
+     "texte": "Liban : la Finul prépare son départ",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/plus-de-150-000-partisans-du-hezbollah-manifestent-au-liban_8337654.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/liban-la-finul-prepare-son-depart_8338245.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "06:20",
+     "texte": "Liban : Emmanuel Macron attendu ce lundi auprès des troupes françaises de la Finul, avant leur retrait en 2027",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/liban/liban-emmanuel-macron-attendu-lundi-aupres-des-troupes-francaises-de-la-finul-avant-leur-retrait-en-2027-f2e96742-fc9d-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -1055,6 +1055,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-20",
+     "heure": "21:43",
+     "texte": "RDC: intenses combats à Sange, au nord d'Uvira, entre l'armée et les rebelles du FRN",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261220-rdc-intenses-combats-%C3%A0-sange-au-nord-d-uvira-entre-l-arm%C3%A9e-et-les-rebelles-du-frn"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
      "heure": "16:34",
      "texte": "RD Congo : près de 7 000 morts d’Ebola, le patron de l’OMS sur place",
      "origine": "titre",
@@ -1110,18 +1122,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/afrique/article/2026/12/18/en-rdc-tv5monde-suspendue-pour-sa-couverture-de-l-enquete-belge-visant-des-proches-de-felix-tshisekedi_6822867_3212.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "12:00",
-     "texte": "En RDC, le Conseil de sécurité ouvre la voie à un retour des Casques bleus au Sud-Kivu",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160045"
       }
      ]
     }
@@ -2687,6 +2687,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-20",
+     "heure": "22:38",
+     "texte": "En Syrie, la livre syrienne imposée à la place des dollars dans les commerces",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261220-en-syrie-la-livre-syrienne-impos%C3%A9e-%C3%A0-la-place-des-dollars-dans-les-commerces"
+      }
+     ]
+    },
+    {
      "date": "2026-12-19",
      "heure": "19:07",
      "texte": "Le Népal réclame \"des comptes\" à Israël après la mort de quatre Casques bleus népalais en Syrie",
@@ -2743,18 +2755,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-292-moyen-orient-bilan-resume-aujourdhui-20261217"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "20:02",
-     "texte": "🔴 Syrie : quatre Casques bleus népalais tués dans une frappe \"accidentelle\" israélienne sur une position de l'ONU",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261216-en-syrie-deux-casques-bleus-n%C3%A9palais-tu%C3%A9s-dans-une-frappe-accidentelle-isra%C3%A9lienne"
       }
      ]
     }
