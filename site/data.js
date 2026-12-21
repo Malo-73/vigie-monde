@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-21T09:03:25+00:00",
-  "verification": "2026-12-21T09:03:25+00:00",
+  "genere": "2026-12-21T19:07:50+00:00",
+  "verification": "2026-12-21T19:07:50+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,73 +88,73 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-21",
-     "heure": "06:12",
-     "texte": "\"Ici, tu vis l'instant présent\" : Oleh, officier blessé au combat, raconte ses raves à Kiev",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261221-ukraine-guerre-oleh-officier-blessure-permission-raves-kiev-front"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "06:03",
-     "texte": "Guerre en Ukraine : au moins 33 Français ont été tués sur le front, d’après le décompte de «Libération»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/checknews/guerre-en-ukraine-au-moins-33-francais-ont-ete-tues-sur-le-front-dapres-le-decompte-de-liberation-20261221_5T7E6ZFPNRAYVDE5A73OKM3QY4/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "05:59",
-     "texte": "Guerre en Ukraine : À l’approche de la trêve de Noël, des familles appelées à évacuer...",
+     "heure": "18:43",
+     "texte": "Guerre en Ukraine : La Russie intensifie les transferts vers Kaliningrad et son ombre plane sur l’explosion à Belgrade",
      "origine": "titre",
      "sources": [
       {
        "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4271191-20261221-guerre-ukraine-approche-treve-noel-familles-appelees-evacuer?at_medium=display&at_campaign=149"
+       "url": "https://www.20minutes.fr/monde/ukraine/4271509-20261221-guerre-ukraine-russie-intensifie-transferts-vers-kaliningrad-ombre-plane-explosion-belgrade?at_medium=display&at_campaign=149"
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "heure": "05:35",
-     "texte": "EN DIRECT, guerre en Ukraine : en Crimée, la circulation toujours suspendue sur le pont de Kertch, visé par des bombardements ukrainiens",
+     "heure": "17:00",
+     "texte": "En vidéo : une nuit dans le métro ukrainien lors d’une alerte aérienne",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/21/en-direct-guerre-en-ukraine-en-crimee-la-circulation-toujours-suspendue-sur-le-pont-de-kertch-vise-par-des-bombardements-ukrainiens_6823647_3210.html"
+       "url": "https://www.lemonde.fr/videos/video/2026/12/21/en-video-une-nuit-dans-le-metro-ukrainien-lors-d-une-alerte-aerienne_6824113_1669088.html"
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "heure": "05:21",
-     "texte": "En mer Noire, dans la Baltique et jusqu’en Méditerranée : comment l’Ukraine humilie la prestigieuse marine russe",
+     "heure": "16:15",
+     "texte": "EN DIRECT, guerre en Ukraine : la Russie souhaite couper en deux Zaporijia, selon l’administration militaire régionale",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/21/en-direct-guerre-en-ukraine-la-russie-souhaite-couper-en-deux-zaporijia-selon-l-administration-militaire-regionale_6823647_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "13:45",
+     "texte": "Noël à l’Opéra de Kyiv : «J’ai envie de me plonger dans une atmosphère de beauté»",
      "origine": "titre",
      "sources": [
       {
        "nom": "Libération",
-       "url": "https://www.liberation.fr/international/europe/en-mer-noire-dans-la-baltique-et-jusquen-mediterranee-comment-lukraine-humilie-la-prestigieuse-marine-russe-20261221_QWLTLT6KOFG6LAUTJZLSCQXKGE/"
+       "url": "https://www.liberation.fr/international/europe/noel-a-lopera-de-kyiv-jai-envie-de-me-plonger-dans-une-atmosphere-de-beaute-20261221_OW7SGLLO2BA27NE3T6L3NLDS74/"
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "heure": "05:00",
-     "texte": "Mykhaïlo Fedorov, ex-ministre de la défense ukrainien : « Nous vivons la dernière guerre faite par des humains »",
+     "heure": "13:27",
+     "texte": "Guerre en Ukraine : des Polonais soupçonnés de sabotages ; réouverture du pont de Crimée",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/21/mykhailo-fedorov-ex-ministre-de-la-defense-ukrainien-nous-vivons-la-derniere-guerre-faite-par-des-humains_6823980_3210.html"
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1762-point-conflit-ukrainien-poutine-aujourdhui-20261221"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "11:01",
+     "texte": "Guerre en Ukraine : comment Kiev s’organise pour séduire l’Afrique face à l’influence russe",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/guerre-en-ukraine-comment-kiev-s-organise-pour-seduire-lafrique-face-a-linfluence-russe-20261221"
       }
      ]
     }
@@ -229,6 +229,54 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-21",
+     "heure": "18:10",
+     "texte": "Pénuries d'énergie en Iran: un troisième jour férié annoncé, la vie quotidienne des habitants perturbée",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261221-p%C3%A9nuries-d-%C3%A9nergie-en-iran-un-troisi%C3%A8me-jour-f%C3%A9ri%C3%A9-annonc%C3%A9-la-vie-quotidienne-des-habitants-perturb%C3%A9e"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "17:02",
+     "texte": "VIDEO L’histoire d’Arefeh Azimi, une Iranienne de 13 ans qui a fait irruption sur un terrain de football",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/video/2026/12/21/iran-l-histoire-d-arefeh-azimi-une-adolescente-de-13-ans-qui-a-fait-irruption-sur-un-terrain-de-football_6824114_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "14:59",
+     "texte": "Guerre au Moyen-Orient : Emmanuel Macron au Liban ; Eisenkot va parler de l’Iran avec Trump",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-296-moyen-orient-bilan-resume-aujourdhui-20261221"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "14:45",
+     "texte": "Benyamin Nétanyahou assure que Gadi Eisenkot a annulé une frappe contre l’Iran, lui dément",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/21/benyamin-netanyahou-assure-que-gadi-eisenkot-a-annule-une-frappe-contre-l-iran-lui-dement_6824092_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
      "heure": "07:01",
      "texte": "Une adolescente iranienne entre sans voile sur un terrain de foot en plein match",
      "origine": "titre",
@@ -248,54 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/4271344-20261221-iran-adolescente-incruste-terrain-voile-enlacer-joueur-stade-acclame?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "06:37",
-     "texte": "Le blocus imposé par les Américains en Iran semble porter ses fruits",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/le-blocus-impose-par-les-americains-en-iran-semble-porter-ses-fruits_8314686.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "05:22",
-     "texte": "Deux navires signalent un incendie à bord dans le détroit d'Ormuz, après des tirs de projectile",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/iran/crise-dans-le-detroit-d-ormuz/deux-navires-signalent-un-incendie-a-bord-dans-le-detroit-d-ormuz-apres-des-tirs-de-projectile_8338092.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "05:03",
-     "texte": "Guerre au Moyen-Orient : navires touchés dans le détroit d’Ormuz, un mort lors du rassemblement du Hezbollah au Liban… Les dernières infos",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-navires-touches-dans-le-detroit-dormuz-un-mort-lors-du-rassemblement-du-hezbollah-au-liban-les-dernieres-infos-8a2b5c90-fc36-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "20:18",
-     "texte": "\"Il faut beaucoup de courage pour faire ce qu'elle a fait\" : en Iran, la vidéo d'une adolescente sans voile dans un stade de football devient virale",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/iran/en-iran-le-courage-d-une-jeune-fille-dans-un-stade-de-football-bouleverse-le-pays_8337876.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -366,73 +366,73 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-21",
-     "heure": "08:59",
-     "texte": "Territoires palestiniens: Jean-Noël Barrot entre brièvement à Gaza, une première depuis le début de la guerre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261221-territoires-palestiniens-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-%C3%A0-gaza-une-premi%C3%A8re-depuis-le-d%C3%A9but-de-la-guerre"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "08:59",
-     "texte": "Guerre au Moyen-Orient : Barrot entre « symboliquement » à Gaza ; Macron en déplacement au Liban",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-296-moyen-orient-bilan-resume-aujourdhui-20261221"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "08:55",
-     "texte": "Gaza : Jean-Noël Barrot entre « symboliquement » dans l’enclave, une première pour un ministre des affaires étrangères depuis le début de la guerre",
+     "heure": "18:50",
+     "texte": "Jean-Noël Barrot effectue une entrée courte mais symbolique dans la bande de Gaza",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/21/gaza-jean-noel-barrot-entre-symboliquement-dans-l-enclave-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_6824054_6325529.html"
+       "url": "https://www.lemonde.fr/international/article/2026/12/21/jean-noel-barrot-effectue-une-entree-courte-mais-symbolique-dans-la-bande-de-gaza_6824127_3210.html"
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "heure": "08:43",
-     "texte": "🔴En direct : Jean-Noël Barrot entre brièvement dans Gaza pour y acheminer de l'aide humanitaire",
+     "heure": "17:36",
+     "texte": "Jean-Noël Barrot «symboliquement» à Gaza pour y acheminer de l’aide humanitaire",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/jean-noel-barrot-entre-symboliquement-dans-la-bande-de-gaza-20261221_LXZLNHVU5JC4RIXEMXCVYGUKLA/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "15:41",
+     "texte": "Barrot dit être entré brièvement à Gaza alors que les frappes israéliennes se poursuivent",
      "origine": "titre",
      "sources": [
       {
        "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261221-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-dans-gaza-pour-acheminer-aide-humanitaire"
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-barrot-dit-%C3%AAtre-entr%C3%A9-bri%C3%A8vement-%C3%A0-gaza-alors-que-les-frappes-isra%C3%A9liennes-se-poursuivent"
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "heure": "08:23",
-     "texte": "Israël : Jean-Noël Barrot entre brièvement à Gaza, une première pour un ministre des Affaires étrangères",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/israel/4271353-20261221-israel-jean-noel-barrot-entre-brievement-gaza-premiere-ministre-affaires-etrangeres?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "08:19",
-     "texte": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
+     "heure": "15:13",
+     "texte": "Le chef de mission de Médecins sans frontières pour la Palestine \"espère\" que la visite de Jean-Noël Barrot à Gaza \"va dépasser le stade du symbole\"",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/le-chef-de-mission-de-medecins-sans-frontieres-pour-la-palestine-espere-que-la-visite-de-jean-noel-barrot-a-gaza-va-depasser-le-stade-du-symbole_8338766.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "14:37",
+     "texte": "Gaza : De nouvelles frappes israéliennes font huit morts",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4271446-20261221-gaza-nouvelles-frappes-israeliennes-font-huit-morts?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "14:32",
+     "texte": "Au moins huit morts et 20 blessés dans des frappes israéliennes sur la bande de Gaza, selon les secours",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/au-moins-huit-morts-et-vingt-blesses-dans-des-frappes-israeliennes-sur-la-bande-de-gaza-selon-les-secours_8338691.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -507,73 +507,73 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-21",
-     "heure": "08:59",
-     "texte": "Guerre au Moyen-Orient : Barrot entre « symboliquement » à Gaza ; Macron en déplacement au Liban",
+     "heure": "18:50",
+     "texte": "Commémorations, expression de la reconnaissance de la France : Emmanuel Macron en visite au Liban avant le départ des Casques bleus",
      "origine": "titre",
      "sources": [
       {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-296-moyen-orient-bilan-resume-aujourdhui-20261221"
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/commemorations-expression-de-la-reconnaissance-de-la-france-emmanuel-macron-en-visite-au-liban-avant-le-depart-des-casques-bleus-20261221"
       }
      ]
     },
     {
      "date": "2026-12-21",
-     "heure": "08:45",
-     "texte": "À la Une: la démonstration de force du Hezbollah à Beyrouth, au Liban",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261221-%C3%A0-la-une-la-d%C3%A9monstration-de-force-du-hezbollah-%C3%A0-beyrouth-au-liban"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "07:44",
-     "texte": "REPORTAGE. \"Tout ce qui est autour de nous a été détruit\" : au Sud Liban, au cœur d'une zone dévastée, avec les soldats français de la Finul",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/reportage-tout-ce-qui-est-autour-de-nous-a-ete-detruit-au-sud-liban-au-c-ur-d-une-zone-devastee-avec-les-soldats-francais-de-la-finul_8338221.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "07:41",
-     "texte": "Liban: le Hezbollah défie le gouvernement dans la rue et refuse de céder sur son désarmement",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261221-liban-le-hezbollah-d%C3%A9fie-le-gouvernement-dans-la-rue-et-refuse-de-c%C3%A9der-sur-son-d%C3%A9sarmement"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "07:15",
-     "texte": "Liban : la Finul prépare son départ",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/liban-la-finul-prepare-son-depart_8338245.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "06:20",
-     "texte": "Liban : Emmanuel Macron attendu ce lundi auprès des troupes françaises de la Finul, avant leur retrait en 2027",
+     "heure": "18:46",
+     "texte": "Aux côtés des soldats français au Liban, Emmanuel Macron appelle au déploiement d’une « nouvelle mission multinationale » après la Finul",
      "origine": "titre",
      "sources": [
       {
        "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/liban/liban-emmanuel-macron-attendu-lundi-aupres-des-troupes-francaises-de-la-finul-avant-leur-retrait-en-2027-f2e96742-fc9d-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "url": "https://www.ouest-france.fr/politique/emmanuel-macron/aux-cotes-des-soldats-francais-au-liban-emmanuel-macron-appelle-au-deploiement-dune-nouvelle-mission-multinationale-apres-la-finul-9b468796-fd64-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "18:44",
+     "texte": "Au Liban, Emmanuel Macron appelle au déploiement d'une «nouvelle mission multinationale» après la Finul",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261221-au-liban-emmanuel-macron-appelle-au-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "18:41",
+     "texte": "Emmanuel Macron appelle au déploiement d’une « nouvelle mission multinationale » au Liban",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-au-liban-20261221"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "18:33",
+     "texte": "DIRECT. Emmanuel Macron appelle \"au retrait de l'armée israélienne du territoire libanais\", lors d'un discours devant les Casques bleus français déployés au Liban",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "17:46",
+     "texte": "Liban : Emmanuel Macron va fêter Noël avec des soldats de la Finul",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-liban-emmanuel-macron-va-f%C3%AAter-no%C3%ABl-avec-des-soldats-de-la-finul"
       }
      ]
     }
@@ -642,6 +642,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-21",
+     "heure": "11:17",
+     "texte": "Une frappe des houthis contre le port de Jazan, en Arabie saoudite, a fait un mort",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/proche-orient/tensions-entre-l-arabie-saoudite-et-l-iran/l-arabie-saoudite-annonce-un-mort-dans-une-frappe-contre-le-port-de-jazan_8338490.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
      "date": "2026-12-20",
      "heure": "18:47",
      "texte": "Un site gazier de Djeddah visé par une attaque des houthis, annonce la coalition dirigée par l'Arabie saoudite",
@@ -698,18 +710,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/moyen-orient/20261218-y%C3%A9men-l-onu-redoute-une-catastrophe-humanitaire-dans-la-ville-assi%C3%A9g%C3%A9e-de-ta%C3%ABz"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "12:00",
-     "texte": "Yémen : un million de civils pris au piège dans Taëz assiégée",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160030"
       }
      ]
     }
@@ -796,6 +796,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-21",
+     "heure": "12:00",
+     "texte": "EN DIRECT | Conseil de sécurité : au Soudan, la guerre gagne du terrain, entre frappes de drones et déplacements de population",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160047"
+      }
+     ]
+    },
+    {
      "date": "2026-12-20",
      "heure": "19:08",
      "texte": "Soudan: des frappes de drones font plusieurs morts dans un camp de déplacés du Darfour",
@@ -852,18 +864,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261216-soudan-les-pays-du-g7-s-inqui%C3%A8tent-de-la-pr%C3%A9sence-de-troupes-%C3%A0-la-fronti%C3%A8re-%C3%A9thiopienne"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "15:51",
-     "texte": "Soudan : des frappes de drones de paramilitaires à la frontière avec l’Ethiopie ; les pays du G7 et l’UE appellent à la « désescalade »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/16/soudan-des-frappes-de-drones-de-paramilitaires-a-la-frontiere-avec-l-ethiopie-les-pays-du-g7-et-l-ue-appellent-a-la-desescalade_6822230_3212.html"
       }
      ]
     }
@@ -1054,6 +1054,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-21",
+     "heure": "14:41",
+     "texte": "RDC: Kinshasa débute sa médiation pour le retour d'exilés politiques et politico-militaires tchadiens",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261221-rdc-kinshasa-d%C3%A9bute-sa-m%C3%A9diation-pour-le-retour-d-exil%C3%A9s-politiques-et-politico-militaires-tchadiens"
+      }
+     ]
+    },
+    {
      "date": "2026-12-20",
      "heure": "21:43",
      "texte": "RDC: intenses combats à Sange, au nord d'Uvira, entre l'armée et les rebelles du FRN",
@@ -1078,6 +1090,18 @@ window.VIGIE_DATA={
      ]
     },
     {
+     "date": "2026-12-20",
+     "heure": "12:00",
+     "texte": "Ebola en RDC : aux côtés des soignants, le chef de l'OMS plaide pour la paix",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160046"
+      }
+     ]
+    },
+    {
      "date": "2026-12-19",
      "heure": "19:34",
      "texte": "RDC: le FMI débloque 755 millions de dollars pour soutenir l'économie et la lutte contre Ebola",
@@ -1098,30 +1122,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/ebola-en-rd-congo-les-chercheurs-s-activent-pour-retracer-lorigine-de-lepidemie-20261219"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "09:00",
-     "texte": "Ebola : le photographe Philémon Barbier raconte l’épicentre de l’épidémie en République démocratique du Congo",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/videos/video/2026/12/19/ebola-le-photographe-philemon-barbier-raconte-l-epicentre-de-l-epidemie-en-republique-democratique-du-congo_6823400_1669088.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "17:00",
-     "texte": "En RDC, TV5Monde suspendue pour sa couverture de l’enquête belge visant des proches de Félix Tshisekedi",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/18/en-rdc-tv5monde-suspendue-pour-sa-couverture-de-l-enquete-belge-visant-des-proches-de-felix-tshisekedi_6822867_3212.html"
       }
      ]
     }
@@ -1198,6 +1198,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-21",
+     "heure": "17:50",
+     "texte": "Mali : 22 associations et ONG locales interdites par les autorités",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-mali-22-associations-et-ong-locales-interdites-par-les-autorit%C3%A9s"
+      }
+     ]
+    },
+    {
      "date": "2026-12-20",
      "heure": "22:22",
      "texte": "La junte malienne interdit les ONG critiques des autorités",
@@ -1254,18 +1266,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/c-est-un-pari-mais-pas-plus-risque-que-celui-de-l-isolement-pourquoi-l-europe-veut-renouer-avec-les-etats-du-sahel-20261218"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "16:52",
-     "texte": "Niger : chassés de leur pays, des nomades arabes trouvent un accueil incertain au Nigeria",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-niger-chass%C3%A9s-de-leur-pays-des-nomades-arabes-trouvent-un-accueil-incertain-au-nigeria"
       }
      ]
     }
@@ -2062,6 +2062,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-21",
+     "heure": "17:34",
+     "texte": "Égypte, Japon, Espagne : quelles sont les destinations préférées des voyageurs français ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/tourisme/egypte-japon-espagne-quelles-sont-les-destinations-preferees-des-voyageurs-francais-1067381e-fd37-11f1-9174-017bc1fb2c8f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-18",
      "heure": "14:30",
      "texte": "Le Japon dévoile une refonte de sa politique sécuritaire, qu’il présente comme « défensive »",
@@ -2561,6 +2573,54 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-21",
+     "heure": "16:30",
+     "texte": "En Libye, Saddam Haftar va succéder à son père, le maréchal Khalifa Haftar, à la tête de l’armée",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/21/en-libye-saddam-haftar-va-succeder-a-son-pere-a-la-tete-de-l-armee_6824106_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "15:19",
+     "texte": "En Libye, Saddam Haftar va succéder à son père à la tête de l'armée",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261221-en-libye-saddam-haftar-va-succ%C3%A9der-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "14:51",
+     "texte": "« Un successeur désigné » : en Libye, Saddam Haftar va remplacer son père à la tête de l’armée",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/un-successeur-designe-en-libye-saddam-haftar-va-remplacer-son-pere-a-la-tete-de-l-armee-20261221"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "14:35",
+     "texte": "En Libye, le fils du maréchal Haftar choisi pour reprendre les rênes de l'Armée nationale libyenne",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/afrique/20261221-libye-fils-mar%C3%A9chal-haftar-choisi-reprendre-r%C3%AAnes-arm%C3%A9e-nationale-libyenne-saddam"
+      }
+     ]
+    },
+    {
      "date": "2026-12-18",
      "heure": "15:29",
      "texte": "Huit femmes et sept enfants meurent dans un naufrage à Lampedusa après être partis de Libye",
@@ -2581,54 +2641,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/la-libye-divisee-une-arene-favorable-pour-l-ukraine-et-la-russie-20261216"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "12:00",
-     "texte": "En Libye, cinq ans de blocage électoral et une économie qui se dégrade",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160020"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "19:50",
-     "texte": "En Libye et au Sahel, le chef de la diplomatie iranienne cherche à renforcer ses alliances",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/14/en-libye-et-au-sahel-le-chef-de-la-diplomatie-iranienne-cherche-a-renforcer-ses-alliances_6821628_3212.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "05:30",
-     "texte": "La Crète démunie face à la hausse des arrivées de migrants de Libye : « Nous ne voulons pas d’une structure permanente qui pourrait créer un appel d’air »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/11/la-crete-demunie-face-a-la-hausse-des-arrivees-de-migrants-de-libye-nous-ne-voulons-pas-d-une-structure-permanente-qui-pourrait-creer-un-appel-d-air_6820659_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "19:55",
-     "texte": "Les déboires de la Turquie en Libye",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/les-deboires-de-la-turquie-en-libye-20261209"
       }
      ]
     }
@@ -2687,6 +2699,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-21",
+     "heure": "15:30",
+     "texte": "Syrie : sur la côte, le sentiment d’abandon de la population alaouite après le départ des soldats russes, alliés de l’ancien régime de Damas",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/21/sur-la-cote-syrienne-alaouite-un-sentiment-d-abandon-apres-le-depart-des-soldats-russes-allies-de-l-ancien-regime-de-damas_6824094_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-20",
      "heure": "22:38",
      "texte": "En Syrie, la livre syrienne imposée à la place des dollars dans les commerces",
@@ -2743,18 +2767,6 @@ window.VIGIE_DATA={
       {
        "nom": "Libération",
        "url": "https://www.liberation.fr/international/moyen-orient/syrie-deux-soldats-de-lonu-tues-dans-une-frappe-israelienne-larmee-plaide-laccident-20261216_VWO2E3SDJZDZBOPRE4WKYWWO2Q/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "06:42",
-     "texte": "Mort de quatre Casques bleus en Syrie : Israël exprime ses « regrets »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-292-moyen-orient-bilan-resume-aujourdhui-20261217"
       }
      ]
     }
@@ -2824,6 +2836,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-21",
+     "heure": "18:30",
+     "texte": "Cuba : La présidente du Mexique appelle les Etats-Unis à ne pas intervenir militairement",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/etats-unis/4271523-20261221-cuba-presidente-mexique-appelle-etats-unis-intervenir-militairement?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
      "date": "2026-12-20",
      "heure": "18:31",
      "texte": "Cuba riposte aux menaces de Trump en promettant «l’enfer sur terre» à tout agresseur",
@@ -2880,18 +2904,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-cuba-s-appr%C3%AAte-%C3%A0-subir-une-chute-drastique-de-son-pib-en-raison-des-sanctions-am%C3%A9ricaines"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "21:35",
-     "texte": "\"Il faut qu'on résiste, c'est tout\" : Cuba, un pays asphyxié par la crise",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/il-faut-qu-on-resiste-c-est-tout-cuba-un-pays-asphyxie-par-la-crise_8336844.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
