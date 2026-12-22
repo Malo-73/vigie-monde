@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere": "2026-12-22T01:32:53+00:00",
-  "verification": "2026-12-22T01:32:53+00:00",
+  "genere": "2026-12-22T09:03:30+00:00",
+  "verification": "2026-12-22T09:03:30+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -87,6 +87,54 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-22",
+     "heure": "08:41",
+     "texte": "EN DIRECT, guerre en Ukraine : la Russie a lancé plus de 750 frappes sur la région de Zaporijia lundi, selon les autorités ukrainiennes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-a-lance-plus-de-750-frappes-sur-la-region-de-zaporijia-lundi-selon-les-autorites-ukrainiennes_6823647_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "07:29",
+     "texte": "Guerre en Ukraine : un Noël sous la menace des bombes à Zaporijjia",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/guerre-en-ukraine-un-noel-sous-la-menace-des-bombes-a-zaporijjia_8339663.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "06:19",
+     "texte": "\"On plaisante sur le fait de mourir en dansant\" : à Kiev, la techno aide Daryna à vivre avec la guerre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261222-ukraine-guerre-russie-techno-kiev-mourir-dansant-daryna-rave"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "06:03",
+     "texte": "EN DIRECT Guerre en Ukraine : Zaporijjia sous les bombes, la Russie soupçonnée après les explosions en Serbie…",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4271552-20261222-direct-guerre-ukraine-zaporijjia-sous-bombes-russie-soupconnee-apres-explosions-serbie?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
      "date": "2026-12-21",
      "heure": "23:28",
      "texte": "EN DIRECT, guerre en Ukraine : la Russie prépare de nouvelles frappes de missiles contre le territoire ukrainien, selon Volodymyr Zelensky",
@@ -107,54 +155,6 @@
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/ukraine-russie-jour-1762-point-conflit-ukrainien-poutine-aujourdhui-20261221"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "18:43",
-     "texte": "Guerre en Ukraine : La Russie intensifie les transferts vers Kaliningrad et son ombre plane sur l’explosion à Belgrade",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4271509-20261221-guerre-ukraine-russie-intensifie-transferts-vers-kaliningrad-ombre-plane-explosion-belgrade?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "17:00",
-     "texte": "En vidéo : une nuit dans le métro ukrainien lors d’une alerte aérienne",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/videos/video/2026/12/21/en-video-une-nuit-dans-le-metro-ukrainien-lors-d-une-alerte-aerienne_6824113_1669088.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "16:15",
-     "texte": "EN DIRECT, guerre en Ukraine : la Russie souhaite couper en deux Zaporijia, selon l’administration militaire régionale",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/21/en-direct-guerre-en-ukraine-la-russie-souhaite-couper-en-deux-zaporijia-selon-l-administration-militaire-regionale_6823647_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "13:45",
-     "texte": "Noël à l’Opéra de Kyiv : «J’ai envie de me plonger dans une atmosphère de beauté»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/europe/noel-a-lopera-de-kyiv-jai-envie-de-me-plonger-dans-une-atmosphere-de-beaute-20261221_OW7SGLLO2BA27NE3T6L3NLDS74/"
       }
      ]
     }
@@ -228,6 +228,54 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-22",
+     "heure": "08:19",
+     "texte": "Chute des recettes pétrolières, pénuries de gaz : l'impasse budgétaire de l'Iran",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261222-chute-des-recettes-p%C3%A9troli%C3%A8res-p%C3%A9nuries-de-gaz-l-impasse-budg%C3%A9taire-de-l-iran"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "07:08",
+     "texte": "Première rencontre entre Donald Trump et le nouveau Premier ministre israélien Gadi Eisenkot ce mardi, l’Iran au cœur des discussions",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/etats-unis/donald-trump/premiere-rencontre-entre-donald-trump-et-le-nouveau-premier-ministre-israelien-gadi-eisenkot-ce-mardi-liran-au-cur-des-discussions-86b23526-fdcf-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "05:25",
+     "texte": "Le nouveau Premier ministre israélien Gadi Eisenkot va rencontrer Donald Trump aux Etats-Unis, l'Iran \"principal sujet à l'ordre du jour\"",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-aux-etats-unis-l-iran-principal-sujet-a-l-ordre-du-jour_8339531.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "03:37",
+     "texte": "Guerre au Moyen-Orient : l’Iran revendique une attaque au Koweït, quatre morts dans une frappe en Irak… Les dernières infos",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-liran-revendique-une-attaque-au-koweit-quatre-morts-dans-une-frappe-en-irak-les-dernieres-infos-e82b58fe-fdb7-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-21",
      "heure": "21:15",
      "texte": "Irak: un chef des Kataëb Hezbollah et trois Iraniens tués dans une frappe dans le sud du pays",
@@ -248,54 +296,6 @@
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/proche-orient/irak/en-irak-un-chef-des-kataeb-hezbollah-et-trois-iraniens-tues-dans-une-frappe_8339120.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "18:10",
-     "texte": "Pénuries d'énergie en Iran: un troisième jour férié annoncé, la vie quotidienne des habitants perturbée",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261221-p%C3%A9nuries-d-%C3%A9nergie-en-iran-un-troisi%C3%A8me-jour-f%C3%A9ri%C3%A9-annonc%C3%A9-la-vie-quotidienne-des-habitants-perturb%C3%A9e"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "17:02",
-     "texte": "VIDEO L’histoire d’Arefeh Azimi, une Iranienne de 13 ans qui a fait irruption sur un terrain de football",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/video/2026/12/21/iran-l-histoire-d-arefeh-azimi-une-adolescente-de-13-ans-qui-a-fait-irruption-sur-un-terrain-de-football_6824114_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "14:59",
-     "texte": "Guerre au Moyen-Orient : Emmanuel Macron au Liban ; Eisenkot va parler de l’Iran avec Trump",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-296-moyen-orient-bilan-resume-aujourdhui-20261221"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "14:45",
-     "texte": "Benyamin Nétanyahou assure que Gadi Eisenkot a annulé une frappe contre l’Iran, lui dément",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/21/benyamin-netanyahou-assure-que-gadi-eisenkot-a-annule-une-frappe-contre-l-iran-lui-dement_6824092_3210.html"
       }
      ]
     }
@@ -506,74 +506,74 @@
    ],
    "depeches": [
     {
-     "date": "2026-12-21",
-     "heure": "23:00",
-     "texte": "Dans le sud du Liban, la Finul s'apprête à se retirer malgré la poursuite des bombardements israéliens",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261221-dans-le-sud-du-liban-la-finul-s-appr%C3%AAte-%C3%A0-se-retirer-malgr%C3%A9-la-poursuite-des-bombardements-isra%C3%A9liens"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "21:15",
-     "texte": "Irak: un chef des Kataëb Hezbollah et trois Iraniens tués dans une frappe dans le sud du pays",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261221-irak-un-chef-des-kata%C3%ABb-hezbollah-et-trois-iraniens-tu%C3%A9s-dans-une-frappe-dans-le-sud-du-pays"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "20:49",
-     "texte": "En Irak, un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe",
+     "date": "2026-12-22",
+     "heure": "08:34",
+     "texte": "DIRECT. Emmanuel Macron au Liban : le chef de l'Etat attendu à Beyrouth pour soutenir le président Joseph Aoun, au deuxième jour de sa visite",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/irak/en-irak-un-chef-des-kataeb-hezbollah-et-trois-iraniens-tues-dans-une-frappe_8339120.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-21",
-     "heure": "20:41",
-     "texte": "Au Liban, les Casques bleus français préparent leur retrait",
+     "date": "2026-12-22",
+     "heure": "08:28",
+     "texte": "Commémorations, expression de la reconnaissance de la France : Emmanuel Macron en visite au Liban avant le départ des Casques bleus",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/commemorations-expression-de-la-reconnaissance-de-la-france-emmanuel-macron-en-visite-au-liban-avant-le-depart-des-casques-bleus-20261221"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "08:00",
+     "texte": "VIDEO Liban : le dernier Noël des troupes d’Emmanuel Macron avec les soldats de la Finul",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/video/2026/12/22/liban-le-dernier-noel-des-troupes-d-emmanuel-macron-avec-les-soldats-de-la-finul_6824477_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "07:52",
+     "texte": "Liban : Emmanuel Macron attendu à Beyrouth pour apporter son soutien au président libanais, qui subit la pression du Hezbollah",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/politique/article/2026/12/22/liban-emmanuel-macron-attendu-a-beyrouth-pour-apporter-son-soutien-au-president-libanais-qui-subit-la-pression-du-hezbollah_6824474_823448.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "07:49",
+     "texte": "Guerre au Moyen-Orient : Macron rencontre les autorités Libanaises ; Trump reçoit Eisenkot",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-297-moyen-orient-bilan-resume-aujourdhui-20261222"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "06:55",
+     "texte": "Depuis le Liban, Emmanuel Macron lance un appel à Israël",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/au-liban-les-casques-bleus-francais-preparent-leur-retrait_8339105.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "20:18",
-     "texte": "Au Liban, Emmanuel Macron appelle au déploiement d'une \"nouvelle mission multinationale\" après la Finul",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/politique/emmanuel-macron/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_8339099.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "19:55",
-     "texte": "Macron plaide pour « une nouvelle mission multinationale » après le départ des Casques bleus du Liban",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4271533-20261221-macron-plaide-nouvelle-mission-multinationale-apres-depart-casques-bleus-liban?at_medium=display&at_campaign=149"
+       "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/depuis-le-liban-emmanuel-macron-lance-un-appel-a-israel_8339657.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -1198,6 +1198,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-22",
+     "heure": "05:00",
+     "texte": "«Les policiers ont confisqué nos cartes d’identité et nous ont ordonné de partir» : les Arabes Mahamid chassés du Niger",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/afrique/les-policiers-ont-confisque-nos-cartes-didentite-et-nous-ont-ordonne-de-partir-les-arabes-mahamid-chasses-du-niger-20261222_OTB6YCAGWBAXHGLDUL6ZLOOEFM/"
+      }
+     ]
+    },
+    {
      "date": "2026-12-21",
      "heure": "17:50",
      "texte": "Mali : 22 associations et ONG locales interdites par les autorités",
@@ -1254,18 +1266,6 @@
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/mali-l-armee-soupconnee-davoir-tue-dix-civils-dont-des-enfants-20261220"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "20:30",
-     "texte": "«C’est un pari, mais pas plus risqué que celui de l’isolement» : pourquoi l’Europe veut renouer avec les États du Sahel",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/c-est-un-pari-mais-pas-plus-risque-que-celui-de-l-isolement-pourquoi-l-europe-veut-renouer-avec-les-etats-du-sahel-20261218"
       }
      ]
     }
@@ -2305,6 +2305,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-22",
+     "heure": "00:39",
+     "texte": "Kim Jong-un promet de renforcer les forces nucléaires de la Corée du Nord",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/asie-pacifique/20261222-kim-jong-un-promet-de-renforcer-les-forces-nucl%C3%A9aires-de-la-cor%C3%A9e-du-nord"
+      }
+     ]
+    },
+    {
      "date": "2026-12-21",
      "heure": "23:39",
      "texte": "Corée du Nord : Kim Jong-un annonce de nouvelles mesures de dissuasion nucléaire",
@@ -2361,18 +2373,6 @@
       {
        "nom": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/coree_du_nord/4270100-20261215-sentant-menacee-coree-nord-va-accelerer-programme-nucleaire?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "17:02",
-     "texte": "Buckingham s’était inquiété en 2019 des liens financiers de l’ex-prince Andrew avec la Corée du Nord",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/royaume-uni/4269703-20261213-buckingham-inquiete-2019-liens-financiers-ex-prince-andrew-coree-nord?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -2575,7 +2575,7 @@
     {
      "date": "2026-12-21",
      "heure": "22:04",
-     "texte": "Le fils du maréchal Haftar prend la tête de l'armée libyenne",
+     "texte": "Le fils du maréchal Haftar, nouveau chef militaire de l'est de la Libye",
      "origine": "titre",
      "sources": [
       {
@@ -2836,6 +2836,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-22",
+     "heure": "05:00",
+     "texte": "Cuba, exsangue économiquement, vit sous la menace d’une intervention militaire américaine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/22/cuba-exsangue-economiquement-vit-sous-la-menace-d-une-intervention-militaire-americaine_6824405_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-21",
      "heure": "18:30",
      "texte": "Cuba : La présidente du Mexique appelle les Etats-Unis à ne pas intervenir militairement",
@@ -2892,18 +2904,6 @@
       {
        "nom": "Ouest-France",
        "url": "https://www.ouest-france.fr/monde/cuba/face-aux-menaces-americaines-le-regime-communiste-de-cuba-promet-lenfer-sur-terre-pour-tout-envahisseur-601db758-fc73-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "07:13",
-     "texte": "Cuba s'apprête à subir une chute drastique de son PIB en raison des sanctions américaines",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-cuba-s-appr%C3%AAte-%C3%A0-subir-une-chute-drastique-de-son-pib-en-raison-des-sanctions-am%C3%A9ricaines"
       }
      ]
     }
