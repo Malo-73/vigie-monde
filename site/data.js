@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-22T09:03:30+00:00",
-  "verification": "2026-12-22T09:03:30+00:00",
+  "genere": "2026-12-22T16:54:25+00:00",
+  "verification": "2026-12-22T16:54:25+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,73 +88,73 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-22",
-     "heure": "08:41",
-     "texte": "EN DIRECT, guerre en Ukraine : la Russie a lancé plus de 750 frappes sur la région de Zaporijia lundi, selon les autorités ukrainiennes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-a-lance-plus-de-750-frappes-sur-la-region-de-zaporijia-lundi-selon-les-autorites-ukrainiennes_6823647_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "07:29",
-     "texte": "Guerre en Ukraine : un Noël sous la menace des bombes à Zaporijjia",
+     "heure": "16:12",
+     "texte": "Volodymyr Zelensky annonce avoir frappé une cible militaire russe à l'aide d'un missile balistique ukrainien",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/guerre-en-ukraine-un-noel-sous-la-menace-des-bombes-a-zaporijjia_8339663.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-annonce-avoir-cible-une-base-militaire-russe-a-l-aide-d-un-missile-balistique_8340071.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
      "date": "2026-12-22",
-     "heure": "06:19",
-     "texte": "\"On plaisante sur le fait de mourir en dansant\" : à Kiev, la techno aide Daryna à vivre avec la guerre",
+     "heure": "15:22",
+     "texte": "Volodymyr Zelensky affirme avoir discuté avec Donald Trump avant les trêves de fin d'année en Ukraine",
      "origine": "titre",
      "sources": [
       {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261222-ukraine-guerre-russie-techno-kiev-mourir-dansant-daryna-rave"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-avoir-discute-avec-donald-trump-avant-les-treves-de-fin-d-annee-en-ukraine_8340308.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
      "date": "2026-12-22",
-     "heure": "06:03",
-     "texte": "EN DIRECT Guerre en Ukraine : Zaporijjia sous les bombes, la Russie soupçonnée après les explosions en Serbie…",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4271552-20261222-direct-guerre-ukraine-zaporijjia-sous-bombes-russie-soupconnee-apres-explosions-serbie?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "23:28",
-     "texte": "EN DIRECT, guerre en Ukraine : la Russie prépare de nouvelles frappes de missiles contre le territoire ukrainien, selon Volodymyr Zelensky",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-prepare-de-nouvelles-frappes-de-missiles-contre-le-territoire-ukrainien-selon-volodymyr-zelensky_6823647_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "20:11",
-     "texte": "Guerre en Ukraine : Polonais soupçonnés de sabotages… Le bilan du lundi 21 décembre",
+     "heure": "14:37",
+     "texte": "Guerre en Ukraine : Zelensky discute de la trêve avec Trump ; tensions entre la Russie et l’Arménie",
      "origine": "titre",
      "sources": [
       {
        "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1762-point-conflit-ukrainien-poutine-aujourdhui-20261221"
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1763-point-conflit-ukrainien-poutine-aujourdhui-20261222"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "14:33",
+     "texte": "Après bientôt cinq ans de guerre en Ukraine, quelles leçons pour l'armée française ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-apr%C3%A8s-bient%C3%B4t-cinq-ans-de-guerre-en-ukraine-quelles-le%C3%A7ons-pour-l-arm%C3%A9e-fran%C3%A7aise"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "14:06",
+     "texte": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky s’est entretenu avec Donald Trump avant une trêve de fin d’année en Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-kiev-developpera-son-missile-balistique-fp-9-quoi-qu-il-arrive-promet-volodymyr-zelensky_6823647_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "10:57",
+     "texte": "Une collaboratrice du Figaro Magazine remporte le prix de la photo de l’année de l’Unicef pour son sujet sur les enfants en Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/une-collaboratrice-du-figaro-magazine-remporte-le-prix-de-la-photo-de-l-annee-de-l-unicef-pour-son-sujet-sur-les-enfants-en-ukraine-20261222"
       }
      ]
     }
@@ -229,6 +229,54 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-22",
+     "heure": "16:46",
+     "texte": "États-Unis : Le chef du Pentagone convoqué le 12 janvier devant le Congrès pour s’expliquer sur la guerre en Iran",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/etats-unis/4271717-20261222-etats-unis-chef-pentagone-convoque-12-janvier-devant-congres-expliquer-guerre-iran?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "16:45",
+     "texte": "« Les autorités auraient dû anticiper » : en Iran, les coupures d’énergie alimentent la colère",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/les-autorites-auraient-du-anticiper-en-iran-les-coupures-d-energie-alimentent-la-colere-20261222"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "13:33",
+     "texte": "Gaza, Iran et aide militaire : aux États-Unis, Gadi Eisenkot va tenter d’amadouer Donald Trump",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/gaza-iran-et-aide-militaire-aux-etats-unis-gadi-eisenkot-va-tenter-d-amadouer-donald-trump-20261222"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "11:22",
+     "texte": "REPORTAGE. \"Le gouvernement nous encourage à réduire notre consommation\" : l'Iran face à une importante pénurie de gaz",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/iran/reportage-le-gouvernement-nous-encourage-a-reduire-notre-consommation-l-iran-face-a-une-importante-penurie-de-gaz_8339756.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
      "heure": "08:19",
      "texte": "Chute des recettes pétrolières, pénuries de gaz : l'impasse budgétaire de l'Iran",
      "origine": "titre",
@@ -248,54 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "Ouest-France",
        "url": "https://www.ouest-france.fr/monde/etats-unis/donald-trump/premiere-rencontre-entre-donald-trump-et-le-nouveau-premier-ministre-israelien-gadi-eisenkot-ce-mardi-liran-au-cur-des-discussions-86b23526-fdcf-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "05:25",
-     "texte": "Le nouveau Premier ministre israélien Gadi Eisenkot va rencontrer Donald Trump aux Etats-Unis, l'Iran \"principal sujet à l'ordre du jour\"",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-aux-etats-unis-l-iran-principal-sujet-a-l-ordre-du-jour_8339531.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "03:37",
-     "texte": "Guerre au Moyen-Orient : l’Iran revendique une attaque au Koweït, quatre morts dans une frappe en Irak… Les dernières infos",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-liran-revendique-une-attaque-au-koweit-quatre-morts-dans-une-frappe-en-irak-les-dernieres-infos-e82b58fe-fdb7-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "21:15",
-     "texte": "Irak: un chef des Kataëb Hezbollah et trois Iraniens tués dans une frappe dans le sud du pays",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261221-irak-un-chef-des-kata%C3%ABb-hezbollah-et-trois-iraniens-tu%C3%A9s-dans-une-frappe-dans-le-sud-du-pays"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "20:49",
-     "texte": "En Irak, un chef des Kataeb Hezbollah et trois Iraniens tués dans une frappe",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/irak/en-irak-un-chef-des-kataeb-hezbollah-et-trois-iraniens-tues-dans-une-frappe_8339120.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -365,6 +365,66 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-22",
+     "heure": "16:00",
+     "texte": "Jean-Noël Barrot à Gaza : la diplomatie du selfie et une capitulation sans contrepartie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/idees-et-debats/jean-noel-barrot-a-gaza-la-diplomatie-du-selfie-et-une-capitulation-sans-contrepartie-20261222_7JBQB5IKJRAANE3VOFRJBR3D7A/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "15:04",
+     "texte": "Guerre au Moyen-Orient : nouvelles frappes sur Gaza ; Macron rencontre les autorités libanaises",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-297-moyen-orient-bilan-resume-aujourdhui-20261222"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "13:33",
+     "texte": "Gaza, Iran et aide militaire : aux États-Unis, Gadi Eisenkot va tenter d’amadouer Donald Trump",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/gaza-iran-et-aide-militaire-aux-etats-unis-gadi-eisenkot-va-tenter-d-amadouer-donald-trump-20261222"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "12:01",
+     "texte": "«Je viens d’entrer à Gaza», «levée du blocus» : les exagérations de Jean-Noël Barrot lors de sa visite au poste-frontière de Kerem Shalom",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/je-viens-d-entrer-a-gaza-levee-du-blocus-les-exagerations-de-jean-noel-barrot-lors-de-sa-visite-au-poste-frontiere-de-kerem-shalom-20261222"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "12:00",
+     "texte": "Gaza et Cisjordanie : 4,6 milliards de dollars nécessaires pour faire face à l’urgence humanitaire - ONU",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160054"
+      }
+     ]
+    },
+    {
      "date": "2026-12-21",
      "heure": "20:23",
      "texte": "Guerre au Moyen-Orient : Jean-Noël Barrot à Gaza… Ce qu’il faut retenir du lundi 21 décembre",
@@ -373,66 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-296-moyen-orient-bilan-resume-aujourdhui-20261221"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "18:50",
-     "texte": "Jean-Noël Barrot effectue une entrée courte mais symbolique dans la bande de Gaza",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/21/jean-noel-barrot-effectue-une-entree-courte-mais-symbolique-dans-la-bande-de-gaza_6824127_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "17:36",
-     "texte": "Jean-Noël Barrot «symboliquement» à Gaza pour y acheminer de l’aide humanitaire",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/jean-noel-barrot-entre-symboliquement-dans-la-bande-de-gaza-20261221_LXZLNHVU5JC4RIXEMXCVYGUKLA/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "15:41",
-     "texte": "Barrot dit être entré brièvement à Gaza alors que les frappes israéliennes se poursuivent",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-barrot-dit-%C3%AAtre-entr%C3%A9-bri%C3%A8vement-%C3%A0-gaza-alors-que-les-frappes-isra%C3%A9liennes-se-poursuivent"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "15:13",
-     "texte": "Le chef de mission de Médecins sans frontières pour la Palestine \"espère\" que la visite de Jean-Noël Barrot à Gaza \"va dépasser le stade du symbole\"",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/le-chef-de-mission-de-medecins-sans-frontieres-pour-la-palestine-espere-que-la-visite-de-jean-noel-barrot-a-gaza-va-depasser-le-stade-du-symbole_8338766.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "14:37",
-     "texte": "Gaza : De nouvelles frappes israéliennes font huit morts",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4271446-20261221-gaza-nouvelles-frappes-israeliennes-font-huit-morts?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -507,56 +507,20 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-22",
-     "heure": "08:34",
-     "texte": "DIRECT. Emmanuel Macron au Liban : le chef de l'Etat attendu à Beyrouth pour soutenir le président Joseph Aoun, au deuxième jour de sa visite",
+     "heure": "16:12",
+     "texte": "\"La France soutient la reconstruction\" du Liban assure Macron en quittant Beyrouth",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-la-france-soutient-la-reconstruction-du-liban-assure-macron-en-quittant-beyrouth"
       }
      ]
     },
     {
      "date": "2026-12-22",
-     "heure": "08:28",
-     "texte": "Commémorations, expression de la reconnaissance de la France : Emmanuel Macron en visite au Liban avant le départ des Casques bleus",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/commemorations-expression-de-la-reconnaissance-de-la-france-emmanuel-macron-en-visite-au-liban-avant-le-depart-des-casques-bleus-20261221"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "08:00",
-     "texte": "VIDEO Liban : le dernier Noël des troupes d’Emmanuel Macron avec les soldats de la Finul",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/video/2026/12/22/liban-le-dernier-noel-des-troupes-d-emmanuel-macron-avec-les-soldats-de-la-finul_6824477_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "07:52",
-     "texte": "Liban : Emmanuel Macron attendu à Beyrouth pour apporter son soutien au président libanais, qui subit la pression du Hezbollah",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/politique/article/2026/12/22/liban-emmanuel-macron-attendu-a-beyrouth-pour-apporter-son-soutien-au-president-libanais-qui-subit-la-pression-du-hezbollah_6824474_823448.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "07:49",
-     "texte": "Guerre au Moyen-Orient : Macron rencontre les autorités Libanaises ; Trump reçoit Eisenkot",
+     "heure": "15:04",
+     "texte": "Guerre au Moyen-Orient : nouvelles frappes sur Gaza ; Macron rencontre les autorités libanaises",
      "origine": "titre",
      "sources": [
       {
@@ -567,13 +531,49 @@ window.VIGIE_DATA={
     },
     {
      "date": "2026-12-22",
-     "heure": "06:55",
-     "texte": "Depuis le Liban, Emmanuel Macron lance un appel à Israël",
+     "heure": "14:59",
+     "texte": "Explosion au port de Beyrouth : l’ex-président Michel Aoun accuse la justice libanaise d’avoir « bradé le sang des victimes »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/22/explosion-au-port-de-beyrouth-l-ex-president-michel-aoun-accuse-la-justice-libanaise-de-brader-le-sang-des-victimes_6824518_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "14:55",
+     "texte": "Plusieurs hauts responsables libanais, dont un ancien Premier ministre, visés par des mandats d'arrêt après l'explosion au port de Beyrouth",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/depuis-le-liban-emmanuel-macron-lance-un-appel-a-israel_8339657.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/explosions-a-beyrouth/plusieurs-hauts-responsables-libanais-dont-un-ancien-premier-ministre-vises-par-des-mandats-d-arret-apres-l-explosion-au-port-de-beyrouth_8339681.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "14:43",
+     "texte": "Liban : Emmanuel Macron s'entretient avec le président Joseph Aoun",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-liban-emmanuel-macron-s-entretient-avec-le-pr%C3%A9sident-joseph-aoun"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "13:46",
+     "texte": "Au Liban, le drôle de panachage d'Emmanuel Macron, arborant en même temps costume de ville et veste de treillis militaire",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/au-liban-le-drole-de-panachage-d-emmanuel-macron-arborant-en-meme-temps-costume-de-ville-et-veste-de-treillis-militaire-20261222"
       }
      ]
     }
@@ -642,6 +642,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-22",
+     "heure": "14:10",
+     "texte": "Au Yémen, une frappe saoudienne près de Sanaa fait au moins 17 morts et 30 blessés",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/proche-orient/yemen/au-yemen-une-frappe-saoudienne-pres-de-sanaa-fait-au-moins-17-morts-et-30-blesses_8340122.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "12:05",
+     "texte": "Au Yémen, au moins 17 morts dans une frappe attribuée à l’Arabie saoudite par les houthistes, qui annoncent une riposte",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/22/au-yemen-13-civils-tues-dans-une-frappe-attribuee-a-l-arabie-saoudite-par-les-houthistes_6824504_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-21",
      "heure": "11:17",
      "texte": "Une frappe des houthis contre le port de Jazan, en Arabie saoudite, a fait un mort",
@@ -686,30 +710,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/moyen-orient/20261220-arabie-saoudite-les-houthis-ciblent-un-site-gazier-du-port-de-jeddah-au-bord-de-la-mer-rouge"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "15:59",
-     "texte": "Yémen : les Houthis asphyxient Taëz… et utilisent des influenceurs pour le nier",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/les-observateurs/20261218-yemen-houthis-asphyxient-ta%C3%ABz-blocus-humanitaire-influenceurs"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "06:25",
-     "texte": "Yémen: l'ONU redoute une «catastrophe humanitaire» dans la ville assiégée de Taëz",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261218-y%C3%A9men-l-onu-redoute-une-catastrophe-humanitaire-dans-la-ville-assi%C3%A9g%C3%A9e-de-ta%C3%ABz"
       }
      ]
     }
@@ -796,6 +796,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-22",
+     "heure": "11:00",
+     "texte": "« Une fois qu’ils avaient tout pris, ils ont fouetté les gens et leur ont tiré dessus » : Souk Libya, ancien bastion des FSR et miroir d’un Soudan fragmenté",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/une-fois-qu-ils-avaient-tout-pris-ils-ont-fouette-les-gens-et-leur-ont-tire-dessus-souk-libya-ancien-bastion-des-fsr-et-miroir-d-un-soudan-fragmente-20261222"
+      }
+     ]
+    },
+    {
      "date": "2026-12-21",
      "heure": "20:00",
      "texte": "« La ville ne sera plus jamais la même » : à Khartoum, la vie reprend dans l’ombre d’une guerre qui n’en finit pas",
@@ -852,18 +864,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/afrique/article/2026/12/20/au-soudan-des-attaques-de-drones-font-des-dizaines-de-morts-dont-des-enfants-dans-un-camp-de-deplaces-du-darfour_6823762_3212.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "12:00",
-     "texte": "Corne de l’Afrique : le chef de l’ONU s’inquiète des répercussions régionales de la guerre au Soudan",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160032"
       }
      ]
     }
@@ -1199,13 +1199,25 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-22",
-     "heure": "05:00",
+     "heure": "16:46",
      "texte": "«Les policiers ont confisqué nos cartes d’identité et nous ont ordonné de partir» : les Arabes Mahamid chassés du Niger",
      "origine": "titre",
      "sources": [
       {
        "nom": "Libération",
        "url": "https://www.liberation.fr/international/afrique/les-policiers-ont-confisque-nos-cartes-didentite-et-nous-ont-ordonne-de-partir-les-arabes-mahamid-chasses-du-niger-20261222_OTB6YCAGWBAXHGLDUL6ZLOOEFM/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "12:33",
+     "texte": "Nigeria: des postes-frontières avec le Niger fermés pour stopper des nomades arabes Mahamid",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261222-nigeria-des-postes-fronti%C3%A8res-avec-le-niger-ferm%C3%A9s-pour-stopper-des-nomades-arabes-mahamid"
       }
      ]
     },
@@ -1254,18 +1266,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-au-mali-une-frappe-de-drone-de-l-arm%C3%A9e-fait-au-moins-dix-morts-civils-dans-le-nord"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "15:48",
-     "texte": "Mali : l’armée soupçonnée d’avoir tué dix civils, dont des enfants",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/mali-l-armee-soupconnee-davoir-tue-dix-civils-dont-des-enfants-20261220"
       }
      ]
     }
@@ -2573,6 +2573,54 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-22",
+     "heure": "12:51",
+     "texte": "Libye : Saddam Haftar succède à son père à la tête de l'armée",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-libye-saddam-haftar-succ%C3%A8de-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "11:50",
+     "texte": "En Libye, Saddam Haftar va succéder à son père à la tête de l'armée de l'Est",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-en-libye-saddam-haftar-va-succ%C3%A9der-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e-de-l-est"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "11:23",
+     "texte": "La France rouvre son consulat à Benghazi, espérant regagner de l’influence dans l’Est libyen",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/22/la-france-rouvre-son-consulat-a-benghazi-esperant-regagner-de-l-influence-dans-l-est-libyen_6824495_3212.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "11:00",
+     "texte": "« Une fois qu’ils avaient tout pris, ils ont fouetté les gens et leur ont tiré dessus » : Souk Libya, ancien bastion des FSR et miroir d’un Soudan fragmenté",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/une-fois-qu-ils-avaient-tout-pris-ils-ont-fouette-les-gens-et-leur-ont-tire-dessus-souk-libya-ancien-bastion-des-fsr-et-miroir-d-un-soudan-fragmente-20261222"
+      }
+     ]
+    },
+    {
      "date": "2026-12-21",
      "heure": "22:04",
      "texte": "Le fils du maréchal Haftar, nouveau chef militaire de l'est de la Libye",
@@ -2593,54 +2641,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/fouette-avec-un-cable-electrique-prive-d-eau-de-soins-en-libye-un-ancien-detenu-raconte-les-geoles-d-une-milice-tripolitaine-20261221"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "16:30",
-     "texte": "En Libye, Saddam Haftar va succéder à son père, le maréchal Khalifa Haftar, à la tête de l’armée",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/21/en-libye-saddam-haftar-va-succeder-a-son-pere-a-la-tete-de-l-armee_6824106_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "15:19",
-     "texte": "En Libye, Saddam Haftar va succéder à son père à la tête de l'armée",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261221-en-libye-saddam-haftar-va-succ%C3%A9der-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "14:51",
-     "texte": "« Un successeur désigné » : en Libye, Saddam Haftar va remplacer son père à la tête de l’armée",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/un-successeur-designe-en-libye-saddam-haftar-va-remplacer-son-pere-a-la-tete-de-l-armee-20261221"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "14:35",
-     "texte": "En Libye, le fils du maréchal Haftar choisi pour reprendre les rênes de l'Armée nationale libyenne",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/afrique/20261221-libye-fils-mar%C3%A9chal-haftar-choisi-reprendre-r%C3%AAnes-arm%C3%A9e-nationale-libyenne-saddam"
       }
      ]
     }
@@ -2699,6 +2699,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-22",
+     "heure": "11:38",
+     "texte": "Procès requis pour Margaux Dubreuil, figure des « revenantes » françaises de Syrie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/societe/article/2026/12/22/djihadisme-proces-requis-pour-margaux-dubreuil-figure-des-revenantes-francaises-de-syrie_6824500_3224.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-21",
      "heure": "15:30",
      "texte": "Syrie : sur la côte, le sentiment d’abandon de la population alaouite après le départ des soldats russes, alliés de l’ancien régime de Damas",
@@ -2755,18 +2767,6 @@ window.VIGIE_DATA={
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1160035"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "08:41",
-     "texte": "Syrie : quatre soldats de l’ONU tués dans une frappe israélienne, l’armée plaide «l’accident»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/syrie-deux-soldats-de-lonu-tues-dans-une-frappe-israelienne-larmee-plaide-laccident-20261216_VWO2E3SDJZDZBOPRE4WKYWWO2Q/"
       }
      ]
     }
