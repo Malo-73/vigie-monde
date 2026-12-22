@@ -1,9 +1,9 @@
 {
  "meta": {
-  "genere": "2026-12-22T16:54:25+00:00",
-  "verification": "2026-12-22T16:54:25+00:00",
+  "genere": "2026-12-22T22:05:50+00:00",
+  "verification": "2026-12-22T22:05:50+00:00",
   "mode": "mots-cles",
-  "sources_ok": 10,
+  "sources_ok": 6,
   "sources_total": 10
  },
  "situations": [
@@ -88,31 +88,7 @@
    "depeches": [
     {
      "date": "2026-12-22",
-     "heure": "16:12",
-     "texte": "Volodymyr Zelensky annonce avoir frappé une cible militaire russe à l'aide d'un missile balistique ukrainien",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-annonce-avoir-cible-une-base-militaire-russe-a-l-aide-d-un-missile-balistique_8340071.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "15:22",
-     "texte": "Volodymyr Zelensky affirme avoir discuté avec Donald Trump avant les trêves de fin d'année en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-avoir-discute-avec-donald-trump-avant-les-treves-de-fin-d-annee-en-ukraine_8340308.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "14:37",
+     "heure": "20:17",
      "texte": "Guerre en Ukraine : Zelensky discute de la trêve avec Trump ; tensions entre la Russie et l’Arménie",
      "origine": "titre",
      "sources": [
@@ -124,37 +100,61 @@
     },
     {
      "date": "2026-12-22",
-     "heure": "14:33",
-     "texte": "Après bientôt cinq ans de guerre en Ukraine, quelles leçons pour l'armée française ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-apr%C3%A8s-bient%C3%B4t-cinq-ans-de-guerre-en-ukraine-quelles-le%C3%A7ons-pour-l-arm%C3%A9e-fran%C3%A7aise"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "14:06",
-     "texte": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky s’est entretenu avec Donald Trump avant une trêve de fin d’année en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-kiev-developpera-son-missile-balistique-fp-9-quoi-qu-il-arrive-promet-volodymyr-zelensky_6823647_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "10:57",
-     "texte": "Une collaboratrice du Figaro Magazine remporte le prix de la photo de l’année de l’Unicef pour son sujet sur les enfants en Ukraine",
+     "heure": "20:00",
+     "texte": "Ukraine : sous un déluge de bombes russes, Zaporijjia nouvelle cible de la guerre des ponts",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/une-collaboratrice-du-figaro-magazine-remporte-le-prix-de-la-photo-de-l-annee-de-l-unicef-pour-son-sujet-sur-les-enfants-en-ukraine-20261222"
+       "url": "https://www.lefigaro.fr/international/ukraine-sous-un-deluge-de-bombes-russes-zaporijjia-nouvelle-cible-de-la-guerre-des-ponts-20261222"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "19:55",
+     "texte": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-volodymyr-zelensky-estime-que-la-chine-pourrait-arreter-cette-guerre_6823647_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "18:02",
+     "texte": "Guerre en Ukraine : voyez comme on danse",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/a-vif/guerre-en-ukraine-voyez-comme-on-danse-20261222"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "18:00",
+     "texte": "En Italie, l’opposition de gauche surmonte ses divisions sur l’Ukraine en vue des élections législatives",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/22/en-italie-l-opposition-de-gauche-surmonte-ses-divisions-sur-l-ukraine-en-vue-des-elections-legislatives_6824552_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "16:12",
+     "texte": "Volodymyr Zelensky annonce avoir frappé une cible militaire russe à l'aide d'un missile balistique ukrainien",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-annonce-avoir-cible-une-base-militaire-russe-a-l-aide-d-un-missile-balistique_8340071.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -507,6 +507,42 @@
    "depeches": [
     {
      "date": "2026-12-22",
+     "heure": "20:44",
+     "texte": "Guerre au Moyen-Orient : Macron rencontre les autorités libanaises... Ce qu’il faut retenir du mardi 22 décembre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-297-moyen-orient-bilan-resume-aujourdhui-20261222"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "20:09",
+     "texte": "Au Liban, le drôle de panachage d'Emmanuel Macron, arborant en même temps costume de ville et veste de treillis militaire",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/au-liban-le-drole-de-panachage-d-emmanuel-macron-arborant-en-meme-temps-costume-de-ville-et-veste-de-treillis-militaire-20261222"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "17:43",
+     "texte": "Au Liban, Emmanuel Macron fait une dernière visite en mode mineur",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/au-liban-emmanuel-macron-fait-une-derniere-visite-en-mode-mineur-20261222"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
      "heure": "16:12",
      "texte": "\"La France soutient la reconstruction\" du Liban assure Macron en quittant Beyrouth",
      "origine": "titre",
@@ -514,18 +550,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-la-france-soutient-la-reconstruction-du-liban-assure-macron-en-quittant-beyrouth"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "15:04",
-     "texte": "Guerre au Moyen-Orient : nouvelles frappes sur Gaza ; Macron rencontre les autorités libanaises",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-297-moyen-orient-bilan-resume-aujourdhui-20261222"
       }
      ]
     },
@@ -550,30 +574,6 @@
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/proche-orient/liban/explosions-a-beyrouth/plusieurs-hauts-responsables-libanais-dont-un-ancien-premier-ministre-vises-par-des-mandats-d-arret-apres-l-explosion-au-port-de-beyrouth_8339681.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "14:43",
-     "texte": "Liban : Emmanuel Macron s'entretient avec le président Joseph Aoun",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-liban-emmanuel-macron-s-entretient-avec-le-pr%C3%A9sident-joseph-aoun"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "13:46",
-     "texte": "Au Liban, le drôle de panachage d'Emmanuel Macron, arborant en même temps costume de ville et veste de treillis militaire",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/au-liban-le-drole-de-panachage-d-emmanuel-macron-arborant-en-meme-temps-costume-de-ville-et-veste-de-treillis-militaire-20261222"
       }
      ]
     }
@@ -2837,6 +2837,30 @@
    "depeches": [
     {
      "date": "2026-12-22",
+     "heure": "18:47",
+     "texte": "Cuba : Les Etats-Unis entament des exercices militaires près de Guantánamo… Une invasion est-elle imminente ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/etats-unis/4271740-20261222-cuba-etats-unis-entament-exercices-militaires-pres-guantanamo-invasion-imminente?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "18:06",
+     "texte": "Washington dit mener des exercices militaires près de Cuba et annonce de nouvelles sanctions, sur fond de tensions accrues entre les deux Etats",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/22/washington-annonce-mener-des-exercices-militaires-pres-de-cuba-sur-fond-de-tensions-accrues-entre-les-deux-etats_6824554_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
      "heure": "05:00",
      "texte": "Cuba, exsangue économiquement, vit sous la menace d’une intervention militaire américaine",
      "origine": "titre",
@@ -2880,30 +2904,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-cuba-le-pr%C3%A9sident-miguel-d%C3%ADaz-canel-promet-l-enfer-%C3%A0-donald-trump-en-cas-d-intervention-am%C3%A9ricaine"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "14:36",
-     "texte": "Ukraine, Cuba, Lampedusa : les trois appels de Léon XIV à la veille de Noël",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/religion/ukraine-cuba-lampedusa-les-trois-appels-de-leon-xiv-a-la-veille-de-noel-20261220"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "13:29",
-     "texte": "Face aux menaces de l’administration Trump, le régime communiste de Cuba promet « l’enfer sur terre pour tout envahisseur »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/cuba/face-aux-menaces-americaines-le-regime-communiste-de-cuba-promet-lenfer-sur-terre-pour-tout-envahisseur-601db758-fc73-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
