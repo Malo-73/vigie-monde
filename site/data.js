@@ -1,9 +1,9 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-22T22:05:50+00:00",
-  "verification": "2026-12-22T22:05:50+00:00",
+  "genere": "2026-12-23T02:30:27+00:00",
+  "verification": "2026-12-23T02:30:27+00:00",
   "mode": "mots-cles",
-  "sources_ok": 6,
+  "sources_ok": 10,
   "sources_total": 10
  },
  "situations": [
@@ -87,6 +87,42 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-23",
+     "heure": "00:07",
+     "texte": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; un mort à Kiev visée par une attaque de missiles",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-six-personnes-tuees-lors-de-frappes-russes-sur-zaporijia-kiev-visee-par-une-attaque-de-missiles-balistiques_6823647_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "23:16",
+     "texte": "Ukraine en direct : bombardements russes meurtriers à quelques heures de la trêve de Noël",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261222-en-direct-ukraine-russie-tirs-missiles-balistiques-russes-kiev-frappes-meurtrieres-zaporijjia"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "22:30",
+     "texte": "En Ukraine, des frappes russes font six morts à Zaporijjia, des missiles balistiques ciblent Kiev avant la trêve de Noël",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-frappes-russes-font-six-morts-et-neuf-blesses-a-zaporijjia_8340653.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
      "date": "2026-12-22",
      "heure": "20:17",
      "texte": "Guerre en Ukraine : Zelensky discute de la trêve avec Trump ; tensions entre la Russie et l’Arménie",
@@ -119,42 +155,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-volodymyr-zelensky-estime-que-la-chine-pourrait-arreter-cette-guerre_6823647_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "18:02",
-     "texte": "Guerre en Ukraine : voyez comme on danse",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/a-vif/guerre-en-ukraine-voyez-comme-on-danse-20261222"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "18:00",
-     "texte": "En Italie, l’opposition de gauche surmonte ses divisions sur l’Ukraine en vue des élections législatives",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/22/en-italie-l-opposition-de-gauche-surmonte-ses-divisions-sur-l-ukraine-en-vue-des-elections-legislatives_6824552_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "16:12",
-     "texte": "Volodymyr Zelensky annonce avoir frappé une cible militaire russe à l'aide d'un missile balistique ukrainien",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-annonce-avoir-cible-une-base-militaire-russe-a-l-aide-d-un-missile-balistique_8340071.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -229,6 +229,30 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-22",
+     "heure": "23:56",
+     "texte": "Les Etats-Unis ont découvert des puces Nvidia dans des drones iraniens visant leurs forces au Moyen-Orient, selon le « New York Times »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-ont-decouvert-des-puces-nvidia-dans-des-drones-iraniens-visant-leurs-forces-au-moyen-orient-selon-le-new-york-times_6824635_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "22:57",
+     "texte": "« Pas de plan immédiat » sur l’Iran, affirme Trump après sa rencontre avec Eisenkot",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/israel/israel-premiere-rencontre-entre-gadi-eisenkot-et-donald-trump-en-floride-358090d8-fe58-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
      "heure": "16:46",
      "texte": "États-Unis : Le chef du Pentagone convoqué le 12 janvier devant le Congrès pour s’expliquer sur la guerre en Iran",
      "origine": "titre",
@@ -272,30 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/iran/reportage-le-gouvernement-nous-encourage-a-reduire-notre-consommation-l-iran-face-a-une-importante-penurie-de-gaz_8339756.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "08:19",
-     "texte": "Chute des recettes pétrolières, pénuries de gaz : l'impasse budgétaire de l'Iran",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261222-chute-des-recettes-p%C3%A9troli%C3%A8res-p%C3%A9nuries-de-gaz-l-impasse-budg%C3%A9taire-de-l-iran"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "07:08",
-     "texte": "Première rencontre entre Donald Trump et le nouveau Premier ministre israélien Gadi Eisenkot ce mardi, l’Iran au cœur des discussions",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/etats-unis/donald-trump/premiere-rencontre-entre-donald-trump-et-le-nouveau-premier-ministre-israelien-gadi-eisenkot-ce-mardi-liran-au-cur-des-discussions-86b23526-fdcf-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -366,6 +366,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-22",
+     "heure": "16:57",
+     "texte": "Des frappes israéliennes font cinq morts dans la bande de Gaza",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/des-frappes-israeliennes-font-cinq-morts-dans-la-bande-de-gaza_8340470.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
      "heure": "16:00",
      "texte": "Jean-Noël Barrot à Gaza : la diplomatie du selfie et une capitulation sans contrepartie",
      "origine": "titre",
@@ -415,24 +427,12 @@ window.VIGIE_DATA={
     {
      "date": "2026-12-22",
      "heure": "12:00",
-     "texte": "Gaza et Cisjordanie : 4,6 milliards de dollars nécessaires pour faire face à l’urgence humanitaire - ONU",
+     "texte": "Gaza et Cisjordanie : l'ONU demande 4,6 milliards de dollars pour faire face à l'urgence humanitaire",
      "origine": "titre",
      "sources": [
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1160054"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "20:23",
-     "texte": "Guerre au Moyen-Orient : Jean-Noël Barrot à Gaza… Ce qu’il faut retenir du lundi 21 décembre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-296-moyen-orient-bilan-resume-aujourdhui-20261221"
       }
      ]
     }
@@ -531,6 +531,18 @@ window.VIGIE_DATA={
     },
     {
      "date": "2026-12-22",
+     "heure": "18:16",
+     "texte": "Macron au micro de France 24 : \"Il ne peut pas y avoir de vide sécuritaire au Sud-Liban",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-macron-au-micro-de-france-24-il-ne-peut-pas-y-avoir-de-vide-s%C3%A9curitaire-au-sud-liban"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
      "heure": "17:43",
      "texte": "Au Liban, Emmanuel Macron fait une dernière visite en mode mineur",
      "origine": "titre",
@@ -543,37 +555,25 @@ window.VIGIE_DATA={
     },
     {
      "date": "2026-12-22",
+     "heure": "16:43",
+     "texte": "Liban : Emmanuel Macron s'adresse aux soldats de la Finul et aux Libanais",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-liban-emmanuel-macron-s-adresse-aux-soldats-de-la-finul-et-aux-libanais"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
      "heure": "16:12",
-     "texte": "\"La France soutient la reconstruction\" du Liban assure Macron en quittant Beyrouth",
+     "texte": "Macron fait ses adieux au Liban, sans \"regret\"",
      "origine": "titre",
      "sources": [
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-la-france-soutient-la-reconstruction-du-liban-assure-macron-en-quittant-beyrouth"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "14:59",
-     "texte": "Explosion au port de Beyrouth : l’ex-président Michel Aoun accuse la justice libanaise d’avoir « bradé le sang des victimes »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/22/explosion-au-port-de-beyrouth-l-ex-president-michel-aoun-accuse-la-justice-libanaise-de-brader-le-sang-des-victimes_6824518_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "14:55",
-     "texte": "Plusieurs hauts responsables libanais, dont un ancien Premier ministre, visés par des mandats d'arrêt après l'explosion au port de Beyrouth",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/explosions-a-beyrouth/plusieurs-hauts-responsables-libanais-dont-un-ancien-premier-ministre-vises-par-des-mandats-d-arret-apres-l-explosion-au-port-de-beyrouth_8339681.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -643,8 +643,8 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-22",
-     "heure": "14:10",
-     "texte": "Au Yémen, une frappe saoudienne près de Sanaa fait au moins 17 morts et 30 blessés",
+     "heure": "17:38",
+     "texte": "Au Yémen, une frappe saoudienne près de Sanaa fait au moins 19 morts et 35 blessés",
      "origine": "titre",
      "sources": [
       {
@@ -2305,6 +2305,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-23",
+     "heure": "02:15",
+     "texte": "La Corée du Nord menace le Japon en raison du renforcement « imprudent » de ses capacités militaires",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/23/la-coree-du-nord-menace-le-japon-en-raison-du-renforcement-imprudent-de-ses-capacites-militaires_6824737_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-22",
      "heure": "00:39",
      "texte": "Kim Jong-un promet de renforcer les forces nucléaires de la Corée du Nord",
@@ -2361,18 +2373,6 @@ window.VIGIE_DATA={
       {
        "nom": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/coree_du_nord/4270406-20261216-coree-nord-tire-plusieurs-projectiles-dont-missiles-balistiques?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "01:48",
-     "texte": "Se sentant menacée, la Corée du Nord va accélérer son programme nucléaire",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/coree_du_nord/4270100-20261215-sentant-menacee-coree-nord-va-accelerer-programme-nucleaire?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -2836,6 +2836,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-23",
+     "heure": "01:45",
+     "texte": "Les États-Unis annoncent mener des exercices militaires près de Cuba",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261223-etats-unis-exercices-militaires-cuba-donald-trump-miguel-diaz-canel-intervention"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "22:26",
+     "texte": "Mobilisation populaire, désinformation et désespoir: sous la menace d'une attaque américaine, Cuba s'organise",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-mobilisation-populaire-d%C3%A9sinformation-et-d%C3%A9sespoir-sous-la-menace-d-une-attaque-am%C3%A9ricaine-cuba-s-organise"
+      }
+     ]
+    },
+    {
      "date": "2026-12-22",
      "heure": "18:47",
      "texte": "Cuba : Les Etats-Unis entament des exercices militaires près de Guantánamo… Une invasion est-elle imminente ?",
@@ -2844,6 +2868,18 @@ window.VIGIE_DATA={
       {
        "nom": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/etats-unis/4271740-20261222-cuba-etats-unis-entament-exercices-militaires-pres-guantanamo-invasion-imminente?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "18:19",
+     "texte": "Face à la menace américaine, «Cuba est très isolée sur le plan militaire»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-face-%C3%A0-la-menace-am%C3%A9ricaine-cuba-est-tr%C3%A8s-isol%C3%A9e-sur-le-plan-militaire"
       }
      ]
     },
@@ -2868,42 +2904,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/22/cuba-exsangue-economiquement-vit-sous-la-menace-d-une-intervention-militaire-americaine_6824405_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "18:30",
-     "texte": "Cuba : La présidente du Mexique appelle les Etats-Unis à ne pas intervenir militairement",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4271523-20261221-cuba-presidente-mexique-appelle-etats-unis-intervenir-militairement?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "18:31",
-     "texte": "Cuba riposte aux menaces de Trump en promettant «l’enfer sur terre» à tout agresseur",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/cuba-riposte-aux-menaces-de-trump-en-promettant-lenfer-sur-terre-a-tout-agresseur-20261220_RUPUMOBSAZBE3JI2NA3RIGCXKM/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "16:38",
-     "texte": "Cuba: le président Miguel Díaz-Canel promet «l'enfer» à Donald Trump en cas d'intervention américaine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-cuba-le-pr%C3%A9sident-miguel-d%C3%ADaz-canel-promet-l-enfer-%C3%A0-donald-trump-en-cas-d-intervention-am%C3%A9ricaine"
       }
      ]
     }
