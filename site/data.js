@@ -1,9 +1,9 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-23T17:25:02+00:00",
-  "verification": "2026-12-23T17:25:02+00:00",
+  "genere": "2026-12-23T23:08:07+00:00",
+  "verification": "2026-12-23T23:08:07+00:00",
   "mode": "mots-cles",
-  "sources_ok": 9,
+  "sources_ok": 10,
   "sources_total": 10
  },
  "situations": [
@@ -88,73 +88,73 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-23",
-     "heure": "17:21",
-     "texte": "DIRECT. Guerre en Ukraine : \"Le monde entier observera la manière dont la Russie respectera la trêve de Noël qu'elle a acceptée\", prévient l'Union européenne",
+     "heure": "22:51",
+     "texte": "« Ici, j’ai trouvé un cadre et des camarades » : en Ukraine, le 225e régiment tente de remettre les déserteurs dans le droit chemin",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/ici-j-ai-trouve-un-cadre-et-des-camarades-en-ukraine-le-225e-regiment-tente-de-remettre-les-deserteurs-dans-le-droit-chemin-20261223"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "22:42",
+     "texte": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "22:29",
+     "texte": "La trêve de Noël entre la Russie et l'Ukraine a débuté après une ultime journée de bombardement",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-cruaute-insensee-de-l-armee-russe-a-la-veille-de-l-entree-en-vigueur-de-la-treve-de-noel_8341193.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
      "date": "2026-12-23",
-     "heure": "16:41",
-     "texte": "Guerre en Ukraine : Zelensky dénonce la « cruauté insensée » de Moscou ; « objet volant » en Finlande",
+     "heure": "21:00",
+     "texte": "La Russie frappe Kiev à quelques heures de la trêve de Noël",
      "origine": "titre",
      "sources": [
       {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1764-point-conflit-ukrainien-poutine-aujourdhui-20261223"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-frappe-kiev-a-quelques-heures-de-la-treve-de-noel_8342033.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
      "date": "2026-12-23",
-     "heure": "16:33",
-     "texte": "Des tranchées de 1914 à l’Ukraine : comment est née la tradition de la trêve de Noël",
+     "heure": "20:51",
+     "texte": "En Ukraine, les frappes russes se poursuivent à quelques heures du début de la trêve",
      "origine": "titre",
      "sources": [
       {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/societe/des-tranchees-de-1914-a-l-ukraine-comment-est-nee-la-tradition-de-la-treve-de-noel-20261223"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-les-frappes-russes-se-poursuivent-a-quelques-heures-du-debut-de-la-treve-ce-mercredi-soir_8342021.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
      "date": "2026-12-23",
-     "heure": "16:15",
-     "texte": "EN DIRECT, guerre en Ukraine : « Le monde entier observera la manière dont la Russie respectera la trêve de Noël », prévient l’UE",
+     "heure": "19:50",
+     "texte": "EN DIRECT, guerre en Ukraine : début de la trêve de Noël entre Moscou et Kiev",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-monde-entier-observera-la-maniere-dont-la-russie-respectera-la-treve-de-noel-previent-l-ue_6823647_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "15:55",
-     "texte": "La Russie pilonne l'Ukraine juste avant la trêve de Noël",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-la-russie-pilonne-l-ukraine-juste-avant-la-tr%C3%AAve-de-no%C3%ABl"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "15:52",
-     "texte": "Kiev : des Ukrainiens se réfugient dans le métro à quelques heures de la trêve de Noël",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-kiev-des-ukrainiens-se-r%C3%A9fugient-dans-le-m%C3%A9tro-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl"
+       "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-cessez-le-feu-devrait-commencer-mercredi-a-23-heures_6823647_3210.html"
       }
      ]
     }
@@ -229,6 +229,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-23",
+     "heure": "19:00",
+     "texte": "Le stade, espace de lutte féministe en Iran",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/iran/le-stade-espace-de-lutte-feministe-en-iran_8341637.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
      "heure": "14:25",
      "texte": "Nvidia fragilisé par une enquête du \"New York Times\" sur la présence de ses puces dans des drones iraniens",
      "origine": "titre",
@@ -253,6 +265,18 @@ window.VIGIE_DATA={
     },
     {
      "date": "2026-12-23",
+     "heure": "12:00",
+     "texte": "Iran : un an après le soulèvement populaire, la répression s’intensifie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160059"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
      "heure": "10:38",
      "texte": "Guerre au Moyen-Orient : le Hezbollah intensifie ses blocages au Liban ; Eisenkot met en garde l’Iran",
      "origine": "titre",
@@ -272,30 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/23/gadi-eisenkot-a-dit-a-donald-trump-que-l-iran-paierait-un-prix-tres-lourd-s-il-utilisait-des-armes-non-conventionnelles_6824857_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "08:14",
-     "texte": "Guerre au Moyen-Orient : L’Iran paiera « un prix très lourd » s’il utilise des armes non conventionnelles prévient Eisenkot",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4271783-20261223-guerre-moyen-orient-iran-paiera-prix-tres-lourd-utilise-armes-non-conventionnelles-previent-eisenkot?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "07:47",
-     "texte": "Iran, Syrie et Nétanyahou : ce qu’il faut retenir de la rencontre entre Trump et Eisenkot",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/iran-syrie-et-netanyahou-ce-quil-faut-retenir-de-la-rencontre-entre-trump-et-eisenkot-20261223_ZCZOAJ3HM5AGJHGXPGBUXVCHSA/"
       }
      ]
     }
@@ -507,6 +507,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-23",
+     "heure": "18:49",
+     "texte": "Guerre au Moyen-Orient : le Hezbollah intensifie ses blocages… Ce qu’il faut retenir du mercredi 23 décembre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-298-moyen-orient-bilan-resume-aujourdhui-20261223"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
      "heure": "17:11",
      "texte": "Liban : à Beyrouth, la mobilisation du Hezbollah va crescendo à la veille de Noël",
      "origine": "titre",
@@ -538,18 +550,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/moyen-orient/20261223-liban-la-mobilisation-du-hezbollah-s-intensifie-de-nombreuses-routes-bloqu%C3%A9es-%C3%A0-beyrouth"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "10:38",
-     "texte": "Guerre au Moyen-Orient : le Hezbollah intensifie ses blocages au Liban ; Eisenkot met en garde l’Iran",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-298-moyen-orient-bilan-resume-aujourdhui-20261223"
       }
      ]
     },
@@ -796,6 +796,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-23",
+     "heure": "12:00",
+     "texte": "Soudan : dans l’État du Nil Bleu, près de 380 000 personnes contraintes de fuir",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160057"
+      }
+     ]
+    },
+    {
      "date": "2026-12-22",
      "heure": "11:00",
      "texte": "« Une fois qu’ils avaient tout pris, ils ont fouetté les gens et leur ont tiré dessus » : Souk Libya, ancien bastion des FSR et miroir d’un Soudan fragmenté",
@@ -852,18 +864,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "15:48",
-     "texte": "Au Soudan, des attaques de drones font des dizaines de morts, dont des enfants, dans un camp de déplacés du Darfour",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/20/au-soudan-des-attaques-de-drones-font-des-dizaines-de-morts-dont-des-enfants-dans-un-camp-de-deplaces-du-darfour_6823762_3212.html"
       }
      ]
     }
@@ -1055,6 +1055,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-23",
+     "heure": "17:39",
+     "texte": "RD Congo : des centaines de personnes exposées à la radioactivité des mines",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-rd-congo-des-centaines-de-personnes-expos%C3%A9es-%C3%A0-la-radioactivit%C3%A9-des-mines"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
      "heure": "12:35",
      "texte": "Enquête de RFI : de la radioactivité près de mines de cobalt en RDC",
      "origine": "titre",
@@ -1062,6 +1074,18 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-enqu%C3%AAte-de-rfi-de-la-radioactivit%C3%A9-pr%C3%A8s-des-mines-de-cobalt-en-rdc"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "12:00",
+     "texte": "Ebola : le Kenya tourne la page de l’épidémie, la RDC peine à l’endiguer",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160058"
       }
      ]
     },
@@ -1098,30 +1122,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261220-rdc-intenses-combats-%C3%A0-sange-au-nord-d-uvira-entre-l-arm%C3%A9e-et-les-rebelles-du-frn"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "16:34",
-     "texte": "RD Congo : près de 7 000 morts d’Ebola, le patron de l’OMS sur place",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-rd-congo-pr%C3%A8s-de-7-000-morts-d-ebola-le-patron-de-l-oms-sur-place"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "12:00",
-     "texte": "Ebola en RDC : aux côtés des soignants, le chef de l'OMS plaide pour la paix",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160046"
       }
      ]
     }
@@ -1842,6 +1842,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-23",
+     "heure": "12:00",
+     "texte": "Haïti : à Carrefour, des milliers d’habitants pris au piège des violences armées",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160061"
+      }
+     ]
+    },
+    {
      "date": "2026-12-19",
      "heure": "21:34",
      "texte": "Haïti: des employés de Médecins sans frontières bloqués dans la commune de Carrefour, théâtre de violents affrontements",
@@ -1898,18 +1910,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261216-ha%C3%AFtiens-expuls%C3%A9s-des-%C3%A9tats-unis-dans-de-telles-conditions-il-est-difficile-de-reconstruire-sa-vie"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "12:00",
-     "texte": "Haïti : plus de 30.000 déplacés en deux semaines à Carrefour et Port-au-Prince",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160024"
       }
      ]
     }
@@ -2700,6 +2700,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-23",
+     "heure": "17:18",
+     "texte": "Après la rencontre Trump-Eisenkot, Washington optimiste sur la relance du dialogue entre la Syrie et Israël",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261223-apr%C3%A8s-la-rencontre-trump-eisenkot-washington-optimiste-sur-la-relance-du-dialogue-entre-la-syrie-et-isra%C3%ABl"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
      "heure": "07:47",
      "texte": "Iran, Syrie et Nétanyahou : ce qu’il faut retenir de la rencontre entre Trump et Eisenkot",
      "origine": "titre",
@@ -2755,18 +2767,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/moyen-orient/20261219-le-n%C3%A9pal-r%C3%A9clame-des-comptes-%C3%A0-isra%C3%ABl-apr%C3%A8s-la-mort-de-quatre-casques-bleus-n%C3%A9palais-en-syrie"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "18:00",
-     "texte": "La mort de casques bleus en Syrie met en lumière l’expansion de l’occupation israélienne dans le sud du pays",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/17/la-mort-de-casques-bleus-en-syrie-met-en-lumiere-l-expansion-de-l-occupation-israelienne-dans-le-sud-du-pays_6822606_3210.html"
       }
      ]
     }
