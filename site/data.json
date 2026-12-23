@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere": "2026-12-23T02:30:27+00:00",
-  "verification": "2026-12-23T02:30:27+00:00",
+  "genere": "2026-12-23T10:18:01+00:00",
+  "verification": "2026-12-23T10:18:01+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,73 +88,73 @@
    "depeches": [
     {
      "date": "2026-12-23",
-     "heure": "00:07",
-     "texte": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; un mort à Kiev visée par une attaque de missiles",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-six-personnes-tuees-lors-de-frappes-russes-sur-zaporijia-kiev-visee-par-une-attaque-de-missiles-balistiques_6823647_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "23:16",
-     "texte": "Ukraine en direct : bombardements russes meurtriers à quelques heures de la trêve de Noël",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261222-en-direct-ukraine-russie-tirs-missiles-balistiques-russes-kiev-frappes-meurtrieres-zaporijjia"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "22:30",
-     "texte": "En Ukraine, des frappes russes font six morts à Zaporijjia, des missiles balistiques ciblent Kiev avant la trêve de Noël",
+     "heure": "10:13",
+     "texte": "DIRECT. Guerre en Ukraine : Volodymyr Zelensky dénonce la \"cruauté insensée\" de l'armée russe, à la veille de l'entrée en vigueur de la trêve de Noël",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-frappes-russes-font-six-morts-et-neuf-blesses-a-zaporijjia_8340653.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-cruaute-insensee-de-l-armee-russe-a-la-veille-de-l-entree-en-vigueur-de-la-treve-de-noel_8341193.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-22",
-     "heure": "20:17",
-     "texte": "Guerre en Ukraine : Zelensky discute de la trêve avec Trump ; tensions entre la Russie et l’Arménie",
+     "date": "2026-12-23",
+     "heure": "09:49",
+     "texte": "Guerre en Ukraine : frappes russes meurtrières à quelques heures de la trêve de Noël",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-guerre-en-ukraine-frappes-russes-meurtri%C3%A8res-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "09:41",
+     "texte": "La Russie frappe Kiev à quelques heures de la trêve de Noël",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-la-russie-frappe-kiev-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "09:22",
+     "texte": "EN DIRECT - Bombardements massifs en Ukraine: plus de 330000 foyers sans électricité après les frappes sur Kiev",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/europe/20261223-en-direct-bombardements-massifs-en-ukraine-plus-de-330000-foyers-sans-%C3%A9lectricit%C3%A9-apr%C3%A8s-les-frappes-sur-kiev"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "09:09",
+     "texte": "Guerre en Ukraine : frappes russes sur Kiev ; Zelensky dénonce la « cruauté insensée » de Moscou",
      "origine": "titre",
      "sources": [
       {
        "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1763-point-conflit-ukrainien-poutine-aujourdhui-20261222"
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1764-point-conflit-ukrainien-poutine-aujourdhui-20261223"
       }
      ]
     },
     {
-     "date": "2026-12-22",
-     "heure": "20:00",
-     "texte": "Ukraine : sous un déluge de bombes russes, Zaporijjia nouvelle cible de la guerre des ponts",
+     "date": "2026-12-23",
+     "heure": "07:52",
+     "texte": "\"La menace est toujours là\", déplore la compositrice ukrainienne Kateryna Rohova, après de nouveaux bombardements russes en Ukraine avant Noël",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/ukraine-sous-un-deluge-de-bombes-russes-zaporijjia-nouvelle-cible-de-la-guerre-des-ponts-20261222"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "19:55",
-     "texte": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-volodymyr-zelensky-estime-que-la-chine-pourrait-arreter-cette-guerre_6823647_3210.html"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-menace-est-toujours-la-deplore-la-compositrice-ukrainienne-kateryna-rohova-apres-de-nouveaux-bombardements-russes-en-ukraine-avant-noel_8341136.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -228,74 +228,74 @@
    ],
    "depeches": [
     {
-     "date": "2026-12-22",
-     "heure": "23:56",
-     "texte": "Les Etats-Unis ont découvert des puces Nvidia dans des drones iraniens visant leurs forces au Moyen-Orient, selon le « New York Times »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-ont-decouvert-des-puces-nvidia-dans-des-drones-iraniens-visant-leurs-forces-au-moyen-orient-selon-le-new-york-times_6824635_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "22:57",
-     "texte": "« Pas de plan immédiat » sur l’Iran, affirme Trump après sa rencontre avec Eisenkot",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/israel/israel-premiere-rencontre-entre-gadi-eisenkot-et-donald-trump-en-floride-358090d8-fe58-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "16:46",
-     "texte": "États-Unis : Le chef du Pentagone convoqué le 12 janvier devant le Congrès pour s’expliquer sur la guerre en Iran",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4271717-20261222-etats-unis-chef-pentagone-convoque-12-janvier-devant-congres-expliquer-guerre-iran?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "16:45",
-     "texte": "« Les autorités auraient dû anticiper » : en Iran, les coupures d’énergie alimentent la colère",
+     "date": "2026-12-23",
+     "heure": "09:12",
+     "texte": "Guerre au Moyen-Orient : la France aide à évacuer 43 Palestiniens ; Eisenkot met en garde l’Iran",
      "origine": "titre",
      "sources": [
       {
        "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/les-autorites-auraient-du-anticiper-en-iran-les-coupures-d-energie-alimentent-la-colere-20261222"
+       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-298-moyen-orient-bilan-resume-aujourdhui-20261223"
       }
      ]
     },
     {
-     "date": "2026-12-22",
-     "heure": "13:33",
-     "texte": "Gaza, Iran et aide militaire : aux États-Unis, Gadi Eisenkot va tenter d’amadouer Donald Trump",
+     "date": "2026-12-23",
+     "heure": "09:05",
+     "texte": "Gadi Eisenkot a dit à Donald Trump que l’Iran paierait un « prix très lourd » s’il utilisait des armes non conventionnelles",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/23/gadi-eisenkot-a-dit-a-donald-trump-que-l-iran-paierait-un-prix-tres-lourd-s-il-utilisait-des-armes-non-conventionnelles_6824857_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "08:30",
+     "texte": "«Nous devons nous préparer à un scénario de reprise à haute intensité» : face au conflit en Iran, l’armée française se tient prête à Al-Dhafra",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/gaza-iran-et-aide-militaire-aux-etats-unis-gadi-eisenkot-va-tenter-d-amadouer-donald-trump-20261222"
+       "url": "https://www.lefigaro.fr/international/nous-devons-nous-preparer-a-un-scenario-de-reprise-a-haute-intensite-face-au-conflit-en-iran-l-armee-francaise-se-tient-prete-a-al-dhafra-20261223"
       }
      ]
     },
     {
-     "date": "2026-12-22",
-     "heure": "11:22",
-     "texte": "REPORTAGE. \"Le gouvernement nous encourage à réduire notre consommation\" : l'Iran face à une importante pénurie de gaz",
+     "date": "2026-12-23",
+     "heure": "08:14",
+     "texte": "Guerre au Moyen-Orient : L’Iran paiera « un prix très lourd » s’il utilise des armes non conventionnelles prévient Eisenkot",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/etats-unis/4271783-20261223-guerre-moyen-orient-iran-paiera-prix-tres-lourd-utilise-armes-non-conventionnelles-previent-eisenkot?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "07:47",
+     "texte": "Iran, Syrie et Nétanyahou : ce qu’il faut retenir de la rencontre entre Trump et Eisenkot",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/amerique/iran-syrie-et-netanyahou-ce-quil-faut-retenir-de-la-rencontre-entre-trump-et-eisenkot-20261223_ZCZOAJ3HM5AGJHGXPGBUXVCHSA/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "05:49",
+     "texte": "L'Iran promet une \"réponse décisive et sévère\" après une attaque meurtrière attribuée aux Etats-Unis en Irak",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/iran/reportage-le-gouvernement-nous-encourage-a-reduire-notre-consommation-l-iran-face-a-une-importante-penurie-de-gaz_8339756.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/proche-orient/irak/l-iran-promet-une-reponse-decisive-et-severe-apres-une-attaque-meurtriere-attribuee-aux-etats-unis-en-irak_8341031.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -365,6 +365,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-23",
+     "heure": "09:13",
+     "texte": "Gaza : 43 Palestiniens, dont 16 mineurs, évacués avec l’aide de la France",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/israel/4271794-20261223-gaza-43-palestiniens-dont-16-mineurs-evacues-aide-france?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "08:30",
+     "texte": "Guerre au Moyen-Orient : Jean-Noël Barrot se félicite d’avoir « ouvert une brèche » en entrant à Gaza et salue « des avancées »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/proche-orient/guerre-au-moyen-orient-jean-noel-barrot-se-felicite-davoir-ouvert-une-breche-en-entrant-a-gaza-et-salue-des-avancees-f66e5d9c-fe9f-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-22",
      "heure": "16:57",
      "texte": "Des frappes israéliennes font cinq morts dans la bande de Gaza",
@@ -409,30 +433,6 @@
       {
        "nom": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/gaza-iran-et-aide-militaire-aux-etats-unis-gadi-eisenkot-va-tenter-d-amadouer-donald-trump-20261222"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "12:01",
-     "texte": "«Je viens d’entrer à Gaza», «levée du blocus» : les exagérations de Jean-Noël Barrot lors de sa visite au poste-frontière de Kerem Shalom",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/je-viens-d-entrer-a-gaza-levee-du-blocus-les-exagerations-de-jean-noel-barrot-lors-de-sa-visite-au-poste-frontiere-de-kerem-shalom-20261222"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "12:00",
-     "texte": "Gaza et Cisjordanie : l'ONU demande 4,6 milliards de dollars pour faire face à l'urgence humanitaire",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160054"
       }
      ]
     }
@@ -506,6 +506,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-23",
+     "heure": "09:05",
+     "texte": "Liban : des partisans du Hezbollah bloquent des routes dans Beyrouth, notamment celle menant à l’aéroport",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/23/liban-routes-bloquees-et-fumees-a-beyrouth-la-mobilisation-du-hezbollah-s-intensifie_6824856_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "08:43",
+     "texte": "Liban : la mobilisation du Hezbollah s'intensifie, l'accès à l'aéroport de Beyrouth à nouveau bloqué",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261223-liban-mobilisation-hezbollah-intensifie-acc%C3%A8s-a%C3%A9roport-beyrouth-nouveau-bloqu%C3%A9"
+      }
+     ]
+    },
+    {
      "date": "2026-12-22",
      "heure": "20:44",
      "texte": "Guerre au Moyen-Orient : Macron rencontre les autorités libanaises... Ce qu’il faut retenir du mardi 22 décembre",
@@ -550,30 +574,6 @@
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/au-liban-emmanuel-macron-fait-une-derniere-visite-en-mode-mineur-20261222"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "16:43",
-     "texte": "Liban : Emmanuel Macron s'adresse aux soldats de la Finul et aux Libanais",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-liban-emmanuel-macron-s-adresse-aux-soldats-de-la-finul-et-aux-libanais"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "16:12",
-     "texte": "Macron fait ses adieux au Liban, sans \"regret\"",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-la-france-soutient-la-reconstruction-du-liban-assure-macron-en-quittant-beyrouth"
       }
      ]
     }
@@ -1054,6 +1054,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-23",
+     "heure": "09:08",
+     "texte": "REPORTAGE. Ebola en République démocratique du Congo : au laboratoire national de Kinshasa, la traque de l’origine du virus",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/sante/virus-ebola/reportage-ebola-en-republique-democratique-du-congo-au-laboratoire-national-de-kinshasa-la-traque-de-lorigine-du-virus-a0cba664-fdf6-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-21",
      "heure": "14:41",
      "texte": "RDC: Kinshasa débute sa médiation pour le retour d'exilés politiques et politico-militaires tchadiens",
@@ -1110,18 +1122,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261219-rdc-le-fmi-d%C3%A9bloque-755-millions-de-dollars-pour-soutenir-l-%C3%A9conomie-et-la-lutte-contre-ebola"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "09:19",
-     "texte": "Ebola : en RD-Congo, les chercheurs s’activent pour retracer l’origine de l’épidémie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/ebola-en-rd-congo-les-chercheurs-s-activent-pour-retracer-lorigine-de-lepidemie-20261219"
       }
      ]
     }
@@ -1198,6 +1198,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-23",
+     "heure": "09:03",
+     "texte": "L'Alliance des États du Sahel tient son troisième sommet sur fond d'insécurité régionale",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261223-l-alliance-des-%C3%A9tats-du-sahel-tient-son-troisi%C3%A8me-sommet-sur-fond-d-ins%C3%A9curit%C3%A9-r%C3%A9gionale"
+      }
+     ]
+    },
+    {
      "date": "2026-12-22",
      "heure": "16:46",
      "texte": "«Les policiers ont confisqué nos cartes d’identité et nous ont ordonné de partir» : les Arabes Mahamid chassés du Niger",
@@ -1254,18 +1266,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261220-mali-dix-civils-d-une-m%C3%AAme-famille-tu%C3%A9s-par-un-drone-l-arm%C3%A9e-et-africa-corps-mis-en-cause"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "16:28",
-     "texte": "Au Mali, une frappe de drone de l’armée fait au moins dix morts civils dans le Nord",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-au-mali-une-frappe-de-drone-de-l-arm%C3%A9e-fait-au-moins-dix-morts-civils-dans-le-nord"
       }
      ]
     }
@@ -1467,6 +1467,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-23",
+     "heure": "08:08",
+     "texte": "Le Pakistan dit avoir bombardé deux sites dans l’est de l’Afghanistan en visant les talibans pakistanais, et fait état de 19 morts",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/23/islamabad-dit-avoir-bombarde-deux-sites-dans-l-est-de-l-afghanistan-en-visant-les-talibans-pakistanais-et-fait-etat-de-19-morts_6824850_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-10",
      "heure": "08:57",
      "texte": "Entre Pakistan et Afghanistan, le conflit s’envenime encore",
@@ -1523,18 +1535,6 @@
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/afghanistan/l-afghanistan-annonce-avoir-lance-des-frappes-aeriennes-sur-le-pakistan-en-represailles-a-une-attaque-menee-la-veille-sur-son-sol_8320863.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "23:38",
-     "texte": "L’Afghanistan annonce avoir mené des frappes de représailles « meurtrières » au Pakistan",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/09/l-afghanistan-annonce-avoir-mene-des-frappes-de-represailles-meurtrieres-au-pakistan_6819561_3210.html"
       }
      ]
     }
@@ -2699,6 +2699,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-23",
+     "heure": "07:47",
+     "texte": "Iran, Syrie et Nétanyahou : ce qu’il faut retenir de la rencontre entre Trump et Eisenkot",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/amerique/iran-syrie-et-netanyahou-ce-quil-faut-retenir-de-la-rencontre-entre-trump-et-eisenkot-20261223_ZCZOAJ3HM5AGJHGXPGBUXVCHSA/"
+      }
+     ]
+    },
+    {
      "date": "2026-12-22",
      "heure": "11:38",
      "texte": "Procès requis pour Margaux Dubreuil, figure des « revenantes » françaises de Syrie",
@@ -2755,18 +2767,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/17/la-mort-de-casques-bleus-en-syrie-met-en-lumiere-l-expansion-de-l-occupation-israelienne-dans-le-sud-du-pays_6822606_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "12:00",
-     "texte": "Golan syrien : la mort de quatre Casques bleus ravive les tensions autour de la présence militaire israélienne",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160035"
       }
      ]
     }
@@ -2837,6 +2837,30 @@
    "depeches": [
     {
      "date": "2026-12-23",
+     "heure": "08:30",
+     "texte": "Cuba : « Donald Trump continue de caresser l’idée de réussir là où ses prédécesseurs se sont cassé les dents »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/idees/article/2026/12/23/cuba-donald-trump-continue-de-caresser-l-idee-de-reussir-la-ou-ses-predecesseurs-se-sont-casse-les-dents_6824852_3232.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "06:00",
+     "texte": "Les ambiguïtés de Donald Trump sur Cuba attisent la désinformation",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261223-les-ambigu%C3%AFt%C3%A9s-de-donald-trump-sur-cuba-attisent-la-d%C3%A9sinformation"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
      "heure": "01:45",
      "texte": "Les États-Unis annoncent mener des exercices militaires près de Cuba",
      "origine": "titre",
@@ -2880,30 +2904,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-face-%C3%A0-la-menace-am%C3%A9ricaine-cuba-est-tr%C3%A8s-isol%C3%A9e-sur-le-plan-militaire"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "18:06",
-     "texte": "Washington dit mener des exercices militaires près de Cuba et annonce de nouvelles sanctions, sur fond de tensions accrues entre les deux Etats",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/22/washington-annonce-mener-des-exercices-militaires-pres-de-cuba-sur-fond-de-tensions-accrues-entre-les-deux-etats_6824554_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "05:00",
-     "texte": "Cuba, exsangue économiquement, vit sous la menace d’une intervention militaire américaine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/22/cuba-exsangue-economiquement-vit-sous-la-menace-d-une-intervention-militaire-americaine_6824405_3210.html"
       }
      ]
     }
