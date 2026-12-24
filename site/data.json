@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere": "2026-12-24T03:23:52+00:00",
-  "verification": "2026-12-24T03:23:52+00:00",
+  "genere": "2026-12-24T11:37:57+00:00",
+  "verification": "2026-12-24T11:37:57+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -87,74 +87,74 @@
    ],
    "depeches": [
     {
-     "date": "2026-12-23",
-     "heure": "23:50",
-     "texte": "EN DIRECT, guerre en Ukraine : début de la trêve de Noël entre Moscou et Kiev",
+     "date": "2026-12-24",
+     "heure": "10:59",
+     "texte": "Guerre en Ukraine : la trêve est entrée en vigueur… Le point à la mi-journée",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-debut-de-la-treve-de-noel-entre-moscou-et-kiev_6823647_3210.html"
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1765-point-conflit-ukrainien-poutine-aujourdhui-20261224"
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "heure": "23:38",
-     "texte": "« Ici, j’ai trouvé un cadre et des camarades » : en Ukraine, le 225e régiment tente de remettre les déserteurs dans le droit chemin",
+     "date": "2026-12-24",
+     "heure": "10:36",
+     "texte": "Guerre en Ukraine: dans le Donbass, une trêve de Noël pour évacuer les civils sous la menace russe",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/ici-j-ai-trouve-un-cadre-et-des-camarades-en-ukraine-le-225e-regiment-tente-de-remettre-les-deserteurs-dans-le-droit-chemin-20261223"
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/europe/20261224-guerre-en-ukraine-dans-le-donbass-une-tr%C3%AAve-de-no%C3%ABl-pour-%C3%A9vacuer-les-civils-sous-la-menace-russe"
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "heure": "22:42",
-     "texte": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé",
+     "date": "2026-12-24",
+     "heure": "10:30",
+     "texte": "La Russie accuse l'Ukraine d'avoir violé la trêve de Noël",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/voldymyr-zelensky-propose-de-prolonger-la-treve-de-noel-en-ukraine-occasion-unique-pour-une-paix-plus-durable-juge-l-ue_8342582.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "10:18",
+     "texte": "\"Peut-être que ce sera plus calme que d'habitude\" : une trêve de Noël fragile en Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/peut-etre-que-ce-sera-plus-calme-que-d-habitude-une-treve-de-noel-fragile-en-ukraine_8342672.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "10:02",
+     "texte": "Début d’une trêve de Noël fragile entre l’Ukraine et la Russie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/europe/debut-de-la-treve-de-noel-entre-la-russie-et-lukraine-apres-une-journee-de-frappes-russes-massives-20261224_MWPUINECAVA27JENYCY3CQD6T4/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "09:58",
+     "texte": "Début de la trêve de 48 heures pour Noël entre la Russie et l'Ukraine",
      "origine": "titre",
      "sources": [
       {
        "nom": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "22:29",
-     "texte": "La trêve de Noël entre la Russie et l'Ukraine a débuté après une ultime journée de bombardement",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "21:00",
-     "texte": "La Russie frappe Kiev à quelques heures de la trêve de Noël",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-frappe-kiev-a-quelques-heures-de-la-treve-de-noel_8342033.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "20:51",
-     "texte": "En Ukraine, les frappes russes se poursuivent à quelques heures du début de la trêve",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-les-frappes-russes-se-poursuivent-a-quelques-heures-du-debut-de-la-treve-ce-mercredi-soir_8342021.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-d%C3%A9but-de-la-tr%C3%AAve-de-48-heures-pour-no%C3%ABl-entre-la-russie-et-l-ukraine"
       }
      ]
     }
@@ -228,6 +228,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-24",
+     "heure": "10:04",
+     "texte": "Un an après la contestation, les Iraniens toujours étranglés par la vie chère",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-un-an-apr%C3%A8s-la-contestation-les-iraniens-toujours-%C3%A9trangl%C3%A9s-par-la-vie-ch%C3%A8re"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "03:39",
+     "texte": "L'Irak dépêche une commission à Téhéran après de nouvelles attaques contre des pétroliers",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261224-l-irak-d%C3%A9p%C3%AAche-une-commission-%C3%A0-t%C3%A9h%C3%A9ran-apr%C3%A8s-de-nouvelles-attaques-contre-des-p%C3%A9troliers"
+      }
+     ]
+    },
+    {
      "date": "2026-12-23",
      "heure": "19:00",
      "texte": "Le stade, espace de lutte féministe en Iran",
@@ -272,30 +296,6 @@
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1160059"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "10:38",
-     "texte": "Guerre au Moyen-Orient : le Hezbollah intensifie ses blocages au Liban ; Eisenkot met en garde l’Iran",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-298-moyen-orient-bilan-resume-aujourdhui-20261223"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "09:05",
-     "texte": "Gadi Eisenkot a dit à Donald Trump que l’Iran paierait un « prix très lourd » s’il utilisait des armes non conventionnelles",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/23/gadi-eisenkot-a-dit-a-donald-trump-que-l-iran-paierait-un-prix-tres-lourd-s-il-utilisait-des-armes-non-conventionnelles_6824857_3210.html"
       }
      ]
     }
@@ -506,6 +506,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-24",
+     "heure": "10:03",
+     "texte": "Au Liban, le Hezbollah annonce la suspension des manifestations pour Noël",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/24/liban-le-hezbollah-annonce-la-suspension-des-manifestations-pour-noel_6825065_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "06:22",
+     "texte": "Liban: le Hezbollah intensifie les blocages à Beyrouth et promet de poursuivre la mobilisation",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261224-liban-le-hezbollah-intensifie-les-blocages-%C3%A0-beyrouth-et-promet-de-poursuivre-la-mobilisation"
+      }
+     ]
+    },
+    {
      "date": "2026-12-23",
      "heure": "18:49",
      "texte": "Guerre au Moyen-Orient : le Hezbollah intensifie ses blocages… Ce qu’il faut retenir du mercredi 23 décembre",
@@ -550,30 +574,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/moyen-orient/20261223-liban-la-mobilisation-du-hezbollah-s-intensifie-de-nombreuses-routes-bloqu%C3%A9es-%C3%A0-beyrouth"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "09:05",
-     "texte": "Liban : des partisans du Hezbollah bloquent des routes dans Beyrouth, notamment celle menant à l’aéroport",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/23/liban-routes-bloquees-et-fumees-a-beyrouth-la-mobilisation-du-hezbollah-s-intensifie_6824856_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "08:43",
-     "texte": "Liban : la mobilisation du Hezbollah s'intensifie, l'accès à l'aéroport de Beyrouth à nouveau bloqué",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261223-liban-mobilisation-hezbollah-intensifie-acc%C3%A8s-a%C3%A9roport-beyrouth-nouveau-bloqu%C3%A9"
       }
      ]
     }
@@ -1842,6 +1842,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-24",
+     "heure": "10:13",
+     "texte": "Haïti : des habitants bloqués par les combats, l'ONU réclame une aide urgente pour 340 000 personnes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-ha%C3%AFti-habitants-bloqu%C3%A9s-carrefour-onu-r%C3%A9clame-aide-urgente-nations-unies-gangs-s%C3%A9curit%C3%A9-salvador"
+      }
+     ]
+    },
+    {
      "date": "2026-12-23",
      "heure": "23:57",
      "texte": "« J’ai juste besoin de sauver ma peau » : en Haïti, 340 000 personnes ont besoin d’une « aide urgente » face aux gangs, alerte l’ONU",
@@ -1898,18 +1910,6 @@
       {
        "nom": "Ouest-France",
        "url": "https://www.ouest-france.fr/monde/haiti/face-a-letau-de-la-violence-en-haiti-les-nations-unis-appellent-a-ouvrir-un-acces-humanitaire-pour-la-population-a16f558c-fb41-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "09:45",
-     "texte": "En Martinique, l'armée française forme des soldats haïtiens",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/france/20261218-en-martinique-l-arm%C3%A9e-fran%C3%A7aise-forme-des-soldats-ha%C3%AFtiens"
       }
      ]
     }
@@ -2699,6 +2699,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-24",
+     "heure": "06:55",
+     "texte": "Cibles d’attaques et marginalisés, les chrétiens syriens célèbrent Noël dans la peur",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/cibles-d-attaques-et-marginalises-les-chretiens-syriens-celebrent-noel-dans-la-peur-20261224"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "05:15",
+     "texte": "« Cela renforce la paix civile » : des Syriens voyagent pour réapprendre à se parler",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/cela-renforce-la-paix-civile-des-syriens-voyagent-pour-reapprendre-a-se-parler-20261223"
+      }
+     ]
+    },
+    {
      "date": "2026-12-23",
      "heure": "17:18",
      "texte": "Après la rencontre Trump-Eisenkot, Washington optimiste sur la relance du dialogue entre la Syrie et Israël",
@@ -2743,30 +2767,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/21/sur-la-cote-syrienne-alaouite-un-sentiment-d-abandon-apres-le-depart-des-soldats-russes-allies-de-l-ancien-regime-de-damas_6824094_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "22:38",
-     "texte": "En Syrie, la livre syrienne imposée à la place des dollars dans les commerces",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261220-en-syrie-la-livre-syrienne-impos%C3%A9e-%C3%A0-la-place-des-dollars-dans-les-commerces"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "19:07",
-     "texte": "Le Népal réclame \"des comptes\" à Israël après la mort de quatre Casques bleus népalais en Syrie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261219-le-n%C3%A9pal-r%C3%A9clame-des-comptes-%C3%A0-isra%C3%ABl-apr%C3%A8s-la-mort-de-quatre-casques-bleus-n%C3%A9palais-en-syrie"
       }
      ]
     }
@@ -2836,6 +2836,42 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-24",
+     "heure": "09:54",
+     "texte": "«Tout Cubain doit savoir tirer et tirer bien» : à La Havane, les civils se préparent à un assaut américain",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/tout-cubain-doit-savoir-tirer-et-tirer-bien-a-la-havane-les-civils-se-preparent-a-un-assaut-americain-20261224"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "09:21",
+     "texte": "Trump mène des exercices militaires près de Cuba sur fond de tensions accrues",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-trump-m%C3%A8ne-des-exercices-militaires-pr%C3%A8s-de-cuba-sur-fond-de-tensions-accrues"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "06:45",
+     "texte": "Faute de négociation avec Cuba, les Etats-Unis réactivent la menace militaire",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/amerique/faute-de-negociation-avec-cuba-les-etats-unis-reactivent-la-menace-militaire-20261224_MDTNVWVP3NG6FEFLWH4HHOAO5Q/"
+      }
+     ]
+    },
+    {
      "date": "2026-12-23",
      "heure": "16:40",
      "texte": "Avec leurs manœuvres militaires, les États-Unis accentuent la pression sur Cuba",
@@ -2868,42 +2904,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261223-les-ambigu%C3%AFt%C3%A9s-de-donald-trump-sur-cuba-attisent-la-d%C3%A9sinformation"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "01:45",
-     "texte": "Les États-Unis annoncent mener des exercices militaires près de Cuba",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261223-etats-unis-exercices-militaires-cuba-donald-trump-miguel-diaz-canel-intervention"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "22:26",
-     "texte": "Mobilisation populaire, désinformation et désespoir: sous la menace d'une attaque américaine, Cuba s'organise",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-mobilisation-populaire-d%C3%A9sinformation-et-d%C3%A9sespoir-sous-la-menace-d-une-attaque-am%C3%A9ricaine-cuba-s-organise"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "18:47",
-     "texte": "Cuba : Les Etats-Unis entament des exercices militaires près de Guantánamo… Une invasion est-elle imminente ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4271740-20261222-cuba-etats-unis-entament-exercices-militaires-pres-guantanamo-invasion-imminente?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -2948,6 +2948,18 @@
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-24",
+     "heure": "04:00",
+     "texte": "Au Venezuela, six mois après les séismes, des bénévoles toujours à la recherche des corps perdus de La Guaira : « Je laisserai de la place à la douleur après ma mission »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/24/au-venezuela-six-mois-apres-les-seismes-des-benevoles-toujours-a-la-recherche-des-corps-perdus-de-la-guaira-je-laisserai-de-la-place-a-la-douleur-apres-ma-mission_6825035_3210.html"
+      }
+     ]
+    },
     {
      "date": "2026-12-20",
      "heure": "16:20",
@@ -3005,18 +3017,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-cpi-deux-ex-responsables-v%C3%A9n%C3%A9zu%C3%A9liens-vis%C3%A9s-par-des-mandats-d-arr%C3%AAt"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "21:00",
-     "texte": "Est-ce l’heure de la réconciliation au Venezuela ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/venezuela/est-ce-l-heure-de-la-reconciliation-au-venezuela_8332464.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
