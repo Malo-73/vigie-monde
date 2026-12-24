@@ -1,9 +1,9 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-24T11:37:57+00:00",
-  "verification": "2026-12-24T11:37:57+00:00",
+  "genere": "2026-12-24T18:52:08+00:00",
+  "verification": "2026-12-24T18:52:08+00:00",
   "mode": "mots-cles",
-  "sources_ok": 10,
+  "sources_ok": 9,
   "sources_total": 10
  },
  "situations": [
@@ -88,8 +88,8 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-24",
-     "heure": "10:59",
-     "texte": "Guerre en Ukraine : la trêve est entrée en vigueur… Le point à la mi-journée",
+     "heure": "18:48",
+     "texte": "Guerre en Ukraine : entrée en vigueur de la trêve… Le bilan du jeudi 24 décembre",
      "origine": "titre",
      "sources": [
       {
@@ -100,44 +100,32 @@ window.VIGIE_DATA={
     },
     {
      "date": "2026-12-24",
-     "heure": "10:36",
-     "texte": "Guerre en Ukraine: dans le Donbass, une trêve de Noël pour évacuer les civils sous la menace russe",
+     "heure": "18:31",
+     "texte": "EN DIRECT, guerre en Ukraine : la Russie ne pourra pas « voler » Noël aux Ukrainiens, affirme Volodymyr Zelensky",
      "origine": "titre",
      "sources": [
       {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/europe/20261224-guerre-en-ukraine-dans-le-donbass-une-tr%C3%AAve-de-no%C3%ABl-pour-%C3%A9vacuer-les-civils-sous-la-menace-russe"
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-la-russie-ne-pourra-pas-voler-noel-aux-ukrainiens-affirme-volodymyr-zelensky_6823647_3210.html"
       }
      ]
     },
     {
      "date": "2026-12-24",
-     "heure": "10:30",
-     "texte": "La Russie accuse l'Ukraine d'avoir violé la trêve de Noël",
+     "heure": "17:36",
+     "texte": "« Ici, j’ai trouvé un cadre et des camarades » : en Ukraine, le 225e régiment tente de remettre les déserteurs dans le droit chemin",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/voldymyr-zelensky-propose-de-prolonger-la-treve-de-noel-en-ukraine-occasion-unique-pour-une-paix-plus-durable-juge-l-ue_8342582.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/ici-j-ai-trouve-un-cadre-et-des-camarades-en-ukraine-le-225e-regiment-tente-de-remettre-les-deserteurs-dans-le-droit-chemin-20261223"
       }
      ]
     },
     {
      "date": "2026-12-24",
-     "heure": "10:18",
-     "texte": "\"Peut-être que ce sera plus calme que d'habitude\" : une trêve de Noël fragile en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/peut-etre-que-ce-sera-plus-calme-que-d-habitude-une-treve-de-noel-fragile-en-ukraine_8342672.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "10:02",
-     "texte": "Début d’une trêve de Noël fragile entre l’Ukraine et la Russie",
+     "heure": "16:44",
+     "texte": "Début d’une trêve de Noël fragile entre l’Ukraine et la Russie, des violations évoquées de part et d’autre",
      "origine": "titre",
      "sources": [
       {
@@ -148,13 +136,25 @@ window.VIGIE_DATA={
     },
     {
      "date": "2026-12-24",
-     "heure": "09:58",
-     "texte": "Début de la trêve de 48 heures pour Noël entre la Russie et l'Ukraine",
+     "heure": "16:39",
+     "texte": "La trêve de Noël est entrée en vigueur dans une Ukraine épuisée par la guerre",
      "origine": "titre",
      "sources": [
       {
        "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-d%C3%A9but-de-la-tr%C3%AAve-de-48-heures-pour-no%C3%ABl-entre-la-russie-et-l-ukraine"
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-la-tr%C3%AAve-de-no%C3%ABl-est-entr%C3%A9e-en-vigueur-dans-une-ukraine-%C3%A9puis%C3%A9e-par-la-guerre"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "16:36",
+     "texte": "La Thaïlande réclame l'aide de Moscou pour retrouver ses ressortissants engagés dans l'armée russe en Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-la-tha%C3%AFlande-r%C3%A9clame-l-aide-de-moscou-pour-retrouver-ses-ressortissants-engag%C3%A9s-dans-l-arm%C3%A9e-russe-en-ukraine"
       }
      ]
     }
@@ -229,73 +229,73 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-24",
-     "heure": "10:04",
-     "texte": "Un an après la contestation, les Iraniens toujours étranglés par la vie chère",
+     "heure": "18:44",
+     "texte": "Emmanuel Macron demande au président iranien de cesser les « actions hostiles » contre la France, Téhéran dément",
      "origine": "titre",
      "sources": [
       {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-un-an-apr%C3%A8s-la-contestation-les-iraniens-toujours-%C3%A9trangl%C3%A9s-par-la-vie-ch%C3%A8re"
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france-20261224"
       }
      ]
     },
     {
      "date": "2026-12-24",
-     "heure": "03:39",
-     "texte": "L'Irak dépêche une commission à Téhéran après de nouvelles attaques contre des pétroliers",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261224-l-irak-d%C3%A9p%C3%AAche-une-commission-%C3%A0-t%C3%A9h%C3%A9ran-apr%C3%A8s-de-nouvelles-attaques-contre-des-p%C3%A9troliers"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "19:00",
-     "texte": "Le stade, espace de lutte féministe en Iran",
+     "heure": "18:29",
+     "texte": "Emmanuel Macron annonce avoir demandé au président iranien de faire cesser \"impérativement\" les \"actions hostiles\" contre la France",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/iran/le-stade-espace-de-lutte-feministe-en-iran_8341637.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "heure": "14:25",
-     "texte": "Nvidia fragilisé par une enquête du \"New York Times\" sur la présence de ses puces dans des drones iraniens",
+     "date": "2026-12-24",
+     "heure": "15:40",
+     "texte": "Un pétrolier frappé par un \"projectile d'origine inconnue\" près du détroit d'Ormuz, deux marins indiens portés disparus",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/internet/nvidia/nvidia-fragilise-par-une-enquete-du-new-york-times-sur-la-presence-de-ses-puces-dans-des-drones-iraniens_8341535.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/un-petrolier-frappe-par-un-projectile-d-origine-inconnue-pres-d-oman-deux-marins-indiens-portes-disparus_8343050.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "heure": "12:03",
-     "texte": "«Nous devons nous préparer à un scénario de reprise à haute intensité» : face au conflit en Iran, l’armée française se tient prête à Al-Dhafra",
+     "date": "2026-12-24",
+     "heure": "14:45",
+     "texte": "Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/nous-devons-nous-preparer-a-un-scenario-de-reprise-a-haute-intensite-face-au-conflit-en-iran-l-armee-francaise-se-tient-prete-a-al-dhafra-20261223"
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html"
       }
      ]
     },
     {
-     "date": "2026-12-23",
-     "heure": "12:00",
-     "texte": "Iran : un an après le soulèvement populaire, la répression s’intensifie",
+     "date": "2026-12-24",
+     "heure": "14:19",
+     "texte": "Emmanuel Macron presse le président iranien de faire cesser les \"actions hostiles\" contre la France",
      "origine": "titre",
      "sources": [
       {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160059"
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "14:13",
+     "texte": "Le président iranien sommé de cesser les « actions hostiles » contre la France, par Emmanuel Macron",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4272012-20261224-president-iranien-somme-cesser-actions-hostiles-contre-france-emmanuel-macron?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -365,6 +365,54 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-24",
+     "heure": "16:55",
+     "texte": "Une maille à l’endroit, une maille à l’envers : ces Bretonnes tricotent pour les enfants de Gaza et pour ceux d’ici",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/bretagne/quimperle-29300/une-maille-a-lendroit-une-maille-a-lenvers-ces-bretonnes-tricotent-pour-les-enfants-de-gaza-et-pour-ceux-dici-eae43c56-fee7-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "15:45",
+     "texte": "Espagne : Quatre dirigeants d’une ONG propalestinienne arrêtés pour financement présumé du Hamas",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/espagne/4272036-20261224-espagne-quatre-dirigeants-ong-propalestinienne-arretes-financement-presume-hamas?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "14:19",
+     "texte": "La détresse des palestiniens à Gaza submergés par les intempéries",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-la-d%C3%A9tresse-des-palestiniens-%C3%A0-gaza-submerg%C3%A9s-par-les-intemp%C3%A9ries"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "12:55",
+     "texte": "La police espagnole a arrêté quatre membres d'une ONG soupçonnée de financer le Hamas",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/espagne/la-police-espagnole-a-arrete-quatre-membres-d-une-ong-soupconnee-de-financer-le-hamas_8342882.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
      "date": "2026-12-23",
      "heure": "17:16",
      "texte": "VRAI OU FAUX. Le ministre des Affaires étrangères français, Jean-Noël Barrot, est-il vraiment entré dans Gaza ?",
@@ -385,54 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/palestine/gaza/a-gaza-ils-ont-besoin-de-tout-le-cardinal-pierbattista-pizzaballa-lance-un-nouvel-appel-a-la-solidarite-internationale_8341709.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "15:36",
-     "texte": "«Je veux devenir ingénieur et tout reconstruire» : à Gaza, un orphelinat pour couver les rêves des enfants qui ont tout perdu",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/je-veux-devenir-ingenieur-et-tout-reconstruire-a-gaza-un-orphelinat-pour-couver-les-reves-des-enfants-qui-ont-tout-perdu-20261223_BBLOLLP5DVBMTP54OEOHKGUZM4/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "13:25",
-     "texte": "Vraie-fausse entrée dans la bande de Gaza : Jean-Noël Barrot maintient sa version et se dit victime d’un «torrent de haine»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/vraie-fausse-entree-dans-la-bande-de-gaza-jean-noel-barrot-maintient-sa-version-et-se-dit-victime-dun-torrent-de-haine-20261223_FTSXTPH23VC7VLI6LOD6L4BZUA/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "11:53",
-     "texte": "Gaza: 43 Palestiniens évacués lors de la visite de Jean-Noël Barrot à Kerem Shalom",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261223-gaza-43-palestiniens-%C3%A9vacu%C3%A9s-lors-de-la-visite-de-jean-no%C3%ABl-barrot-%C3%A0-kerem-shalom"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "10:43",
-     "texte": "Israël doit rompre avec le jusqu’au-boutisme de Benyamin Nétanyahou à Gaza",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/idees/article/2026/12/23/israel-doit-rompre-avec-le-jusqu-au-boutisme-de-benyamin-netanyahou-a-gaza_6824865_3232.html"
       }
      ]
     }
@@ -507,6 +507,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-24",
+     "heure": "15:01",
+     "texte": "Dans le sud du Liban, le dernier Noël des casques bleus dans un village chrétien",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/24/au-liban-sud-le-dernier-noel-des-casques-bleus-dans-un-village-chretien_6825100_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
      "heure": "10:03",
      "texte": "Au Liban, le Hezbollah annonce la suspension des manifestations pour Noël",
      "origine": "titre",
@@ -562,18 +574,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/videos/video/2026/12/23/sud-liban-pourquoi-le-retrait-de-la-finul-inquiete-t-il-autant_6824908_1669088.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "11:26",
-     "texte": "Liban: la mobilisation du Hezbollah s'intensifie, de nombreuses routes bloquées à Beyrouth",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261223-liban-la-mobilisation-du-hezbollah-s-intensifie-de-nombreuses-routes-bloqu%C3%A9es-%C3%A0-beyrouth"
       }
      ]
     }
@@ -642,6 +642,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-24",
+     "heure": "17:29",
+     "texte": "Au Yémen, les houthistes s’emparent du mont Al-Arous, surplombant la ville-clé de Taëz",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-22",
      "heure": "17:38",
      "texte": "Au Yémen, une frappe saoudienne près de Sanaa fait au moins 19 morts et 35 blessés",
@@ -698,18 +710,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/au-yemen-au-coeur-des-derniers-bastions-qui-resistent-a-la-puissante-armee-des-rebelles-houthis-le-recit-des-envoyees-speciales-du-figaro-magazine-20261218"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "09:15",
-     "texte": "Arabie saoudite: les Houthis ciblent un site gazier du port de Jeddah, au bord de la mer Rouge",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261220-arabie-saoudite-les-houthis-ciblent-un-site-gazier-du-port-de-jeddah-au-bord-de-la-mer-rouge"
       }
      ]
     }
@@ -1199,6 +1199,54 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-24",
+     "heure": "18:08",
+     "texte": "Le Nigéria ferme sa frontière avec le Niger face à l'afflux des réfugiés Mahamid",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-nig%C3%A9ria-ferme-sa-fronti%C3%A8re-avec-le-niger-face-%C3%A0-l-afflux-des-r%C3%A9fugi%C3%A9s-mahamid"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "15:52",
+     "texte": "Au moins 30 personnes tués par des «hommes armés» non identifiés dans l’est du Burkina Faso",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/afrique/au-moins-30-personnes-tues-par-des-hommes-armes-non-identifies-dans-lest-du-burkina-faso-20261224_4437QCFNW5BP7JA5LR7ZPDNLII/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "13:41",
+     "texte": "Burkina Faso : au moins 30 civils ont été tués par des « hommes armés » dans l’est du pays",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/burkina-faso-au-moins-30-civils-ont-ete-tues-par-des-hommes-armes-dans-l-est-du-pays-20261224"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "11:41",
+     "texte": "Détention de Moussa Kaka au Niger: «Après quatre mois, on ne sait rien sur son état de santé»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261224-d%C3%A9tentiond%C3%A9tention-de-moussa-kaka-au-niger-apr%C3%A8s-quatre-mois-on-ne-sait-rien-sur-son-%C3%A9tat-de-sant%C3%A9-de-moussa-kaka-au-niger-apr%C3%A8s-quatre-mois-on-ne-sait-rien-sur-son-%C3%A9tat-de-sant%C3%A9"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
      "heure": "00:24",
      "texte": "Burkina Faso: un troisième sommet de l'AES entre renforcement de la coopération et bronca pour l'Europe",
      "origine": "titre",
@@ -1218,54 +1266,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261223-l-alliance-des-%C3%A9tats-du-sahel-tient-son-troisi%C3%A8me-sommet-sur-fond-d-ins%C3%A9curit%C3%A9-r%C3%A9gionale"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "16:46",
-     "texte": "«Les policiers ont confisqué nos cartes d’identité et nous ont ordonné de partir» : les Arabes Mahamid chassés du Niger",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/afrique/les-policiers-ont-confisque-nos-cartes-didentite-et-nous-ont-ordonne-de-partir-les-arabes-mahamid-chasses-du-niger-20261222_OTB6YCAGWBAXHGLDUL6ZLOOEFM/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "12:33",
-     "texte": "Nigeria: des postes-frontières avec le Niger fermés pour stopper des nomades arabes Mahamid",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261222-nigeria-des-postes-fronti%C3%A8res-avec-le-niger-ferm%C3%A9s-pour-stopper-des-nomades-arabes-mahamid"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "17:50",
-     "texte": "Mali : 22 associations et ONG locales interdites par les autorités",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-mali-22-associations-et-ong-locales-interdites-par-les-autorit%C3%A9s"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "22:22",
-     "texte": "La junte malienne interdit les ONG critiques des autorités",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261220-la-junte-malienne-interdit-les-ong-critiques-des-autorit%C3%A9s"
       }
      ]
     }
@@ -1468,6 +1468,30 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-24",
+     "heure": "14:39",
+     "texte": "Au moins 27 morts dans un attentat-suicide au Pakistan",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/asie-pacifique/au-moins-27-morts-dans-un-attentat-suicide-au-pakistan-20261224_E53EMFBAQVHWPDWK55BC5JWWJE/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "13:53",
+     "texte": "Pakistan : Ce que l’on sait de l’attentat-suicide qui a fait au moins 27 morts",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4272009-20261224-pakistan-sait-attentat-suicide-fait-moins-27-morts?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
      "heure": "03:06",
      "texte": "Au moins une dizaine de morts en Afghanistan, parmi eux des enfants, dans des frappes pakistanaises",
      "origine": "titre",
@@ -1511,30 +1535,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/entre-pakistan-et-afghanistan-le-conflit-s-envenime-encore-20261210"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "18:34",
-     "texte": "Afghanistan: les talibans revendiquent une frappe contre les renseignements pakistanais, Islamabad dément",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261209-afghanistan-les-talibans-revendiquent-une-frappe-contre-les-renseignements-pakistanais-islamabad-d%C3%A9ment"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "16:47",
-     "texte": "Après la prise d’otages meurtrière au Baloutchistan, les accusations du Pakistan contre l’Afghanistan et l’Inde",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/09/apres-la-prise-d-otages-meurtriere-au-baloutchistan-les-accusations-du-pakistan-contre-l-afghanistan-et-l-inde_6819820_3210.html"
       }
      ]
     }
@@ -1596,6 +1596,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-24",
+     "heure": "11:41",
+     "texte": "Le chef des droits de l'homme de l'ONU \"consterné\" par le plan américain d'expulsion de réfugiés somaliens",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/usa/le-chef-des-droits-de-l-homme-de-l-onu-consterne-par-le-plan-americain-d-expulsion-de-refugies-somaliens_8342822.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
      "heure": "01:26",
      "texte": "Aux Etats-Unis, un juge donne un répit aux réfugiés somaliens en suspendant leur expulsion voulue par l’administration Trump",
      "origine": "titre",
@@ -1651,18 +1663,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-somalie-des-bijoux-en-or-en-garantie-pour-obtenir-un-pr%C3%AAt-bancaire"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "12:00",
-     "texte": "Somalie : plus de 30.000 personnes déplacées par les affrontements à Baidoa",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160025"
       }
      ]
     }
@@ -2174,6 +2174,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-24",
+     "heure": "13:42",
+     "texte": "La Chine poursuit son travail de sape anti-Taïwan dans les Caraïbes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/la-chine-poursuit-son-travail-de-sape-anti-taiwan-dans-les-caraibes-20261224"
+      }
+     ]
+    },
     {
      "date": "2026-12-16",
      "heure": "13:50",
@@ -2700,6 +2712,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-24",
+     "heure": "17:48",
+     "texte": "En Syrie, l'explosion d'une voiture à Damas fait trois morts et sept blessés",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/revolte-en-syrie/en-syrie-l-explosion-d-une-voiture-a-damas-fait-trois-morts-et-sept-blesses_8343326.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
      "heure": "06:55",
      "texte": "Cibles d’attaques et marginalisés, les chrétiens syriens célèbrent Noël dans la peur",
      "origine": "titre",
@@ -2755,18 +2779,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/societe/article/2026/12/22/djihadisme-proces-requis-pour-margaux-dubreuil-figure-des-revenantes-francaises-de-syrie_6824500_3224.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "15:30",
-     "texte": "Syrie : sur la côte, le sentiment d’abandon de la population alaouite après le départ des soldats russes, alliés de l’ancien régime de Damas",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/21/sur-la-cote-syrienne-alaouite-un-sentiment-d-abandon-apres-le-depart-des-soldats-russes-allies-de-l-ancien-regime-de-damas_6824094_3210.html"
       }
      ]
     }
@@ -2837,6 +2849,42 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-24",
+     "heure": "17:30",
+     "texte": "VIDÉO. Doit-on s'attendre à une intervention des États-Unis à Cuba ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/cuba/video-doit-on-s-attendre-a-une-intervention-des-etats-unis-a-cuba-1bedee2b-3c5f-4346-b4b8-30edab146052?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "14:37",
+     "texte": "Les États-Unis mènent des exercices militaires près de Cuba sur fond de tensions",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-les-%C3%A9tats-unis-m%C3%A8nent-des-exercices-militaires-pr%C3%A8s-de-cuba-sur-fond-de-tensions"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "13:24",
+     "texte": "Parmi les options contre Cuba, Donald Trump évoque «l’étranglement lent d’un boa constrictor» contre l’île communiste",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/parmi-les-options-contre-cuba-donald-trump-evoque-l-etranglement-lent-d-un-boa-constrictor-contre-l-ile-communiste-20261224"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
      "heure": "09:54",
      "texte": "«Tout Cubain doit savoir tirer et tirer bien» : à La Havane, les civils se préparent à un assaut américain",
      "origine": "titre",
@@ -2868,42 +2916,6 @@ window.VIGIE_DATA={
       {
        "nom": "Libération",
        "url": "https://www.liberation.fr/international/amerique/faute-de-negociation-avec-cuba-les-etats-unis-reactivent-la-menace-militaire-20261224_MDTNVWVP3NG6FEFLWH4HHOAO5Q/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "16:40",
-     "texte": "Avec leurs manœuvres militaires, les États-Unis accentuent la pression sur Cuba",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/avec-leurs-manouvres-militaires-les-etats-unis-accentuent-la-pression-sur-cuba-20261223"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "08:30",
-     "texte": "Cuba : « Donald Trump continue de caresser l’idée de réussir là où ses prédécesseurs se sont cassé les dents »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/idees/article/2026/12/23/cuba-donald-trump-continue-de-caresser-l-idee-de-reussir-la-ou-ses-predecesseurs-se-sont-casse-les-dents_6824852_3232.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "06:00",
-     "texte": "Les ambiguïtés de Donald Trump sur Cuba attisent la désinformation",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261223-les-ambigu%C3%AFt%C3%A9s-de-donald-trump-sur-cuba-attisent-la-d%C3%A9sinformation"
       }
      ]
     }
@@ -2948,6 +2960,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-24",
+     "heure": "18:14",
+     "texte": "Au Venezuela, le double séisme de juin a fait 34 800 morts, selon une étude probabiliste",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/venezuela/au-venezuela-le-double-seisme-de-juin-a-fait-34-800-morts-selon-une-etude-probabiliste_8343359.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
     {
      "date": "2026-12-24",
      "heure": "04:00",
@@ -3005,18 +3029,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/17/la-cour-penale-internationale-rend-public-des-mandats-d-arret-contre-deux-hauts-responsables-venezueliens-proches-de-l-ex-president-maduro_6822604_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "14:58",
-     "texte": "CPI: deux ex-responsables vénézuéliens visés par des mandats d'arrêt",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-cpi-deux-ex-responsables-v%C3%A9n%C3%A9zu%C3%A9liens-vis%C3%A9s-par-des-mandats-d-arr%C3%AAt"
       }
      ]
     }
