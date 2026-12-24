@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere": "2026-12-23T23:08:07+00:00",
-  "verification": "2026-12-23T23:08:07+00:00",
+  "genere": "2026-12-24T03:23:52+00:00",
+  "verification": "2026-12-24T03:23:52+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,7 +88,19 @@
    "depeches": [
     {
      "date": "2026-12-23",
-     "heure": "22:51",
+     "heure": "23:50",
+     "texte": "EN DIRECT, guerre en Ukraine : début de la trêve de Noël entre Moscou et Kiev",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-debut-de-la-treve-de-noel-entre-moscou-et-kiev_6823647_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "23:38",
      "texte": "« Ici, j’ai trouvé un cadre et des camarades » : en Ukraine, le 225e régiment tente de remettre les déserteurs dans le droit chemin",
      "origine": "titre",
      "sources": [
@@ -143,18 +155,6 @@
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-les-frappes-russes-se-poursuivent-a-quelques-heures-du-debut-de-la-treve-ce-mercredi-soir_8342021.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "19:50",
-     "texte": "EN DIRECT, guerre en Ukraine : début de la trêve de Noël entre Moscou et Kiev",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-cessez-le-feu-devrait-commencer-mercredi-a-23-heures_6823647_3210.html"
       }
      ]
     }
@@ -1198,6 +1198,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-24",
+     "heure": "00:24",
+     "texte": "Burkina Faso: un troisième sommet de l'AES entre renforcement de la coopération et bronca pour l'Europe",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261224-burkina-faso-un-troisi%C3%A8me-sommet-de-l-aes-entre-renforcement-de-la-coop%C3%A9ration-et-bronca-pour-l-europe"
+      }
+     ]
+    },
+    {
      "date": "2026-12-23",
      "heure": "09:03",
      "texte": "L'Alliance des États du Sahel tient son troisième sommet sur fond d'insécurité régionale",
@@ -1254,18 +1266,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261220-la-junte-malienne-interdit-les-ong-critiques-des-autorit%C3%A9s"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "18:25",
-     "texte": "Mali: dix civils d'une même famille tués par un drone, l'armée et Africa Corps mis en cause",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261220-mali-dix-civils-d-une-m%C3%AAme-famille-tu%C3%A9s-par-un-drone-l-arm%C3%A9e-et-africa-corps-mis-en-cause"
       }
      ]
     }
@@ -1467,6 +1467,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-24",
+     "heure": "03:06",
+     "texte": "Au moins une dizaine de morts en Afghanistan, parmi eux des enfants, dans des frappes pakistanaises",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/afghanistan/au-moins-une-dizaine-de-morts-en-afghanistan-parmi-eux-des-enfants-dans-des-frappes-pakistanaises-sur-fonds-de-tensions-politiques-5acaa9fe-ff44-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-23",
      "heure": "13:20",
      "texte": "Afghanistan: des frappes pakistanaises font plusieurs morts dans la province de Paktika",
@@ -1523,18 +1535,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/09/apres-la-prise-d-otages-meurtriere-au-baloutchistan-les-accusations-du-pakistan-contre-l-afghanistan-et-l-inde_6819820_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "heure": "23:52",
-     "texte": "L'Afghanistan dit avoir lancé des frappes aériennes de représailles sur le Pakistan",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/asie-pacifique/20261208-afghanistan-lance-frappes-aeriennes-sur-pakistan-defense-represailles-renseignements"
       }
      ]
     }
@@ -1595,6 +1595,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-24",
+     "heure": "01:26",
+     "texte": "Aux Etats-Unis, un juge donne un répit aux réfugiés somaliens en suspendant leur expulsion voulue par l’administration Trump",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-un-juge-donne-un-repit-aux-refugies-somaliens-en-suspendant-leur-expulsion-voulue-par-l-administration-trump_6824965_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-19",
      "heure": "17:42",
      "texte": "États-Unis: l'administration Trump ouvre la voie à l'expulsion de milliers de réfugiés somaliens",
@@ -1651,18 +1663,6 @@
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1160025"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "12:47",
-     "texte": "Somalie : l’incertitude plane sur Baidoa, après les combats",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-somalie-l-incertitude-plane-sur-baidoa-apr%C3%A8s-les-combats"
       }
      ]
     }
@@ -1843,6 +1843,18 @@
    "depeches": [
     {
      "date": "2026-12-23",
+     "heure": "23:57",
+     "texte": "« J’ai juste besoin de sauver ma peau » : en Haïti, 340 000 personnes ont besoin d’une « aide urgente » face aux gangs, alerte l’ONU",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/haiti/jai-juste-besoin-de-sauver-ma-peau-en-haiti-340-000-personnes-ont-besoin-dune-aide-urgente-face-aux-gangs-alerte-lonu-7df397f4-ff28-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
      "heure": "12:00",
      "texte": "Haïti : à Carrefour, des milliers d’habitants pris au piège des violences armées",
      "origine": "titre",
@@ -1898,18 +1910,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/france/20261218-en-martinique-l-arm%C3%A9e-fran%C3%A7aise-forme-des-soldats-ha%C3%AFtiens"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "16:37",
-     "texte": "Haïtiens expulsés des États-Unis: «Dans de telles conditions, il est difficile de reconstruire sa vie»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261216-ha%C3%AFtiens-expuls%C3%A9s-des-%C3%A9tats-unis-dans-de-telles-conditions-il-est-difficile-de-reconstruire-sa-vie"
       }
      ]
     }
@@ -3113,7 +3113,7 @@
    "sauf": [],
    "duree": "ponctuel",
    "origine": "initial",
-   "archivee": false,
+   "archivee": true,
    "evenements": [
     {
      "date": "2026-12-02",
