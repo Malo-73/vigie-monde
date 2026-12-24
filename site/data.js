@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-24T18:52:08+00:00",
-  "verification": "2026-12-24T18:52:08+00:00",
+  "genere": "2026-12-24T23:32:04+00:00",
+  "verification": "2026-12-24T23:32:04+00:00",
   "mode": "mots-cles",
   "sources_ok": 9,
   "sources_total": 10
@@ -88,6 +88,42 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-24",
+     "heure": "22:36",
+     "texte": "EN DIRECT, guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-feu provisoire globalement respecté",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-l-ukraine-celebre-un-cinquieme-noel-en-temps-de-guerre-au-c-ur-d-un-cessez-le-feu-provisoire-globalement-respecte_6823647_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "21:29",
+     "texte": "Guerre en Ukraine : un Noël particulier sur le front",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-noel-particulier-sur-le-front_8343383.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "19:34",
+     "texte": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté, malgré des violations",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
      "heure": "18:48",
      "texte": "Guerre en Ukraine : entrée en vigueur de la trêve… Le bilan du jeudi 24 décembre",
      "origine": "titre",
@@ -119,42 +155,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/ici-j-ai-trouve-un-cadre-et-des-camarades-en-ukraine-le-225e-regiment-tente-de-remettre-les-deserteurs-dans-le-droit-chemin-20261223"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "16:44",
-     "texte": "Début d’une trêve de Noël fragile entre l’Ukraine et la Russie, des violations évoquées de part et d’autre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/europe/debut-de-la-treve-de-noel-entre-la-russie-et-lukraine-apres-une-journee-de-frappes-russes-massives-20261224_MWPUINECAVA27JENYCY3CQD6T4/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "16:39",
-     "texte": "La trêve de Noël est entrée en vigueur dans une Ukraine épuisée par la guerre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-la-tr%C3%AAve-de-no%C3%ABl-est-entr%C3%A9e-en-vigueur-dans-une-ukraine-%C3%A9puis%C3%A9e-par-la-guerre"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "16:36",
-     "texte": "La Thaïlande réclame l'aide de Moscou pour retrouver ses ressortissants engagés dans l'armée russe en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-la-tha%C3%AFlande-r%C3%A9clame-l-aide-de-moscou-pour-retrouver-ses-ressortissants-engag%C3%A9s-dans-l-arm%C3%A9e-russe-en-ukraine"
       }
      ]
     }
@@ -229,6 +229,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-24",
+     "heure": "18:56",
+     "texte": "Emmanuel Macron demande au président iranien de cesser les «actions hostiles» contre la France",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261224-emmanuel-macron-demande-au-pr%C3%A9sident-iranien-de-cesser-les-actions-hostiles-contre-la-france"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
      "heure": "18:44",
      "texte": "Emmanuel Macron demande au président iranien de cesser les « actions hostiles » contre la France, Téhéran dément",
      "origine": "titre",
@@ -284,18 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "14:13",
-     "texte": "Le président iranien sommé de cesser les « actions hostiles » contre la France, par Emmanuel Macron",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4272012-20261224-president-iranien-somme-cesser-actions-hostiles-contre-france-emmanuel-macron?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -1054,6 +1054,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-24",
+     "heure": "22:38",
+     "texte": "En RDC, des patients et des soignants fuient les combats dans le Sud-Kivu, selon Médecin sans frontières",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/republique-democratique-du-congo/en-rdc-des-patients-et-des-soignants-fuient-les-combats-dans-le-sud-kivu-selon-medecin-sans-frontieres-1b4403ee-ffe3-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-23",
      "heure": "17:39",
      "texte": "RD Congo : des centaines de personnes exposées à la radioactivité des mines",
@@ -1110,18 +1122,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261221-rdc-kinshasa-d%C3%A9bute-sa-m%C3%A9diation-pour-le-retour-d-exil%C3%A9s-politiques-et-politico-militaires-tchadiens"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "21:43",
-     "texte": "RDC: intenses combats à Sange, au nord d'Uvira, entre l'armée et les rebelles du FRN",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261220-rdc-intenses-combats-%C3%A0-sange-au-nord-d-uvira-entre-l-arm%C3%A9e-et-les-rebelles-du-frn"
       }
      ]
     }
@@ -2712,6 +2712,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-24",
+     "heure": "21:33",
+     "texte": "Syrie: l'explosion d'une voiture fait trois morts et sept blessés à Damas",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261224-syrie-l-explosion-d-une-voiture-fait-trois-morts-et-sept-bless%C3%A9s-%C3%A0-damas"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
      "heure": "17:48",
      "texte": "En Syrie, l'explosion d'une voiture à Damas fait trois morts et sept blessés",
      "origine": "titre",
@@ -2767,18 +2779,6 @@ window.VIGIE_DATA={
       {
        "nom": "Libération",
        "url": "https://www.liberation.fr/international/amerique/iran-syrie-et-netanyahou-ce-quil-faut-retenir-de-la-rencontre-entre-trump-et-eisenkot-20261223_ZCZOAJ3HM5AGJHGXPGBUXVCHSA/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "11:38",
-     "texte": "Procès requis pour Margaux Dubreuil, figure des « revenantes » françaises de Syrie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/societe/article/2026/12/22/djihadisme-proces-requis-pour-margaux-dubreuil-figure-des-revenantes-francaises-de-syrie_6824500_3224.html"
       }
      ]
     }
@@ -2849,6 +2849,66 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-24",
+     "heure": "21:27",
+     "texte": "Cuba : Trump décidera dans les « prochaines semaines » d’une éventuelle intervention militaire",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/etats-unis/4272060-20261224-cuba-trump-decidera-prochaines-semaines-eventuelle-intervention-militaire?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "19:53",
+     "texte": "Trump décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "19:39",
+     "texte": "Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "19:34",
+     "texte": "Donald Trump affirme qu'il décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_8343401.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "19:33",
+     "texte": "Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire contre Cuba",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/etats-unis/donald-trump-dit-quil-decidera-dans-les-prochaines-semaines-dune-eventuelle-intervention-militaire-contre-cuba-04e31058-ffd0-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
      "heure": "17:30",
      "texte": "VIDÉO. Doit-on s'attendre à une intervention des États-Unis à Cuba ?",
      "origine": "titre",
@@ -2856,66 +2916,6 @@ window.VIGIE_DATA={
       {
        "nom": "Ouest-France",
        "url": "https://www.ouest-france.fr/monde/cuba/video-doit-on-s-attendre-a-une-intervention-des-etats-unis-a-cuba-1bedee2b-3c5f-4346-b4b8-30edab146052?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "14:37",
-     "texte": "Les États-Unis mènent des exercices militaires près de Cuba sur fond de tensions",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-les-%C3%A9tats-unis-m%C3%A8nent-des-exercices-militaires-pr%C3%A8s-de-cuba-sur-fond-de-tensions"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "13:24",
-     "texte": "Parmi les options contre Cuba, Donald Trump évoque «l’étranglement lent d’un boa constrictor» contre l’île communiste",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/parmi-les-options-contre-cuba-donald-trump-evoque-l-etranglement-lent-d-un-boa-constrictor-contre-l-ile-communiste-20261224"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "09:54",
-     "texte": "«Tout Cubain doit savoir tirer et tirer bien» : à La Havane, les civils se préparent à un assaut américain",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/tout-cubain-doit-savoir-tirer-et-tirer-bien-a-la-havane-les-civils-se-preparent-a-un-assaut-americain-20261224"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "09:21",
-     "texte": "Trump mène des exercices militaires près de Cuba sur fond de tensions accrues",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-trump-m%C3%A8ne-des-exercices-militaires-pr%C3%A8s-de-cuba-sur-fond-de-tensions-accrues"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "06:45",
-     "texte": "Faute de négociation avec Cuba, les Etats-Unis réactivent la menace militaire",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/faute-de-negociation-avec-cuba-les-etats-unis-reactivent-la-menace-militaire-20261224_MDTNVWVP3NG6FEFLWH4HHOAO5Q/"
       }
      ]
     }
@@ -2960,6 +2960,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-24",
+     "heure": "19:39",
+     "texte": "Séismes au Venezuela: une étude estime à 34 800 le nombre de victimes, loin du bilan officiel",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261224-s%C3%A9ismes-au-venezuela-une-%C3%A9tude-estime-%C3%A0-34-800-le-nombre-de-victimes-loin-du-bilan-officiel"
+      }
+     ]
+    },
     {
      "date": "2026-12-24",
      "heure": "18:14",
@@ -3017,18 +3029,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261218-la-colombie-a-expuls%C3%A9-plus-d-un-millier-d-%C3%A9trangers-en-quatre-mois-en-majorit%C3%A9-des-v%C3%A9n%C3%A9zu%C3%A9liens"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "17:49",
-     "texte": "La Cour pénale internationale rend publics des mandats d’arrêt contre deux hauts responsables vénézuéliens proches de l’ex-président Maduro",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/17/la-cour-penale-internationale-rend-public-des-mandats-d-arret-contre-deux-hauts-responsables-venezueliens-proches-de-l-ex-president-maduro_6822604_3210.html"
       }
      ]
     }
