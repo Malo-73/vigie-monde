@@ -1,9 +1,9 @@
 {
  "meta": {
-  "genere": "2026-12-25T13:58:00+00:00",
-  "verification": "2026-12-25T13:58:00+00:00",
+  "genere": "2026-12-25T19:55:32+00:00",
+  "verification": "2026-12-25T19:55:32+00:00",
   "mode": "mots-cles",
-  "sources_ok": 9,
+  "sources_ok": 10,
   "sources_total": 10
  },
  "situations": [
@@ -88,6 +88,66 @@
    "depeches": [
     {
      "date": "2026-12-25",
+     "heure": "19:00",
+     "texte": "À Odessa, pendant la trêve de Noël, les Ukrainiens s’efforcent de profiter « d’une vie normale comme avant la guerre » : le récit de l’envoyée spéciale du Figaro",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/a-odessa-pendant-la-treve-de-noel-les-ukrainiens-s-efforcent-de-profiter-d-une-vie-normale-comme-avant-la-guerre-le-recit-de-l-envoyee-speciale-du-figaro-20261225"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "heure": "16:05",
+     "texte": "EN DIRECT, guerre en Ukraine : la Finlande convoque l’ambassadeur russe après la « grave et exceptionnelle violation » de son espace aérien",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-l-otan-promet-de-renforcer-la-defense-du-flanc-est-de-l-europe-apres-qu-un-missile-probablement-russe-a-ete-abattu-mercredi-au-dessus-de-la-finlande_6823647_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "heure": "14:30",
+     "texte": "En Ukraine, les 48 heures de trêve pour Noël touchent à leur fin",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-en-ukraine-les-48-heures-de-tr%C3%AAve-pour-no%C3%ABl-touchent-%C3%A0-leur-fin"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "heure": "14:28",
+     "texte": "En images : le pape prie pour la fin des « ténèbres » à Gaza, au Soudan et en Ukraine dans sa bénédiction de Noël",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/video/2026/12/25/en-images-le-pape-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine-dans-sa-benediction-de-noel_6825274_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "heure": "14:23",
+     "texte": "Guerre en Ukraine : quelles sont les violations de la trêve de Noël dénoncées par Moscou et Kiev ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-quelles-sont-les-violations-de-la-treve-de-noel-denoncees-par-moscou-et-kiev_8344262.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
      "heure": "13:52",
      "texte": "DIRECT. L'Ukraine et la Russie dénoncent des violations de la trêve de Noël, qui prend fin dans quelques heures",
      "origine": "titre",
@@ -95,66 +155,6 @@
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "13:34",
-     "texte": "Le pape Léon XIV prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/monde/20261225-le-pape-l%C3%A9on-xiv-prie-pour-gaza-l-ukraine-et-le-soudan-lors-de-sa-b%C3%A9n%C3%A9diction-de-no%C3%ABl"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "13:30",
-     "texte": "Le Pape Léon XIV appelle à la \"fin des ténèbres\" à Gaza, au Soudan et en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-pape-l%C3%A9on-xiv-appelle-%C3%A0-la-fin-des-t%C3%A9n%C3%A8bres-%C3%A0-gaza-au-soudan-et-en-ukraine"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "13:28",
-     "texte": "Bénédiction urbi et orbi : à Noël, Léon XIV alerte sur le sort des enfants d’Ukraine, de Gaza et du Soudan",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/religion/a-noel-leon-xiv-alerte-sur-le-sort-des-enfants-d-ukraine-de-gaza-et-du-soudan-20261225"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "12:55",
-     "texte": "Guerre en Ukraine : « probable » missile russe en Finlande ; dernier jour pour la trêve de Noël",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1766-point-conflit-ukrainien-poutine-aujourdhui-20261225"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "12:18",
-     "texte": "Dans sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/dans-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344298.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -229,6 +229,18 @@
    "depeches": [
     {
      "date": "2026-12-25",
+     "heure": "15:25",
+     "texte": "L'Iran affirme avoir autorisé le passage de navires chinois par le détroit d'Ormuz, malgré le blocus américain",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/iran/crise-dans-le-detroit-d-ormuz/l-iran-affirme-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_8344418.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
      "heure": "12:58",
      "texte": "Détroit d’Ormuz : l’Iran dit avoir autorisé le passage de navires chinois, malgré le blocus américain",
      "origine": "titre",
@@ -236,6 +248,18 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/25/l-iran-dit-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_6825262_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "heure": "11:19",
+     "texte": "Chutes d’Orbán et de Nétanyahou, guerre d’Ormuz, remontada de Lula… Ce qui a marqué l’année 2026 dans le monde",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/plus/numeros-speciaux/chutes-dorban-et-de-netanyahou-guerre-dormuz-remontada-de-lula-ce-qui-a-marque-lannee-2026-dans-le-monde-20261225_CM6ON7N36VGJ5OQNVTPSUHMOGQ/"
       }
      ]
     },
@@ -272,30 +296,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/moyen-orient/20261224-emmanuel-macron-demande-au-pr%C3%A9sident-iranien-de-cesser-les-actions-hostiles-contre-la-france"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "18:44",
-     "texte": "Emmanuel Macron demande au président iranien de cesser les « actions hostiles » contre la France, Téhéran dément",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france-20261224"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "18:29",
-     "texte": "Emmanuel Macron annonce avoir demandé au président iranien de faire cesser \"impérativement\" les \"actions hostiles\" contre la France",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -366,6 +366,42 @@
    "depeches": [
     {
      "date": "2026-12-25",
+     "heure": "16:15",
+     "texte": "Noël à Gaza: «Notre mission est de continuer à donner la foi, l'espoir, la charité et de convaincre le monde que la paix est possible»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261225-no%C3%ABl-%C3%A0-gaza-notre-mission-est-de-continuer-%C3%A0-donner-la-foi-l-espoir-la-charit%C3%A9-et-de-convaincre-le-monde-que-la-paix-est-possible"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "heure": "15:22",
+     "texte": "\"C'est l'obscurité et le froid que subissent les enfants de Gaza\" : le pape appelle à la paix pour Noël",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/vatican/pape-francois/c-est-l-obscurite-et-le-froid-que-subissent-les-enfants-de-gaza-le-pape-appelle-a-la-paix-pour-noel_8344361.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "heure": "14:28",
+     "texte": "En images : le pape prie pour la fin des « ténèbres » à Gaza, au Soudan et en Ukraine dans sa bénédiction de Noël",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/video/2026/12/25/en-images-le-pape-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine-dans-sa-benediction-de-noel_6825274_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
      "heure": "13:34",
      "texte": "Le pape Léon XIV prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël",
      "origine": "titre",
@@ -391,48 +427,12 @@
     {
      "date": "2026-12-25",
      "heure": "13:28",
-     "texte": "Bénédiction urbi et orbi : à Noël, Léon XIV alerte sur le sort des enfants d’Ukraine, de Gaza et du Soudan",
+     "texte": "Bénédiction Urbi et Orbi : à Noël, Léon XIV alerte sur le sort des enfants d’Ukraine, de Gaza et du Soudan",
      "origine": "titre",
      "sources": [
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/religion/a-noel-leon-xiv-alerte-sur-le-sort-des-enfants-d-ukraine-de-gaza-et-du-soudan-20261225"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "12:18",
-     "texte": "Dans sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/dans-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344298.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "12:14",
-     "texte": "Lors de sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/lors-de-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344247.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "12:11",
-     "texte": "Le pape prie pour la fin des « ténèbres » à Gaza, au Soudan et en Ukraine dans sa bénédiction de Noël",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/societe/religions/pape-leon-xiv/le-pape-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine-dans-sa-benediction-de-noel-bdbffc3c-0055-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -666,6 +666,18 @@
      ]
     },
     {
+     "date": "2026-12-24",
+     "heure": "12:00",
+     "texte": "Au Yémen ravagé par la guerre, l’OMS soutient les équipes médicales d’urgence",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160068"
+      }
+     ]
+    },
+    {
      "date": "2026-12-22",
      "heure": "17:38",
      "texte": "Au Yémen, une frappe saoudienne près de Sanaa fait au moins 19 morts et 35 blessés",
@@ -698,18 +710,6 @@
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/proche-orient/tensions-entre-l-arabie-saoudite-et-l-iran/l-arabie-saoudite-annonce-un-mort-dans-une-frappe-contre-le-port-de-jazan_8338490.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "18:47",
-     "texte": "Un site gazier de Djeddah visé par une attaque des houthis, annonce la coalition dirigée par l'Arabie saoudite",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/moyen-orient/un-site-gazier-a-djeddah-vise-par-une-attaque-houthie-annonce-la-coalition-dirigee-par-l-arabie-saoudite_8337618.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -797,6 +797,42 @@
    "depeches": [
     {
      "date": "2026-12-25",
+     "heure": "15:54",
+     "texte": "Au Soudan, l’armée accuse les paramilitaires d’avoir lancé une attaque de l’Ethiopie voisine, les affrontements ont fait trois morts",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "heure": "15:36",
+     "texte": "Trois morts dans des affrontements à la frontière entre le Soudan et Addis Abeba",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "heure": "14:28",
+     "texte": "En images : le pape prie pour la fin des « ténèbres » à Gaza, au Soudan et en Ukraine dans sa bénédiction de Noël",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/video/2026/12/25/en-images-le-pape-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine-dans-sa-benediction-de-noel_6825274_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
      "heure": "13:34",
      "texte": "Le pape Léon XIV prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël",
      "origine": "titre",
@@ -822,48 +858,12 @@
     {
      "date": "2026-12-25",
      "heure": "13:28",
-     "texte": "Bénédiction urbi et orbi : à Noël, Léon XIV alerte sur le sort des enfants d’Ukraine, de Gaza et du Soudan",
+     "texte": "Bénédiction Urbi et Orbi : à Noël, Léon XIV alerte sur le sort des enfants d’Ukraine, de Gaza et du Soudan",
      "origine": "titre",
      "sources": [
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/religion/a-noel-leon-xiv-alerte-sur-le-sort-des-enfants-d-ukraine-de-gaza-et-du-soudan-20261225"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "12:18",
-     "texte": "Dans sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/dans-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344298.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "12:14",
-     "texte": "Lors de sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/lors-de-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344247.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "12:11",
-     "texte": "Le pape prie pour la fin des « ténèbres » à Gaza, au Soudan et en Ukraine dans sa bénédiction de Noël",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/societe/religions/pape-leon-xiv/le-pape-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine-dans-sa-benediction-de-noel-bdbffc3c-0055-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -925,6 +925,18 @@
    "depeches": [
     {
      "date": "2026-12-25",
+     "heure": "15:54",
+     "texte": "Au Soudan, l’armée accuse les paramilitaires d’avoir lancé une attaque de l’Ethiopie voisine, les affrontements ont fait trois morts",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
      "heure": "11:09",
      "texte": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ?",
      "origine": "titre",
@@ -980,18 +992,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261212-%C3%A9thiopie-le-d%C3%A9bat-sur-les-f%C3%A9minicides-relanc%C3%A9-apr%C3%A8s-le-meurtre-de-firehiwot-gesese"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "16:30",
-     "texte": "En Ethiopie, l’échec de l’offensive rebelle renforce le pouvoir du premier ministre Abiy Ahmed",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/07/en-ethiopie-l-echec-de-l-offensive-rebelle-renforce-le-pouvoir-du-premier-ministre-abiy-ahmed_6819141_3212.html"
       }
      ]
     }
@@ -1055,6 +1055,30 @@
    "depeches": [
     {
      "date": "2026-12-25",
+     "heure": "14:53",
+     "texte": "RDC : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/afrique/rdc-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa-20261225_VZCHWXDA3FDJZCFC26HGEX2J7I/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "heure": "14:48",
+     "texte": "RD Congo : un Père Noël redonne le sourire aux enfants de Goma malgré la guerre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-rd-congo-un-p%C3%A8re-no%C3%ABl-redonne-le-sourire-aux-enfants-de-goma-malgr%C3%A9-la-guerre"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
      "heure": "13:32",
      "texte": "Au moins 115 morts suite à des pluies et inondations en RD Congo",
      "origine": "titre",
@@ -1098,30 +1122,6 @@
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/en-republique-democratique-du-congo-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa_8344103.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "10:15",
-     "texte": "Dans l’est de la RDC, les rebelles mènent une nouvelle offensive d’ampleur vers Uvira, un an après leur départ de la ville",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/25/dans-l-est-de-la-rdc-les-rebelles-menent-une-nouvelle-offensive-d-ampleur-vers-uvira-un-an-apres-leur-depart-de-la-ville_6825251_3212.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "10:06",
-     "texte": "RD Congo : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/afrique/20261225-rd-congo-au-moins-115-morts-12-disparus-apr%C3%A8s-pluies-diluviennes-kinshasa-rechauffement-climatique"
       }
      ]
     }
@@ -1324,6 +1324,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-25",
+     "heure": "14:33",
+     "texte": "Noël au cœur de la junte birmane : une trêve de 36 heures pour les chrétiens",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-no%C3%ABl-au-c%C5%93ur-de-la-junte-birmane-une-tr%C3%AAve-de-36-heures-pour-les-chr%C3%A9tiens"
+      }
+     ]
+    },
+    {
      "date": "2026-12-23",
      "heure": "16:07",
      "texte": "Birmanie : le dirigeant birman proclame une trêve de Noël de trente-six heures dans sa guerre contre les minorités ethniques",
@@ -1380,18 +1392,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/asie-pacifique/20261207-malaisie-1-450-migrants-renvoy%C3%A9s-en-birmanie-malgr%C3%A9-les-alertes-des-ong"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "12:00",
-     "texte": "Génocide des Rohingya : le Conseil de sécurité à l’épreuve du verdict de La Haye",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159965"
       }
      ]
     }
@@ -1608,6 +1608,18 @@
     },
     {
      "date": "2026-12-24",
+     "heure": "12:00",
+     "texte": "Washington pressée de renoncer à son projet d’expulsion de milliers de Somaliens",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160066"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
      "heure": "11:41",
      "texte": "Le chef des droits de l'homme de l'ONU \"consterné\" par le plan américain d'expulsion de réfugiés somaliens",
      "origine": "titre",
@@ -1651,18 +1663,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/19/les-etats-unis-ouvrent-la-voie-a-l-expulsion-de-milliers-de-refugies-somaliens-n-ayant-pas-le-statut-de-resident-permanent_6823084_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "10:37",
-     "texte": "Somalie : une banque veut faciliter l'accès au crédit pour les femmes entrepreneures",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-somalie-une-banque-veut-faciliter-l-acc%C3%A8s-au-cr%C3%A9dit-pour-les-femmes-entrepreneures"
       }
      ]
     }
@@ -2849,6 +2849,30 @@
    "depeches": [
     {
      "date": "2026-12-25",
+     "heure": "16:48",
+     "texte": "Cuba: les panneaux solaires chinois au cœur des tensions avec Washington",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-cuba-les-panneaux-solaires-chinois-au-c%C5%93ur-des-tensions-avec-washington"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "heure": "15:47",
+     "texte": "La Chine appelle les Etats-Unis à \"cesser leurs menaces de recours à la force\" contre Cuba",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_8344355.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
      "heure": "12:10",
      "texte": "Trinité-et-Tobago rompt ses relations diplomatiques avec Cuba",
      "origine": "titre",
@@ -2894,30 +2918,6 @@
        "url": "https://www.franceinfo.fr/monde/cuba/quelque-chose-de-spectaculaire-et-positif-va-se-produire-comment-l-eventualite-d-une-intervention-des-etats-unis-a-cuba-a-pris-de-l-epaisseur_8343071.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "21:27",
-     "texte": "Cuba : Trump décidera dans les « prochaines semaines » d’une éventuelle intervention militaire",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4272060-20261224-cuba-trump-decidera-prochaines-semaines-eventuelle-intervention-militaire?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "19:53",
-     "texte": "Trump décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba"
-      }
-     ]
     }
    ]
   },
@@ -2960,6 +2960,18 @@
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-25",
+     "heure": "17:30",
+     "texte": "« La plus grande grâce de l’histoire » : au Venezuela, Delcy Rodriguez annonce la libération en masse de prisonniers politiques",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/la-plus-grande-grace-de-l-histoire-au-venezuela-delcy-rodriguez-annonce-la-liberation-en-masse-de-prisonniers-politiques-20261225"
+      }
+     ]
+    },
     {
      "date": "2026-12-25",
      "heure": "05:13",
@@ -3017,18 +3029,6 @@
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/replay-radio/cuisiniers-d-ailleurs/noel-au-venezuela-avec-le-chef-luis-machado-la-tradition-des-hallacas_8320182.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "14:00",
-     "texte": "Au Venezuela, la drôle de campagne de l’opposante rentrée d’exil, Maria Corina Machado",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/18/au-venezuela-la-drole-de-campagne-de-l-opposante-rentree-d-exil-maria-corina-machado_6822835_3210.html"
       }
      ]
     }
