@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere": "2026-12-24T23:32:04+00:00",
-  "verification": "2026-12-24T23:32:04+00:00",
+  "genere": "2026-12-25T06:17:49+00:00",
+  "verification": "2026-12-25T06:17:49+00:00",
   "mode": "mots-cles",
   "sources_ok": 9,
   "sources_total": 10
@@ -87,6 +87,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-25",
+     "heure": "05:54",
+     "texte": "EN DIRECT, guerre en Ukraine : Vladimir Poutine n’envisage pas un cessez-le-feu plus long que les trois trêves négociées pour Noël et le Nouvel An",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-vladimir-poutine-n-envisage-pas-un-cessez-le-feu-plus-long-que-les-trois-treves-negociees-pour-noel-et-le-nouvel-an_6823647_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "heure": "00:22",
+     "texte": "Guerre en Ukraine: la nouvelle campagne façon GTA VI de la brigade Azov pour recruter",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261225-guerre-en-ukraine-fa%C3%A7on-gta-vi-la-nouvelle-campagne-de-la-brigade-azov-pour-recruter"
+      }
+     ]
+    },
+    {
      "date": "2026-12-24",
      "heure": "22:36",
      "texte": "EN DIRECT, guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-feu provisoire globalement respecté",
@@ -131,30 +155,6 @@
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/ukraine-russie-jour-1765-point-conflit-ukrainien-poutine-aujourdhui-20261224"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "18:31",
-     "texte": "EN DIRECT, guerre en Ukraine : la Russie ne pourra pas « voler » Noël aux Ukrainiens, affirme Volodymyr Zelensky",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-la-russie-ne-pourra-pas-voler-noel-aux-ukrainiens-affirme-volodymyr-zelensky_6823647_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "17:36",
-     "texte": "« Ici, j’ai trouvé un cadre et des camarades » : en Ukraine, le 225e régiment tente de remettre les déserteurs dans le droit chemin",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/ici-j-ai-trouve-un-cadre-et-des-camarades-en-ukraine-le-225e-regiment-tente-de-remettre-les-deserteurs-dans-le-droit-chemin-20261223"
       }
      ]
     }
@@ -642,6 +642,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-25",
+     "heure": "03:50",
+     "texte": "Yémen: les Houthis s'emparent d'un sommet surplombant la ville clé de Taëz",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261225-y%C3%A9men-les-houthis-s-emparent-d-un-sommet-surplombant-la-ville-cl%C3%A9-de-ta%C3%ABz"
+      }
+     ]
+    },
+    {
      "date": "2026-12-24",
      "heure": "17:29",
      "texte": "Au Yémen, les houthistes s’emparent du mont Al-Arous, surplombant la ville-clé de Taëz",
@@ -698,18 +710,6 @@
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/moyen-orient/un-site-gazier-a-djeddah-vise-par-une-attaque-houthie-annonce-la-coalition-dirigee-par-l-arabie-saoudite_8337618.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "11:05",
-     "texte": "Au Yémen, au cœur des derniers bastions qui résistent à la puissante armée des rebelles houthis",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/au-yemen-au-coeur-des-derniers-bastions-qui-resistent-a-la-puissante-armee-des-rebelles-houthis-le-recit-des-envoyees-speciales-du-figaro-magazine-20261218"
       }
      ]
     }
@@ -1054,6 +1054,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-25",
+     "heure": "02:21",
+     "texte": "RDC : l’intensification des combats fait fuir soignants et patients dans le Sud-Kivu",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-l-intensification-des-combats-fait-fuir-soignants-et-patients-dans-le-sud-kivu_6825163_3212.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-24",
      "heure": "22:38",
      "texte": "En RDC, des patients et des soignants fuient les combats dans le Sud-Kivu, selon Médecin sans frontières",
@@ -1110,18 +1122,6 @@
       {
        "nom": "Ouest-France",
        "url": "https://www.ouest-france.fr/sante/virus-ebola/reportage-ebola-en-republique-democratique-du-congo-au-laboratoire-national-de-kinshasa-la-traque-de-lorigine-du-virus-a0cba664-fdf6-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "14:41",
-     "texte": "RDC: Kinshasa débute sa médiation pour le retour d'exilés politiques et politico-militaires tchadiens",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261221-rdc-kinshasa-d%C3%A9bute-sa-m%C3%A9diation-pour-le-retour-d-exil%C3%A9s-politiques-et-politico-militaires-tchadiens"
       }
      ]
     }
@@ -1596,6 +1596,18 @@
    "depeches": [
     {
      "date": "2026-12-24",
+     "heure": "22:48",
+     "texte": "Un juge américain suspend le plan d'expulsion de réfugiés somaliens de l'administration Trump",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261224-un-juge-am%C3%A9ricain-suspend-le-plan-d-expulsion-de-r%C3%A9fugi%C3%A9s-somaliens-de-l-administration-trump"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
      "heure": "11:41",
      "texte": "Le chef des droits de l'homme de l'ONU \"consterné\" par le plan américain d'expulsion de réfugiés somaliens",
      "origine": "titre",
@@ -1651,18 +1663,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-somalie-une-banque-veut-faciliter-l-acc%C3%A8s-au-cr%C3%A9dit-pour-les-femmes-entrepreneures"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "18:55",
-     "texte": "Somalie : des bijoux en or en garantie pour obtenir un prêt bancaire",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-somalie-des-bijoux-en-or-en-garantie-pour-obtenir-un-pr%C3%AAt-bancaire"
       }
      ]
     }
@@ -2848,6 +2848,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-25",
+     "heure": "05:57",
+     "texte": "\"Quelque chose de spectaculaire et positif va se produire\" : comment l'éventualité d'une intervention des Etats-Unis à Cuba a pris de l'épaisseur",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/quelque-chose-de-spectaculaire-et-positif-va-se-produire-comment-l-eventualite-d-une-intervention-des-etats-unis-a-cuba-a-pris-de-l-epaisseur_8343071.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
      "date": "2026-12-24",
      "heure": "21:27",
      "texte": "Cuba : Trump décidera dans les « prochaines semaines » d’une éventuelle intervention militaire",
@@ -2906,18 +2918,6 @@
        "url": "https://www.ouest-france.fr/monde/etats-unis/donald-trump-dit-quil-decidera-dans-les-prochaines-semaines-dune-eventuelle-intervention-militaire-contre-cuba-04e31058-ffd0-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "17:30",
-     "texte": "VIDÉO. Doit-on s'attendre à une intervention des États-Unis à Cuba ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/cuba/video-doit-on-s-attendre-a-une-intervention-des-etats-unis-a-cuba-1bedee2b-3c5f-4346-b4b8-30edab146052?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
     }
    ]
   },
@@ -2960,6 +2960,18 @@
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-25",
+     "heure": "05:13",
+     "texte": "Au Venezuela, une veillée de Noël sur les ruines du double séisme meurtrier de juillet qui a fait plus de 6 500 morts",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/venezuela/au-venezuela-une-veillee-de-noel-sur-les-ruines-du-double-seisme-meurtrier-de-juillet-qui-a-fait-plus-de-6-500-morts-3c3349f6-0020-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
     {
      "date": "2026-12-24",
      "heure": "19:39",
@@ -3017,18 +3029,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/18/au-venezuela-la-drole-de-campagne-de-l-opposante-rentree-d-exil-maria-corina-machado_6822835_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "09:16",
-     "texte": "La Colombie a expulsé plus d'un millier d'étrangers en quatre mois, en majorité des Vénézuéliens",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261218-la-colombie-a-expuls%C3%A9-plus-d-un-millier-d-%C3%A9trangers-en-quatre-mois-en-majorit%C3%A9-des-v%C3%A9n%C3%A9zu%C3%A9liens"
       }
      ]
     }
