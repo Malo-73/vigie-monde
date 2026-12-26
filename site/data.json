@@ -1,9 +1,9 @@
 {
  "meta": {
-  "genere": "2026-12-26T18:12:06+00:00",
-  "verification": "2026-12-26T18:12:06+00:00",
+  "genere": "2026-12-26T21:57:56+00:00",
+  "verification": "2026-12-26T21:57:56+00:00",
   "mode": "mots-cles",
-  "sources_ok": 10,
+  "sources_ok": 9,
   "sources_total": 10
  },
  "situations": [
@@ -88,6 +88,42 @@
    "depeches": [
     {
      "date": "2026-12-26",
+     "heure": "21:07",
+     "texte": "Pourquoi le pont de Crimée est devenu un des enjeux stratégiques de la guerre en Ukraine ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/pourquoi-le-pont-de-crimee-est-devenu-un-des-enjeux-strategiques-de-la-guerre-en-ukraine_8345501.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "19:54",
+     "texte": "EN DIRECT, guerre en Ukraine : Moscou a utilisé des « missiles balistiques nord-coréens contre une centrale électrique à Kiev », selon Volodymyr Zelensky",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "18:12",
+     "texte": "Ukraine: la démission de Zaloujny au poste d'ambassadeur au Royaume-Uni inquiète l’entourage de Zelensky",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/europe/20261226-ukraine-la-d%C3%A9mission-de-zaloujny-au-poste-d-ambassadeur-au-royaume-uni-inqui%C3%A8te-l-entourage-de-zelensky"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
      "heure": "17:52",
      "texte": "«J’ai l’impression qu’on nous torture» : à Kyiv, après la trêve, l’éternel recommencement de la guerre",
      "origine": "titre",
@@ -119,42 +155,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/26/en-ukraine-a-bord-du-train-de-nuit-lviv-krementchouk-le-soir-de-noel-je-ne-souhaite-qu-une-chose-un-ciel-sans-missiles-russes-c-est-tout_6825509_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "15:53",
-     "texte": "EN DIRECT, guerre en Ukraine : Vladimir Poutine prévoit d’incorporer 286 000 hommes dans l’armée russe en 2027",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-volodymyr-zelensky-met-en-garde-contre-de-nouvelles-frappes-russes-avant-le-nouvel-an_6823647_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "15:23",
-     "texte": "Guerre en Ukraine : une heure après la trêve de Noël, les bombardements russes reprennent",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/guerre-en-ukraine-une-heure-apres-la-treve-de-noel-les-bombardements-russes-reprennent_8345204.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "14:38",
-     "texte": "Fin de la trêve de Noël de 48 heures entre la Russie et l'Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-fin-de-la-tr%C3%AAve-de-no%C3%ABl-de-48-heures-entre-la-russie-et-l-ukraine"
       }
      ]
     }
@@ -366,6 +366,18 @@
    "depeches": [
     {
      "date": "2026-12-26",
+     "heure": "20:04",
+     "texte": "Gaza : neuf morts dans des frappes israéliennes, dont un dirigeant du Hamas",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
      "heure": "14:56",
      "texte": "A Gaza, quatre personnes ont été tuées dans des tirs israéliens, selon les secours",
      "origine": "titre",
@@ -379,7 +391,7 @@
     {
      "date": "2026-12-26",
      "heure": "13:11",
-     "texte": "A Gaza, des bombardements israéliens tuent quatre Palestiniens, selon la défense civile",
+     "texte": "A Gaza, des bombardements israéliens tuent onze Palestiniens, selon la défense civile",
      "origine": "titre",
      "sources": [
       {
@@ -421,18 +433,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/video/2026/12/25/en-images-le-pape-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine-dans-sa-benediction-de-noel_6825274_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "13:34",
-     "texte": "Le pape Léon XIV prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/monde/20261225-le-pape-l%C3%A9on-xiv-prie-pour-gaza-l-ukraine-et-le-soudan-lors-de-sa-b%C3%A9n%C3%A9diction-de-no%C3%ABl"
       }
      ]
     }
@@ -507,7 +507,31 @@
    "depeches": [
     {
      "date": "2026-12-26",
-     "heure": "16:10",
+     "heure": "21:33",
+     "texte": "Liban : L’armée israélienne affirme avoir frappé un haut responsable militaire du Hezbollah",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4272168-20261226-liban-armee-israelienne-affirme-avoir-frappe-haut-responsable-militaire-hezbollah?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "21:20",
+     "texte": "L’armée israélienne affirme avoir visé un haut responsable militaire du Hezbollah, dans le centre du Liban",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/israel/larmee-israelienne-affirme-avoir-vise-un-haut-responsable-militaire-du-hezbollah-dans-le-centre-du-liban-8398d4fa-0165-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "19:39",
      "texte": "Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais",
      "origine": "titre",
      "sources": [
@@ -520,7 +544,7 @@
     {
      "date": "2026-12-26",
      "heure": "15:49",
-     "texte": "Liban : Après une trêve de Noël, le Hezbollah bloque à nouveau l’aéroport de Beyrouth",
+     "texte": "Liban : Après une trêve de Noël, le Hezbollah bloque à nouveau l’aéroport de Beyrouth qui suspend ses vols",
      "origine": "titre",
      "sources": [
       {
@@ -543,37 +567,13 @@
     },
     {
      "date": "2026-12-26",
-     "heure": "15:15",
-     "texte": "Irak: les autorités mettent en garde le Kataëb Hezbollah après des menaces contre l'ambassade américaine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261226-irak-les-autorit%C3%A9s-mettent-en-garde-le-kata%C3%ABb-hezbollah-apr%C3%A8s-des-menaces-contre-l-ambassade-am%C3%A9ricaine"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "14:14",
-     "texte": "Le Hezbollah toujours mobilisé au Liban : axes routiers bloqués et affrontements",
+     "heure": "15:27",
+     "texte": "Au Liban, le Hezbollah bloque l'aéroport de Beyrouth en pleine affluence des fêtes",
      "origine": "titre",
      "sources": [
       {
        "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-le-hezbollah-toujours-mobilis%C3%A9-au-liban-axes-routiers-bloqu%C3%A9s-et-affrontements"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "13:57",
-     "texte": "Le Liban est «dans le scénario du pourrissement», selon le politicologue Joseph Bahout",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261226-le-liban-est-dans-le-sc%C3%A9nario-du-pourrissement-selon-le-politicologue-joseph-bahout"
+       "url": "https://www.france24.com/fr/moyen-orient/20261226-au-liban-le-hezbollah-bloque-l-a%C3%A9roport-de-beyrouth-en-pleine-affluence-des-f%C3%AAtes"
       }
      ]
     }
@@ -1055,6 +1055,30 @@
    "depeches": [
     {
      "date": "2026-12-26",
+     "heure": "21:33",
+     "texte": "RDC: l'épidémie d'Ebola fait plus de 7000 morts, la plus meurtrière du pays",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261226-rdc-l-%C3%A9pid%C3%A9mie-d-ebola-fait-plus-de-7000-morts-la-plus-meutri%C3%A8re-du-pays"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "19:18",
+     "texte": "L'épidémie d'Ebola a fait plus de 7 000 morts en Republique démocratique du Congo",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-epidemie-d-ebola-a-fait-plus-de-7-000-morts-en-republique-democratique-du-congo_8345450.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
      "heure": "11:38",
      "texte": "Ebola en République démocratique du Congo : l’épidémie a fait plus de 7 000 morts, malgré des « signes positifs » dans quatre provinces",
      "origine": "titre",
@@ -1098,30 +1122,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261226-tout-est-d%C3%A9truit-ici-en-rdc-les-habitants-de-kinshasa-sous-le-choc-apr%C3%A8s-les-inondations-meurtri%C3%A8res"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "20:18",
-     "texte": "\"J'ai tout perdu\" : les inondations font au moins 115 morts à Kinshasa, en République démocratique du Congo",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/j-ai-tout-perdu-les-inondations-font-au-moins-115-morts-a-kinshasa-en-republique-democratique-du-congo_8344658.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "14:53",
-     "texte": "RDC : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/afrique/rdc-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa-20261225_VZCHWXDA3FDJZCFC26HGEX2J7I/"
       }
      ]
     }
@@ -2849,6 +2849,54 @@
    "depeches": [
     {
      "date": "2026-12-26",
+     "heure": "21:50",
+     "texte": "Cuba : l’armée américaine repositionne des avions ravitailleurs en Floride",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "20:51",
+     "texte": "Washington repositionne plus de vingt avions ravitailleurs en Floride, l’État américain le plus proche de Cuba",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/etats-unis/washington-repositionne-plus-de-vingt-avions-ravitailleurs-en-floride-letat-americain-le-plus-proche-de-cuba-11b453b0-0169-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "20:45",
+     "texte": "Cuba: l'armée américaine repositionne des avions ravitailleurs en Floride",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-cuba-l-arm%C3%A9e-am%C3%A9ricaine-repositionne-des-avions-ravitailleurs-en-floride"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "20:43",
+     "texte": "\"Notre préparation a été intensive\" : alors que la pression américaine s'intensifie, Cuba se dit prêt à résister",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/notre-preparation-a-ete-intensive-alors-que-la-pression-americaine-s-intensifie-cuba-se-dit-pret-a-resister_8345492.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
      "heure": "13:29",
      "texte": "Cuba : un navire militaire américain a été aperçu au large de l’île",
      "origine": "titre",
@@ -2868,54 +2916,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "09:05",
-     "texte": "À Cuba, la vie culturelle reprend en dépit de la grave crise qui touche le pays",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-%C3%A0-cuba-la-vie-culturelle-reprend-en-d%C3%A9pit-de-la-grave-crise-qui-touche-le-pays"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "02:20",
-     "texte": "Un navire de guerre américain repéré au large de Cuba, sur fond de menaces de Donald Trump d’envahir l’île",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/cuba/un-navire-de-guerre-americain-repere-au-large-de-cuba-sur-fond-de-menaces-de-donald-trump-denvahir-lile-c0b86f2e-00d1-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "16:48",
-     "texte": "Cuba: les panneaux solaires chinois au cœur des tensions avec Washington",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-cuba-les-panneaux-solaires-chinois-au-c%C5%93ur-des-tensions-avec-washington"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "15:47",
-     "texte": "La Chine appelle les Etats-Unis à \"cesser leurs menaces de recours à la force\" contre Cuba",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_8344355.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
