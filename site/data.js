@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-26T00:10:19+00:00",
-  "verification": "2026-12-26T00:10:19+00:00",
+  "genere": "2026-12-26T06:05:23+00:00",
+  "verification": "2026-12-26T06:05:23+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -87,6 +87,66 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-26",
+     "heure": "06:01",
+     "texte": "\"Un drone met des heures à parcourir la même distance\" : pourquoi le tir d'un missile balistique FP-7 est important pour l'Ukraine face à la Russie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-met-des-heures-a-parcourir-la-meme-distance-pourquoi-le-tir-d-un-missile-balistique-fp-7-est-important-pour-l-ukraine-face-a-la-russie_8341664.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "05:47",
+     "texte": "Guerre en Ukraine: Vladimir Poutine annonce la conscription de 25 000 Russes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/europe/20261226-guerre-en-ukraine-vladimir-poutine-annonce-la-conscription-de-25-000-russes"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "05:26",
+     "texte": "EN DIRECT, guerre en Ukraine : la Russie a repris ses frappes sur l’Ukraine, après l’expiration de la première des trois trêves négociées",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "05:00",
+     "texte": "En Ukraine, les crimes de guerre contre l’environnement, terrain d’une bataille judiciaire sans précédent",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "04:51",
+     "texte": "Guerre en Ukraine : fin des 48 heures de trêve de Noël, les tirs de missiles russes reprennent de plus belle… le point sur la nuit",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-fin-des-48-heures-de-treve-de-noel-les-tirs-de-missiles-russes-reprennent-de-plus-belle-le-point-sur-la-nuit-8720a906-00c3-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-25",
      "heure": "20:32",
      "texte": "EN DIRECT, guerre en Ukraine : des explosions entendues à Kiev à peine une heure après la fin de la trêve de Noël",
@@ -95,66 +155,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-a-quelques-heures-de-la-fin-de-la-treve-l-ukraine-denonce-des-attaques-russes_6823647_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "19:00",
-     "texte": "À Odessa, pendant la trêve de Noël, les Ukrainiens s’efforcent de profiter « d’une vie normale comme avant la guerre » : le récit de l’envoyée spéciale du Figaro",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/a-odessa-pendant-la-treve-de-noel-les-ukrainiens-s-efforcent-de-profiter-d-une-vie-normale-comme-avant-la-guerre-le-recit-de-l-envoyee-speciale-du-figaro-20261225"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "16:05",
-     "texte": "EN DIRECT, guerre en Ukraine : la Finlande convoque l’ambassadeur russe après la « grave et exceptionnelle violation » de son espace aérien",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-l-otan-promet-de-renforcer-la-defense-du-flanc-est-de-l-europe-apres-qu-un-missile-probablement-russe-a-ete-abattu-mercredi-au-dessus-de-la-finlande_6823647_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "14:30",
-     "texte": "En Ukraine, les 48 heures de trêve pour Noël touchent à leur fin",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-en-ukraine-les-48-heures-de-tr%C3%AAve-pour-no%C3%ABl-touchent-%C3%A0-leur-fin"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "14:28",
-     "texte": "En images : le pape prie pour la fin des « ténèbres » à Gaza, au Soudan et en Ukraine dans sa bénédiction de Noël",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/video/2026/12/25/en-images-le-pape-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine-dans-sa-benediction-de-noel_6825274_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "14:23",
-     "texte": "Guerre en Ukraine : quelles sont les violations de la trêve de Noël dénoncées par Moscou et Kiev ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-quelles-sont-les-violations-de-la-treve-de-noel-denoncees-par-moscou-et-kiev_8344262.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -230,7 +230,7 @@ window.VIGIE_DATA={
     {
      "date": "2026-12-25",
      "heure": "22:12",
-     "texte": "Un groupe irakien pro-Iran revendique l’attaque menée jeudi au Koweït",
+     "texte": "Un groupe irakien pro-Iran revendique une attaque menée jeudi au Koweït",
      "origine": "titre",
      "sources": [
       {
@@ -1054,6 +1054,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-26",
+     "heure": "01:09",
+     "texte": "«Tout est détruit ici»: en RDC, les habitants de Kinshasa sous le choc après les inondations meurtrières",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261226-tout-est-d%C3%A9truit-ici-en-rdc-les-habitants-de-kinshasa-sous-le-choc-apr%C3%A8s-les-inondations-meurtri%C3%A8res"
+      }
+     ]
+    },
+    {
      "date": "2026-12-25",
      "heure": "20:18",
      "texte": "\"J'ai tout perdu\" : les inondations font au moins 115 morts à Kinshasa, en République démocratique du Congo",
@@ -1110,18 +1122,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-p%C3%A8re-no%C3%ABl-%C3%A0-goma-pour-faire-oublier-la-guerre-aux-enfants-et-aux-adultes"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "10:29",
-     "texte": "République démocratique du Congo : Au moins 115 morts après des pluies diluviennes à Kinshasa",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4272088-20261225-republique-democratique-congo-moins-115-morts-apres-pluies-diluviennes-kinshasa?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -2453,6 +2453,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-26",
+     "heure": "05:00",
+     "texte": "Estonie : des cours de drone dans les lycées",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/estonie-des-cours-de-drone-dans-les-lycees_8343254.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
      "date": "2026-12-17",
      "heure": "19:45",
      "texte": "« L’armée russe a enclenché ses préparatifs en vue d’une possible attaque contre l’Otan » : l’alerte de Martin Herem, ministre estonien de la Défense",
@@ -2509,18 +2521,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-estonie-l-otan-s-entra%C3%AEne-%C3%A0-faire-face-%C3%A0-une-%C3%A9ventuelle-guerre-avec-la-russie"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-05",
-     "heure": "17:28",
-     "texte": "Menace russe : la France participe à des exercices militaires en Estonie sous mandat de l'Otan",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-menace-russe-la-france-participe-%C3%A0-des-exercices-militaires-en-estonie-sous-mandat-de-l-otan"
       }
      ]
     }
@@ -2711,6 +2711,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-26",
+     "heure": "05:00",
+     "texte": "En Syrie, deux ans après la fin du régime Al-Assad, le brumeux marché des pièces de l’organisation Etat islamique, vendues à prix d’or",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/m-perso/article/2026/12/26/en-syrie-deux-ans-apres-la-fin-du-regime-al-assad-le-brumeux-marche-des-pieces-de-l-organisation-etat-islamique-vendues-a-prix-d-or_6825467_4497916.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-24",
      "heure": "21:33",
      "texte": "Syrie: l'explosion d'une voiture fait trois morts et sept blessés à Damas",
@@ -2767,18 +2779,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/moyen-orient/20261223-apr%C3%A8s-la-rencontre-trump-eisenkot-washington-optimiste-sur-la-relance-du-dialogue-entre-la-syrie-et-isra%C3%ABl"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "07:47",
-     "texte": "Iran, Syrie et Nétanyahou : ce qu’il faut retenir de la rencontre entre Trump et Eisenkot",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/iran-syrie-et-netanyahou-ce-quil-faut-retenir-de-la-rencontre-entre-trump-et-eisenkot-20261223_ZCZOAJ3HM5AGJHGXPGBUXVCHSA/"
       }
      ]
     }
@@ -2848,6 +2848,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-26",
+     "heure": "02:20",
+     "texte": "Un navire de guerre américain repéré au large de Cuba, sur fond de menaces de Donald Trump d’envahir l’île",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/cuba/un-navire-de-guerre-americain-repere-au-large-de-cuba-sur-fond-de-menaces-de-donald-trump-denvahir-lile-c0b86f2e-00d1-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-25",
      "heure": "16:48",
      "texte": "Cuba: les panneaux solaires chinois au cœur des tensions avec Washington",
@@ -2904,18 +2916,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-donald-trump-se-donne-quelques-semaines-pour-d%C3%A9cider-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "05:57",
-     "texte": "\"Quelque chose de spectaculaire et positif va se produire\" : comment l'éventualité d'une intervention des Etats-Unis à Cuba a pris de l'épaisseur",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/quelque-chose-de-spectaculaire-et-positif-va-se-produire-comment-l-eventualite-d-une-intervention-des-etats-unis-a-cuba-a-pris-de-l-epaisseur_8343071.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
