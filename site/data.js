@@ -1,9 +1,9 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-26T06:05:23+00:00",
-  "verification": "2026-12-26T06:05:23+00:00",
+  "genere": "2026-12-26T13:20:10+00:00",
+  "verification": "2026-12-26T13:20:10+00:00",
   "mode": "mots-cles",
-  "sources_ok": 10,
+  "sources_ok": 9,
   "sources_total": 10
  },
  "situations": [
@@ -88,73 +88,73 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-26",
-     "heure": "06:01",
-     "texte": "\"Un drone met des heures à parcourir la même distance\" : pourquoi le tir d'un missile balistique FP-7 est important pour l'Ukraine face à la Russie",
+     "heure": "13:15",
+     "texte": "Guerre en Ukraine : une heure après la trêve de Noël, les bombardements russes reprennent",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-met-des-heures-a-parcourir-la-meme-distance-pourquoi-le-tir-d-un-missile-balistique-fp-7-est-important-pour-l-ukraine-face-a-la-russie_8341664.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/guerre-en-ukraine-une-heure-apres-la-treve-de-noel-les-bombardements-russes-reprennent_8345204.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
      "date": "2026-12-26",
-     "heure": "05:47",
-     "texte": "Guerre en Ukraine: Vladimir Poutine annonce la conscription de 25 000 Russes",
+     "heure": "11:49",
+     "texte": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque aérienne russe sur Kiev s’alourdit à un mort et 13 blessés",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-aerienne-russe-sur-kiev-s-alourdit-a-un-mort-et-13-blesses_6823647_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "11:10",
+     "texte": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "11:09",
+     "texte": "DIRECT - Guerre en Ukraine: après l'expiration de la trêve, la Russie frappe Kiev et fait plusieurs morts",
      "origine": "titre",
      "sources": [
       {
        "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/europe/20261226-guerre-en-ukraine-vladimir-poutine-annonce-la-conscription-de-25-000-russes"
+       "url": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort"
       }
      ]
     },
     {
      "date": "2026-12-26",
-     "heure": "05:26",
-     "texte": "EN DIRECT, guerre en Ukraine : la Russie a repris ses frappes sur l’Ukraine, après l’expiration de la première des trois trêves négociées",
+     "heure": "09:45",
+     "texte": "À la Une: en Ukraine et en Finlande, ne pas céder à la panique face à la menace russe",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html"
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261226-%C3%A0-la-une-en-ukraine-et-en-finlande-ne-pas-c%C3%A9der-%C3%A0-la-panique"
       }
      ]
     },
     {
      "date": "2026-12-26",
-     "heure": "05:00",
-     "texte": "En Ukraine, les crimes de guerre contre l’environnement, terrain d’une bataille judiciaire sans précédent",
+     "heure": "09:19",
+     "texte": "Guerre en Ukraine : reprise des hostilités, tension avec la Finlande. Le point sur la situation du samedi 26 décembre",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "04:51",
-     "texte": "Guerre en Ukraine : fin des 48 heures de trêve de Noël, les tirs de missiles russes reprennent de plus belle… le point sur la nuit",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-fin-des-48-heures-de-treve-de-noel-les-tirs-de-missiles-russes-reprennent-de-plus-belle-le-point-sur-la-nuit-8720a906-00c3-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "20:32",
-     "texte": "EN DIRECT, guerre en Ukraine : des explosions entendues à Kiev à peine une heure après la fin de la trêve de Noël",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-a-quelques-heures-de-la-fin-de-la-treve-l-ukraine-denonce-des-attaques-russes_6823647_3210.html"
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/guerre-en-ukraine-reprise-des-hostilites-le-point-sur-la-situation-du-samedi-26-decembre-20261226"
       }
      ]
     }
@@ -365,6 +365,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-26",
+     "heure": "13:11",
+     "texte": "A Gaza, des bombardements israéliens tuent quatre Palestiniens, selon la défense civile",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/26/a-gaza-des-bombardements-israeliens-tuent-quatre-palestiniens-selon-la-defense-civile_6825499_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "12:49",
+     "texte": "A Gaza, quatre personnes ont été tuées dans des tirs israéliens, selon les secours",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/a-gaza-quatre-personnes-ont-ete-tuees-dans-des-tirs-israeliens-selon-les-secours_8345183.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
      "date": "2026-12-25",
      "heure": "16:15",
      "texte": "Noël à Gaza: «Notre mission est de continuer à donner la foi, l'espoir, la charité et de convaincre le monde que la paix est possible»",
@@ -409,30 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/monde/20261225-le-pape-l%C3%A9on-xiv-prie-pour-gaza-l-ukraine-et-le-soudan-lors-de-sa-b%C3%A9n%C3%A9diction-de-no%C3%ABl"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "13:30",
-     "texte": "Le Pape Léon XIV appelle à la \"fin des ténèbres\" à Gaza, au Soudan et en Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-pape-l%C3%A9on-xiv-appelle-%C3%A0-la-fin-des-t%C3%A9n%C3%A8bres-%C3%A0-gaza-au-soudan-et-en-ukraine"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "13:28",
-     "texte": "Bénédiction Urbi et Orbi : à Noël, Léon XIV alerte sur le sort des enfants d’Ukraine, de Gaza et du Soudan",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/religion/a-noel-leon-xiv-alerte-sur-le-sort-des-enfants-d-ukraine-de-gaza-et-du-soudan-20261225"
       }
      ]
     }
@@ -506,6 +506,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-26",
+     "heure": "11:01",
+     "texte": "Menu du monde. L’apéritif des fêtes de fin d’année aux saveurs du Liban : « Un mélange de variétés et de convivialité »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/societe/gastronomie/recettes-de-cuisine/menu-du-monde-laperitif-des-fetes-de-fin-dannee-aux-saveurs-du-liban-un-melange-de-varietes-et-de-convivialite-14bfdc0a-ea3f-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-24",
      "heure": "15:01",
      "texte": "Dans le sud du Liban, le dernier Noël des casques bleus dans un village chrétien",
@@ -562,18 +574,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/liban-a-beyrouth-la-mobilisation-du-hezbollah-va-crescendo-a-la-veille-de-noel-20261223"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "17:05",
-     "texte": "Sud Liban : pourquoi le retrait de la Finul inquiète-t-il autant ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/videos/video/2026/12/23/sud-liban-pourquoi-le-retrait-de-la-finul-inquiete-t-il-autant_6824908_1669088.html"
       }
      ]
     }
@@ -1055,6 +1055,30 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-26",
+     "heure": "11:38",
+     "texte": "Ebola en République démocratique du Congo : l’épidémie a fait plus de 7 000 morts, malgré des « signes positifs » dans quatre provinces",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/26/ebola-en-republique-democratique-du-congo-l-epidemie-a-fait-plus-de-7-000-morts-malgre-des-signes-positifs-dans-quatre-provinces_6825496_3212.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "10:56",
+     "texte": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
      "heure": "01:09",
      "texte": "«Tout est détruit ici»: en RDC, les habitants de Kinshasa sous le choc après les inondations meurtrières",
      "origine": "titre",
@@ -1098,30 +1122,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-rd-congo-un-p%C3%A8re-no%C3%ABl-redonne-le-sourire-aux-enfants-de-goma-malgr%C3%A9-la-guerre"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "13:32",
-     "texte": "Au moins 115 morts suite à des pluies et inondations en RD Congo",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-au-moins-115-morts-suite-%C3%A0-des-pluies-et-inondations-en-rd-congo"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "11:23",
-     "texte": "Le Père Noël à Goma pour faire oublier la guerre aux enfants... et aux adultes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-p%C3%A8re-no%C3%ABl-%C3%A0-goma-pour-faire-oublier-la-guerre-aux-enfants-et-aux-adultes"
       }
      ]
     }
@@ -2849,6 +2849,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-26",
+     "heure": "09:05",
+     "texte": "À Cuba, la vie culturelle reprend en dépit de la grave crise qui touche le pays",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-%C3%A0-cuba-la-vie-culturelle-reprend-en-d%C3%A9pit-de-la-grave-crise-qui-touche-le-pays"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
      "heure": "02:20",
      "texte": "Un navire de guerre américain repéré au large de Cuba, sur fond de menaces de Donald Trump d’envahir l’île",
      "origine": "titre",
@@ -2904,18 +2916,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/25/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_6825242_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "06:59",
-     "texte": "Donald Trump se donne quelques semaines pour décider d'une éventuelle intervention militaire contre Cuba",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-donald-trump-se-donne-quelques-semaines-pour-d%C3%A9cider-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba"
       }
      ]
     }
