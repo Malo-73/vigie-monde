@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-25T19:55:32+00:00",
-  "verification": "2026-12-25T19:55:32+00:00",
+  "genere": "2026-12-26T00:10:19+00:00",
+  "verification": "2026-12-26T00:10:19+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,6 +88,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-25",
+     "heure": "20:32",
+     "texte": "EN DIRECT, guerre en Ukraine : des explosions entendues à Kiev à peine une heure après la fin de la trêve de Noël",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-a-quelques-heures-de-la-fin-de-la-treve-l-ukraine-denonce-des-attaques-russes_6823647_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
      "heure": "19:00",
      "texte": "À Odessa, pendant la trêve de Noël, les Ukrainiens s’efforcent de profiter « d’une vie normale comme avant la guerre » : le récit de l’envoyée spéciale du Figaro",
      "origine": "titre",
@@ -143,18 +155,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-quelles-sont-les-violations-de-la-treve-de-noel-denoncees-par-moscou-et-kiev_8344262.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "13:52",
-     "texte": "DIRECT. L'Ukraine et la Russie dénoncent des violations de la trêve de Noël, qui prend fin dans quelques heures",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -229,6 +229,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-25",
+     "heure": "22:12",
+     "texte": "Un groupe irakien pro-Iran revendique l’attaque menée jeudi au Koweït",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/25/un-groupe-irakien-pro-iran-revendique-l-attaque-menee-jeudi-au-koweit_6825307_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
      "heure": "15:25",
      "texte": "L'Iran affirme avoir autorisé le passage de navires chinois par le détroit d'Ormuz, malgré le blocus américain",
      "origine": "titre",
@@ -284,18 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "18:56",
-     "texte": "Emmanuel Macron demande au président iranien de cesser les «actions hostiles» contre la France",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261224-emmanuel-macron-demande-au-pr%C3%A9sident-iranien-de-cesser-les-actions-hostiles-contre-la-france"
       }
      ]
     }
@@ -1055,6 +1055,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-25",
+     "heure": "20:18",
+     "texte": "\"J'ai tout perdu\" : les inondations font au moins 115 morts à Kinshasa, en République démocratique du Congo",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/j-ai-tout-perdu-les-inondations-font-au-moins-115-morts-a-kinshasa-en-republique-democratique-du-congo_8344658.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
      "heure": "14:53",
      "texte": "RDC : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
      "origine": "titre",
@@ -1110,18 +1122,6 @@ window.VIGIE_DATA={
       {
        "nom": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/4272088-20261225-republique-democratique-congo-moins-115-morts-apres-pluies-diluviennes-kinshasa?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "10:24",
-     "texte": "En République démocratique du Congo, au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/en-republique-democratique-du-congo-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa_8344103.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -2586,6 +2586,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-25",
+     "heure": "22:44",
+     "texte": "Libye: réouverture de l'aéroport international de Tripoli après plus de 10 ans de fermeture",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261225-libye-r%C3%A9ouverture-de-l-a%C3%A9roport-international-de-tripoli-apr%C3%A8s-plus-de-10-ans-de-fermeture"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
      "heure": "10:43",
      "texte": "L'Italie craint une augmentation de la pression migratoire depuis la Libye",
      "origine": "titre",
@@ -2641,18 +2653,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/une-fois-qu-ils-avaient-tout-pris-ils-ont-fouette-les-gens-et-leur-ont-tire-dessus-souk-libya-ancien-bastion-des-fsr-et-miroir-d-un-soudan-fragmente-20261222"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "22:04",
-     "texte": "Le fils du maréchal Haftar, nouveau chef militaire de l'est de la Libye",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261221-le-fils-du-mar%C3%A9chal-haftar-prend-la-t%C3%AAte-de-l-arm%C3%A9e-libyenne"
       }
      ]
     }
