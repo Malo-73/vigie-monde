@@ -1,9 +1,9 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-26T21:57:56+00:00",
-  "verification": "2026-12-26T21:57:56+00:00",
+  "genere": "2026-12-27T01:38:15+00:00",
+  "verification": "2026-12-27T01:38:15+00:00",
   "mode": "mots-cles",
-  "sources_ok": 9,
+  "sources_ok": 10,
   "sources_total": 10
  },
  "situations": [
@@ -88,7 +88,7 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-26",
-     "heure": "21:07",
+     "heure": "22:41",
      "texte": "Pourquoi le pont de Crimée est devenu un des enjeux stratégiques de la guerre en Ukraine ?",
      "origine": "titre",
      "sources": [
@@ -391,7 +391,7 @@ window.VIGIE_DATA={
     {
      "date": "2026-12-26",
      "heure": "13:11",
-     "texte": "A Gaza, des bombardements israéliens tuent onze Palestiniens, selon la défense civile",
+     "texte": "A Gaza, des bombardements israéliens tuent onze Palestiniens, selon la défense civile ; Israël annonce avoir tué un dirigeant du Hamas",
      "origine": "titre",
      "sources": [
       {
@@ -507,6 +507,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-26",
+     "heure": "23:06",
+     "texte": "Liban: frappe de l'armée israélienne à Dohat al-Hoss, un haut responsable du Hezbollah visé",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-frappe-de-l-arm%C3%A9e-isra%C3%A9lienne-%C3%A0-dohat-al-hoss-un-haut-responsable-du-hezbollah-vis%C3%A9"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
      "heure": "21:33",
      "texte": "Liban : L’armée israélienne affirme avoir frappé un haut responsable militaire du Hezbollah",
      "origine": "titre",
@@ -562,18 +574,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "15:27",
-     "texte": "Au Liban, le Hezbollah bloque l'aéroport de Beyrouth en pleine affluence des fêtes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261226-au-liban-le-hezbollah-bloque-l-a%C3%A9roport-de-beyrouth-en-pleine-affluence-des-f%C3%AAtes"
       }
      ]
     }
@@ -1055,6 +1055,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-26",
+     "heure": "22:41",
+     "texte": "RDC: à Kinshasa, la solidarité s'organise entre habitants après les inondations meurtrières",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261226-rdc-%C3%A0-kinshasa-la-solidarit%C3%A9-s-organise-entre-habitants-apr%C3%A8s-les-inondations-meurtri%C3%A8res"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
      "heure": "21:33",
      "texte": "RDC: l'épidémie d'Ebola fait plus de 7000 morts, la plus meurtrière du pays",
      "origine": "titre",
@@ -1110,18 +1122,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/afrique/20261226-%C3%A9pid%C3%A9mie-ebola-plus-7-000-morts-14-000-cas-confirm%C3%A9s-r%C3%A9publique-d%C3%A9mocratique-du-congo"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "01:09",
-     "texte": "«Tout est détruit ici»: en RDC, les habitants de Kinshasa sous le choc après les inondations meurtrières",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261226-tout-est-d%C3%A9truit-ici-en-rdc-les-habitants-de-kinshasa-sous-le-choc-apr%C3%A8s-les-inondations-meurtri%C3%A8res"
       }
      ]
     }
@@ -2848,6 +2848,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-27",
+     "heure": "01:21",
+     "texte": "Washington repositionne plus de vingt avions ravitailleurs en Floride, l’État américain le plus proche de Cuba",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/etats-unis/washington-repositionne-plus-de-vingt-avions-ravitailleurs-en-floride-letat-americain-le-plus-proche-de-cuba-11b453b0-0169-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "22:31",
+     "texte": "\"Notre préparation a été intensive\" : alors que la pression américaine s'intensifie, Cuba se dit prêt à résister",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/notre-preparation-a-ete-intensive-alors-que-la-pression-americaine-s-intensifie-cuba-se-dit-pret-a-resister_8345492.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
      "date": "2026-12-26",
      "heure": "21:50",
      "texte": "Cuba : l’armée américaine repositionne des avions ravitailleurs en Floride",
@@ -2861,18 +2885,6 @@ window.VIGIE_DATA={
     },
     {
      "date": "2026-12-26",
-     "heure": "20:51",
-     "texte": "Washington repositionne plus de vingt avions ravitailleurs en Floride, l’État américain le plus proche de Cuba",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/etats-unis/washington-repositionne-plus-de-vingt-avions-ravitailleurs-en-floride-letat-americain-le-plus-proche-de-cuba-11b453b0-0169-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
      "heure": "20:45",
      "texte": "Cuba: l'armée américaine repositionne des avions ravitailleurs en Floride",
      "origine": "titre",
@@ -2880,18 +2892,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-cuba-l-arm%C3%A9e-am%C3%A9ricaine-repositionne-des-avions-ravitailleurs-en-floride"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "20:43",
-     "texte": "\"Notre préparation a été intensive\" : alors que la pression américaine s'intensifie, Cuba se dit prêt à résister",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/notre-preparation-a-ete-intensive-alors-que-la-pression-americaine-s-intensifie-cuba-se-dit-pret-a-resister_8345492.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
