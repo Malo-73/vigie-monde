@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere": "2026-12-27T08:56:44+00:00",
-  "verification": "2026-12-27T08:56:44+00:00",
+  "genere": "2026-12-27T16:18:52+00:00",
+  "verification": "2026-12-27T16:18:52+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,6 +88,54 @@
    "depeches": [
     {
      "date": "2026-12-27",
+     "heure": "14:35",
+     "texte": "Volodymyr Zelensky affirme que l'Ukraine a frappé une usine en Russie pour la première fois avec son missile balistique FP-7",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "13:05",
+     "texte": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dénonce les « attaques cyniques » et « massives » de la Russie cette semaine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-volodymyr-zelensky-denonce-les-attaques-cyniques-et-massives-de-la-russie-cette-semaine_6825724_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "10:37",
+     "texte": "Soldats ou civils le jour, secouristes volontaires la nuit : à Kiev, MedCrew-13 vole au secours des victimes des missiles russes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/soldats-ou-civils-le-jour-secouristes-volontaires-la-nuit-a-kiev-medcrew-13-vole-au-secours-des-victimes-des-missiles-russes-20261227"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "10:35",
+     "texte": "Guerre en Ukraine : le pont de Crimée, ou enjeu stratégique de la guerre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-guerre-en-ukraine-le-pont-de-crim%C3%A9e-ou-enjeu-strat%C3%A9gique-de-la-guerre"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
      "heure": "07:29",
      "texte": "Guerre en Ukraine : les bombardements russes reprennent quelques heures après la trêve",
      "origine": "titre",
@@ -107,54 +155,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "22:41",
-     "texte": "Pourquoi le pont de Crimée est devenu un des enjeux stratégiques de la guerre en Ukraine ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/pourquoi-le-pont-de-crimee-est-devenu-un-des-enjeux-strategiques-de-la-guerre-en-ukraine_8345501.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "19:54",
-     "texte": "Guerre en Ukraine : Moscou a utilisé des « missiles balistiques nord-coréens contre une centrale électrique à Kiev », selon Volodymyr Zelensky. Retrouvez les informations du 20 au 26 décembre.",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "18:12",
-     "texte": "Ukraine: la démission de Zaloujny au poste d'ambassadeur au Royaume-Uni inquiète l’entourage de Zelensky",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/europe/20261226-ukraine-la-d%C3%A9mission-de-zaloujny-au-poste-d-ambassadeur-au-royaume-uni-inqui%C3%A8te-l-entourage-de-zelensky"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "17:52",
-     "texte": "«J’ai l’impression qu’on nous torture» : à Kyiv, après la trêve, l’éternel recommencement de la guerre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/europe/jai-limpression-quon-nous-torture-a-kyiv-apres-la-treve-leternel-recommencement-de-la-guerre-20261226_5EIDG3L6HJAXJAYHDNER3DE7F4/"
       }
      ]
     }
@@ -228,6 +228,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-27",
+     "heure": "15:12",
+     "texte": "Moyen-Orient : l'Iran condamne la frappe israélienne menée près de Beyrouth",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-moyen-orient-l-iran-condamne-la-frappe-isra%C3%A9lienne-men%C3%A9e-pr%C3%A8s-de-beyrouth"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "09:52",
+     "texte": "Guerre au Moyen-Orient : le Hezbollah et l’Iran dénoncent une série de frappes israéliennes au Liban",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/guerre-au-moyen-orient-le-president-libanais-denonce-une-dangereuse-escalade-apres-les-frappes-israeliennes-20261227"
+      }
+     ]
+    },
+    {
      "date": "2026-12-26",
      "heure": "16:23",
      "texte": "Irak : Un groupe pro-iranien menace l’ambassade américaine à Bagdad, Téhéran appelle à la « retenue »",
@@ -272,30 +296,6 @@
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/iran/crise-dans-le-detroit-d-ormuz/l-iran-affirme-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_8344418.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "12:58",
-     "texte": "Détroit d’Ormuz : l’Iran dit avoir autorisé le passage de navires chinois, malgré le blocus américain",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/25/l-iran-dit-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_6825262_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "11:19",
-     "texte": "Chutes d’Orbán et de Nétanyahou, guerre d’Ormuz, remontada de Lula… Ce qui a marqué l’année 2026 dans le monde",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/plus/numeros-speciaux/chutes-dorban-et-de-netanyahou-guerre-dormuz-remontada-de-lula-ce-qui-a-marque-lannee-2026-dans-le-monde-20261225_CM6ON7N36VGJ5OQNVTPSUHMOGQ/"
       }
      ]
     }
@@ -507,73 +507,73 @@
    "depeches": [
     {
      "date": "2026-12-27",
-     "heure": "08:49",
-     "texte": "Israël frappe le Liban et tue le chef militaire du Hezbollah, le président Aoun dénonce une «dangereuse escalade»",
+     "heure": "15:42",
+     "texte": "Liban : en frappant le Hezbollah, Israël s’immisce dans une crise interne",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/israel-frappe-le-liban-et-tue-le-chef-militaire-du-hezbollah-le-president-aoun-denonce-une-dangereuse-escalade-20261227_TUNKIHYS4BB6DI2Q6VWXPQ2CCE/"
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/liban-en-frappant-le-hezbollah-israel-s-immisce-dans-une-crise-interne-20261227"
       }
      ]
     },
     {
      "date": "2026-12-27",
-     "heure": "08:42",
-     "texte": "L'armée israélienne frappe un village de l'est du Liban après un ordre d'évacuation",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/l-armee-israelienne-ordonne-l-evacuation-d-un-secteur-de-l-est-du-liban_8345822.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "08:20",
-     "texte": "DIRECT - Liban: Israël reprend ses frappes après avoir tué le chef militaire du Hezbollah",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "06:23",
-     "texte": "Le Hezbollah lève le blocage de l'aéroport de Beyrouth après la mort de son chef militaire",
+     "heure": "15:41",
+     "texte": "DIRECT. Liban : le Hezbollah promet que la mort de son chef militaire aura de \"dangereuses conséquences\" pour la région",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-leve-le-blocage-de-l-aeroport-de-beyrouth-apres-la-mort-de-son-chef-militaire_8345771.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
      "date": "2026-12-27",
-     "heure": "06:14",
-     "texte": "Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne au sud de Beyrouth",
+     "heure": "13:05",
+     "texte": "EN IMAGES - Israël élimine un chef militaire du Hezbollah et bombarde l’est du Liban ; Gadi Eisenkot salue « la neutralisation de menaces immédiates »",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth_8345765.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/27/en-images-israel-elimine-un-chef-militaire-du-hezbollah-et-bombarde-l-est-du-liban-gadi-eisenkot-salue-la-neutralisation-de-menaces-immediates_6825881_6717263.html"
       }
      ]
     },
     {
      "date": "2026-12-27",
-     "heure": "06:10",
-     "texte": "En direct : un haut responsable du Hezbollah tué par une frappe israélienne au sud de Beyrouth",
+     "heure": "11:31",
+     "texte": "Liban : Des frappes israéliennes dans l’Est, le Hezbollah annonce la mort de son chef militaire… Que se passe-t-il ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4272199-20261227-liban-frappes-israeliennes-hezbollah-annonce-mort-chef-militaire-passe?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "10:11",
+     "texte": "Israël frappe un village de l'est du Liban après un ordre d'évacuation",
      "origine": "titre",
      "sources": [
       {
        "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261227-en-direct-un-haut-responsable-du-hezbollah-tu%C3%A9-par-une-frappe-isra%C3%A9lienne-au-sud-de-beyrouth"
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-frappe-un-village-de-l-est-du-liban-apr%C3%A8s-un-ordre-d-%C3%A9vacuation"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "10:09",
+     "texte": "Le Hezbollah annonce la levée du blocage de l'aéroport de Beyrouth",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-le-hezbollah-annonce-la-lev%C3%A9e-du-blocage-de-l-a%C3%A9roport-de-beyrouth"
       }
      ]
     }
@@ -642,6 +642,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-27",
+     "heure": "16:00",
+     "texte": "Au Yémen, dans la ville assiégée de Taëz, le système de santé au bord de la paralysie : « D’ici à dix jours, les blocs opératoires vont devoir être fermés, faute d’anesthésiant »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/27/au-yemen-dans-la-ville-assiegee-de-taez-le-systeme-de-sante-au-bord-de-la-paralysie-d-ici-a-dix-jours-les-blocs-operatoires-vont-devoir-etre-fermes-faute-d-anesthesiant_6825889_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-26",
      "heure": "17:27",
      "texte": "L’Arabie saoudite ciblée par de nouvelles attaques houthies, deux morts et plusieurs blessés après l’interception d’un missile à Riyad",
@@ -698,18 +710,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "12:00",
-     "texte": "Au Yémen ravagé par la guerre, l’OMS soutient les équipes médicales d’urgence",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160068"
       }
      ]
     }
@@ -796,6 +796,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-27",
+     "heure": "12:27",
+     "texte": "Soudan : la gomme arabique, l’or blanc d’une guerre sans fin",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/soudan-la-gomme-arabique-l-or-blanc-dune-guerre-sans-fin-20261227"
+      }
+     ]
+    },
+    {
      "date": "2026-12-25",
      "heure": "15:54",
      "texte": "Au Soudan, l’armée accuse les paramilitaires d’avoir lancé une attaque de l’Ethiopie voisine, les affrontements ont fait trois morts",
@@ -852,18 +864,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-pape-l%C3%A9on-xiv-appelle-%C3%A0-la-fin-des-t%C3%A9n%C3%A8bres-%C3%A0-gaza-au-soudan-et-en-ukraine"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "13:28",
-     "texte": "Bénédiction Urbi et Orbi : à Noël, Léon XIV alerte sur le sort des enfants d’Ukraine, de Gaza et du Soudan",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/religion/a-noel-leon-xiv-alerte-sur-le-sort-des-enfants-d-ukraine-de-gaza-et-du-soudan-20261225"
       }
      ]
     }
@@ -1054,6 +1054,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-27",
+     "heure": "16:07",
+     "texte": "RDC: à Beni, les attaques contre les structures de santé fragilisent la riposte contre Ebola",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261227-rdc-%C3%A0-beni-les-attaques-contre-les-structures-de-sant%C3%A9-fragilisent-la-riposte-contre-ebola"
+      }
+     ]
+    },
+    {
      "date": "2026-12-26",
      "heure": "22:41",
      "texte": "RDC: à Kinshasa, la solidarité s'organise entre habitants après les inondations meurtrières",
@@ -1110,18 +1122,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "09:44",
-     "texte": "Épidémie d'Ebola : plus de 7 000 morts et 14 000 cas confirmés en République démocratique du Congo",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/afrique/20261226-%C3%A9pid%C3%A9mie-ebola-plus-7-000-morts-14-000-cas-confirm%C3%A9s-r%C3%A9publique-d%C3%A9mocratique-du-congo"
       }
      ]
     }
@@ -2849,6 +2849,54 @@
    "depeches": [
     {
      "date": "2026-12-27",
+     "heure": "16:12",
+     "texte": "Jean-Luc Mélenchon dénonce la préparation d'une \"invasion violente et destructrice\" de Cuba par les États-Unis",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/elections/jean-luc-melenchon-denonce-la-preparation-d-une-invasion-violente-et-destructrice-de-cuba-par-les-etats-unis_8346146.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "14:47",
+     "texte": "Les Etats-Unis déploient des avions près de Cuba, des parlementaires américains inquiets d’une possible attaque contre l’île",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/amerique/les-etats-unis-deploient-une-vingtaine-davions-pres-de-cuba-dont-le-president-balaye-toute-surprise-ou-reddition-20261227_OCIFLPFRZNGP5FPTHAZRHKF2MA/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "14:04",
+     "texte": "Les tensions entre les États-Unis et Cuba s’intensifient, mais que se passe-t-il concrètement ? On fait le point",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/les-tensions-entre-les-etats-unis-et-cuba-sintensifient-mais-que-se-passe-t-il-concretement-on-fait-le-point-e8fcac5e-01f1-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "10:53",
+     "texte": "Cuba : un navire de guerre américain repéré au large de l'île",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-cuba-un-navire-de-guerre-am%C3%A9ricain-rep%C3%A9r%C3%A9-au-large-de-l-%C3%AEle"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
      "heure": "08:47",
      "texte": "Avions, navire de guerre… Que préparent les États-Unis près de Cuba ?",
      "origine": "titre",
@@ -2861,18 +2909,6 @@
     },
     {
      "date": "2026-12-27",
-     "heure": "08:06",
-     "texte": "Les Etats-Unis déploient une vingtaine d’avions près de Cuba, dont le président balaye toute «surprise ou reddition»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/les-etats-unis-deploient-une-vingtaine-davions-pres-de-cuba-dont-le-president-balaye-toute-surprise-ou-reddition-20261227_OCIFLPFRZNGP5FPTHAZRHKF2MA/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
      "heure": "06:41",
      "texte": "Les Etats-Unis déploient des avions près de Cuba, le président cubain avertit que le pays ne se rendra pas en cas d'agression américaine",
      "origine": "titre",
@@ -2880,42 +2916,6 @@
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-deploient-des-avions-pres-de-cuba-le-president-cubain-avertit-que-le-pays-ne-se-rendra-pas-en-cas-d-agression-americaine_8345774.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "03:15",
-     "texte": "Les États-Unis déploient des avions près de Cuba, accentuant la menace d'une intervention militaire",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261227-les-%C3%A9tats-unis-d%C3%A9ploient-des-avions-pr%C3%A8s-de-cuba-accentuant-la-menace-d-une-intervention-militaire"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "01:21",
-     "texte": "Washington repositionne plus de vingt avions ravitailleurs en Floride, l’État américain le plus proche de Cuba",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/etats-unis/washington-repositionne-plus-de-vingt-avions-ravitailleurs-en-floride-letat-americain-le-plus-proche-de-cuba-11b453b0-0169-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "22:31",
-     "texte": "\"Notre préparation a été intensive\" : alors que la pression américaine s'intensifie, Cuba se dit prêt à résister",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/notre-preparation-a-ete-intensive-alors-que-la-pression-americaine-s-intensifie-cuba-se-dit-pret-a-resister_8345492.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
