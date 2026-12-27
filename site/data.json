@@ -1,9 +1,9 @@
 {
  "meta": {
-  "genere": "2026-12-27T16:18:52+00:00",
-  "verification": "2026-12-27T16:18:52+00:00",
+  "genere": "2026-12-27T20:44:22+00:00",
+  "verification": "2026-12-27T20:44:22+00:00",
   "mode": "mots-cles",
-  "sources_ok": 10,
+  "sources_ok": 9,
   "sources_total": 10
  },
  "situations": [
@@ -88,6 +88,30 @@
    "depeches": [
     {
      "date": "2026-12-27",
+     "heure": "20:05",
+     "texte": "« Ici, sans la Russie, nous ne sommes rien » : Kaliningrad redoute l’extension du conflit ukrainien à la Baltique",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/ici-sans-la-russie-nous-ne-sommes-rien-kaliningrad-redoute-l-extension-du-conflit-ukrainien-a-la-baltique-20261227"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "17:51",
+     "texte": "EN DIRECT, guerre en Ukraine : Kiev affirme avoir abattu 127 des 161 drones russes envoyés dimanche",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-kiev-affirme-avoir-abattu-127-des-161-drones-russes-envoyes-dimanche_6825724_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
      "heure": "14:35",
      "texte": "Volodymyr Zelensky affirme que l'Ukraine a frappé une usine en Russie pour la première fois avec son missile balistique FP-7",
      "origine": "titre",
@@ -131,30 +155,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-guerre-en-ukraine-le-pont-de-crim%C3%A9e-ou-enjeu-strat%C3%A9gique-de-la-guerre"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "07:29",
-     "texte": "Guerre en Ukraine : les bombardements russes reprennent quelques heures après la trêve",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-les-bombardements-russes-reprennent-quelques-heures-apres-la-treve_8345804.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "05:37",
-     "texte": "EN DIRECT, guerre en Ukraine : un drone « très probablement russe » s’est écrasé en Pologne",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html"
       }
      ]
     }
@@ -366,6 +366,30 @@
    "depeches": [
     {
      "date": "2026-12-27",
+     "heure": "17:39",
+     "texte": "Gaza: les secours palestiniens accusent l'armée israélienne d'avoir tué quatre personnes, dont une enfant de 11 ans",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261227-gaza-les-secours-palestiniens-accusent-isra%C3%ABl-d-avoir-tu%C3%A9-quatre-personnes-dont-une-enfant-de-11-ans"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "17:34",
+     "texte": "A Gaza, des bombardements israéliens tuent quatre Palestiniens, selon la défense civile",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/27/a-gaza-des-bombardements-israeliens-tuent-quatre-palestiniens-selon-la-defense-civile_6825899_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
      "heure": "04:34",
      "texte": "Guerre au Moyen-Orient : 11 morts dont un enfant à Gaza, mort du chef militaire du Hezbollah, aéroport de Beyrouth… Les dernières infos",
      "origine": "titre",
@@ -409,30 +433,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/26/a-gaza-des-bombardements-israeliens-tuent-quatre-palestiniens-selon-la-defense-civile_6825499_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "16:15",
-     "texte": "Noël à Gaza: «Notre mission est de continuer à donner la foi, l'espoir, la charité et de convaincre le monde que la paix est possible»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261225-no%C3%ABl-%C3%A0-gaza-notre-mission-est-de-continuer-%C3%A0-donner-la-foi-l-espoir-la-charit%C3%A9-et-de-convaincre-le-monde-que-la-paix-est-possible"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "15:22",
-     "texte": "\"C'est l'obscurité et le froid que subissent les enfants de Gaza\" : le pape appelle à la paix pour Noël",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/vatican/pape-francois/c-est-l-obscurite-et-le-froid-que-subissent-les-enfants-de-gaza-le-pape-appelle-a-la-paix-pour-noel_8344361.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -507,6 +507,42 @@
    "depeches": [
     {
      "date": "2026-12-27",
+     "heure": "20:06",
+     "texte": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son chef militaire ; des routes de nouveau bloquées",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/27/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_6825907_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "17:54",
+     "texte": "Frappes israéliennes au Liban : «Le Hezbollah est très affaibli»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/frappes-israeliennes-au-liban-le-hezbollah-est-tres-affaibli-20261227_AOGCRGXY3FFKHENGCUDZJP7BQQ/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "16:46",
+     "texte": "DIRECT. Frappes israéliennes au Liban : le Hezbollah promet que la mort de son chef militaire aura de \"dangereuses conséquences\" pour la région",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
      "heure": "15:42",
      "texte": "Liban : en frappant le Hezbollah, Israël s’immisce dans une crise interne",
      "origine": "titre",
@@ -514,18 +550,6 @@
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/liban-en-frappant-le-hezbollah-israel-s-immisce-dans-une-crise-interne-20261227"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "15:41",
-     "texte": "DIRECT. Liban : le Hezbollah promet que la mort de son chef militaire aura de \"dangereuses conséquences\" pour la région",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
@@ -550,30 +574,6 @@
       {
        "nom": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/4272199-20261227-liban-frappes-israeliennes-hezbollah-annonce-mort-chef-militaire-passe?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "10:11",
-     "texte": "Israël frappe un village de l'est du Liban après un ordre d'évacuation",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-frappe-un-village-de-l-est-du-liban-apr%C3%A8s-un-ordre-d-%C3%A9vacuation"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "10:09",
-     "texte": "Le Hezbollah annonce la levée du blocage de l'aéroport de Beyrouth",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-le-hezbollah-annonce-la-lev%C3%A9e-du-blocage-de-l-a%C3%A9roport-de-beyrouth"
       }
      ]
     }
@@ -644,7 +644,7 @@
     {
      "date": "2026-12-27",
      "heure": "16:00",
-     "texte": "Au Yémen, dans la ville assiégée de Taëz, le système de santé au bord de la paralysie : « D’ici à dix jours, les blocs opératoires vont devoir être fermés, faute d’anesthésiant »",
+     "texte": "Au Yémen, dans la ville assiégée de Taëz, le système de santé au bord de la paralysie : « D’ici à dix jours, les blocs opératoires vont devoir être fermés, faute d’anesthésiants »",
      "origine": "titre",
      "sources": [
       {
@@ -2849,6 +2849,18 @@
    "depeches": [
     {
      "date": "2026-12-27",
+     "heure": "16:56",
+     "texte": "Cuba: l'alliance Caricom se propose comme médiateur «diplomatique» dans la crise avec les États-Unis",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-cuba-l-alliance-caricom-se-propose-comme-m%C3%A9diateur-diplomatique-dans-la-crise-avec-les-%C3%A9tats-unis"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
      "heure": "16:12",
      "texte": "Jean-Luc Mélenchon dénonce la préparation d'une \"invasion violente et destructrice\" de Cuba par les États-Unis",
      "origine": "titre",
@@ -2904,18 +2916,6 @@
       {
        "nom": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/etats-unis/4272190-20261227-navire-guerre-preparent-etats-unis-pres-cuba?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "06:41",
-     "texte": "Les Etats-Unis déploient des avions près de Cuba, le président cubain avertit que le pays ne se rendra pas en cas d'agression américaine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-deploient-des-avions-pres-de-cuba-le-president-cubain-avertit-que-le-pays-ne-se-rendra-pas-en-cas-d-agression-americaine_8345774.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
