@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-27T01:38:15+00:00",
-  "verification": "2026-12-27T01:38:15+00:00",
+  "genere": "2026-12-27T08:56:44+00:00",
+  "verification": "2026-12-27T08:56:44+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -87,6 +87,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-27",
+     "heure": "07:29",
+     "texte": "Guerre en Ukraine : les bombardements russes reprennent quelques heures après la trêve",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-les-bombardements-russes-reprennent-quelques-heures-apres-la-treve_8345804.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "05:37",
+     "texte": "EN DIRECT, guerre en Ukraine : un drone « très probablement russe » s’est écrasé en Pologne",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-26",
      "heure": "22:41",
      "texte": "Pourquoi le pont de Crimée est devenu un des enjeux stratégiques de la guerre en Ukraine ?",
@@ -101,7 +125,7 @@ window.VIGIE_DATA={
     {
      "date": "2026-12-26",
      "heure": "19:54",
-     "texte": "EN DIRECT, guerre en Ukraine : Moscou a utilisé des « missiles balistiques nord-coréens contre une centrale électrique à Kiev », selon Volodymyr Zelensky",
+     "texte": "Guerre en Ukraine : Moscou a utilisé des « missiles balistiques nord-coréens contre une centrale électrique à Kiev », selon Volodymyr Zelensky. Retrouvez les informations du 20 au 26 décembre.",
      "origine": "titre",
      "sources": [
       {
@@ -131,30 +155,6 @@ window.VIGIE_DATA={
       {
        "nom": "Libération",
        "url": "https://www.liberation.fr/international/europe/jai-limpression-quon-nous-torture-a-kyiv-apres-la-treve-leternel-recommencement-de-la-guerre-20261226_5EIDG3L6HJAXJAYHDNER3DE7F4/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "16:11",
-     "texte": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "16:00",
-     "texte": "En Ukraine, à bord du train de nuit Lviv-Krementchouk le soir de Noël : « Je ne souhaite qu’une chose, un ciel sans missiles russes »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/26/en-ukraine-a-bord-du-train-de-nuit-lviv-krementchouk-le-soir-de-noel-je-ne-souhaite-qu-une-chose-un-ciel-sans-missiles-russes-c-est-tout_6825509_3210.html"
       }
      ]
     }
@@ -365,6 +365,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-27",
+     "heure": "04:34",
+     "texte": "Guerre au Moyen-Orient : 11 morts dont un enfant à Gaza, mort du chef militaire du Hezbollah, aéroport de Beyrouth… Les dernières infos",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-11-morts-dont-un-enfant-a-gaza-mort-du-chef-militaire-du-hezbollah-aeroport-bloque-les-dernieres-infos-aac3717c-01a4-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-26",
      "heure": "20:04",
      "texte": "Gaza : neuf morts dans des frappes israéliennes, dont un dirigeant du Hamas",
@@ -421,18 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/vatican/pape-francois/c-est-l-obscurite-et-le-froid-que-subissent-les-enfants-de-gaza-le-pape-appelle-a-la-paix-pour-noel_8344361.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "14:28",
-     "texte": "En images : le pape prie pour la fin des « ténèbres » à Gaza, au Soudan et en Ukraine dans sa bénédiction de Noël",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/video/2026/12/25/en-images-le-pape-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine-dans-sa-benediction-de-noel_6825274_3210.html"
       }
      ]
     }
@@ -506,74 +506,74 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
-     "date": "2026-12-26",
-     "heure": "23:06",
-     "texte": "Liban: frappe de l'armée israélienne à Dohat al-Hoss, un haut responsable du Hezbollah visé",
+     "date": "2026-12-27",
+     "heure": "08:49",
+     "texte": "Israël frappe le Liban et tue le chef militaire du Hezbollah, le président Aoun dénonce une «dangereuse escalade»",
      "origine": "titre",
      "sources": [
       {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-frappe-de-l-arm%C3%A9e-isra%C3%A9lienne-%C3%A0-dohat-al-hoss-un-haut-responsable-du-hezbollah-vis%C3%A9"
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/israel-frappe-le-liban-et-tue-le-chef-militaire-du-hezbollah-le-president-aoun-denonce-une-dangereuse-escalade-20261227_TUNKIHYS4BB6DI2Q6VWXPQ2CCE/"
       }
      ]
     },
     {
-     "date": "2026-12-26",
-     "heure": "21:33",
-     "texte": "Liban : L’armée israélienne affirme avoir frappé un haut responsable militaire du Hezbollah",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4272168-20261226-liban-armee-israelienne-affirme-avoir-frappe-haut-responsable-militaire-hezbollah?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "21:20",
-     "texte": "L’armée israélienne affirme avoir visé un haut responsable militaire du Hezbollah, dans le centre du Liban",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/israel/larmee-israelienne-affirme-avoir-vise-un-haut-responsable-militaire-du-hezbollah-dans-le-centre-du-liban-8398d4fa-0165-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "19:39",
-     "texte": "Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais",
+     "date": "2026-12-27",
+     "heure": "08:42",
+     "texte": "L'armée israélienne frappe un village de l'est du Liban après un ordre d'évacuation",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/l-armee-israelienne-ordonne-l-evacuation-d-un-secteur-de-l-est-du-liban_8345822.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-26",
-     "heure": "15:49",
-     "texte": "Liban : Après une trêve de Noël, le Hezbollah bloque à nouveau l’aéroport de Beyrouth qui suspend ses vols",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4272154-20261226-liban-apres-treve-noel-hezbollah-bloque-nouveau-aeroport-beyrouth?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "15:36",
-     "texte": "Liban: le Hezbollah bloque à nouveau les accès menant à l'aéroport de Beyrouth après une trêve à Noël",
+     "date": "2026-12-27",
+     "heure": "08:20",
+     "texte": "DIRECT - Liban: Israël reprend ses frappes après avoir tué le chef militaire du Hezbollah",
      "origine": "titre",
      "sources": [
       {
        "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl"
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "06:23",
+     "texte": "Le Hezbollah lève le blocage de l'aéroport de Beyrouth après la mort de son chef militaire",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-leve-le-blocage-de-l-aeroport-de-beyrouth-apres-la-mort-de-son-chef-militaire_8345771.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "06:14",
+     "texte": "Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne au sud de Beyrouth",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth_8345765.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "06:10",
+     "texte": "En direct : un haut responsable du Hezbollah tué par une frappe israélienne au sud de Beyrouth",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261227-en-direct-un-haut-responsable-du-hezbollah-tu%C3%A9-par-une-frappe-isra%C3%A9lienne-au-sud-de-beyrouth"
       }
      ]
     }
@@ -2849,6 +2849,54 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-27",
+     "heure": "08:47",
+     "texte": "Avions, navire de guerre… Que préparent les États-Unis près de Cuba ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/etats-unis/4272190-20261227-navire-guerre-preparent-etats-unis-pres-cuba?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "08:06",
+     "texte": "Les Etats-Unis déploient une vingtaine d’avions près de Cuba, dont le président balaye toute «surprise ou reddition»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/amerique/les-etats-unis-deploient-une-vingtaine-davions-pres-de-cuba-dont-le-president-balaye-toute-surprise-ou-reddition-20261227_OCIFLPFRZNGP5FPTHAZRHKF2MA/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "06:41",
+     "texte": "Les Etats-Unis déploient des avions près de Cuba, le président cubain avertit que le pays ne se rendra pas en cas d'agression américaine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-deploient-des-avions-pres-de-cuba-le-president-cubain-avertit-que-le-pays-ne-se-rendra-pas-en-cas-d-agression-americaine_8345774.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "03:15",
+     "texte": "Les États-Unis déploient des avions près de Cuba, accentuant la menace d'une intervention militaire",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261227-les-%C3%A9tats-unis-d%C3%A9ploient-des-avions-pr%C3%A8s-de-cuba-accentuant-la-menace-d-une-intervention-militaire"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
      "heure": "01:21",
      "texte": "Washington repositionne plus de vingt avions ravitailleurs en Floride, l’État américain le plus proche de Cuba",
      "origine": "titre",
@@ -2868,54 +2916,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/cuba/notre-preparation-a-ete-intensive-alors-que-la-pression-americaine-s-intensifie-cuba-se-dit-pret-a-resister_8345492.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "21:50",
-     "texte": "Cuba : l’armée américaine repositionne des avions ravitailleurs en Floride",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "20:45",
-     "texte": "Cuba: l'armée américaine repositionne des avions ravitailleurs en Floride",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-cuba-l-arm%C3%A9e-am%C3%A9ricaine-repositionne-des-avions-ravitailleurs-en-floride"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "13:29",
-     "texte": "Cuba : un navire militaire américain a été aperçu au large de l’île",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/cuba-un-navire-militaire-americain-a-ete-apercu-au-large-de-l-ile_6825500_6717263.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "11:07",
-     "texte": "Menace d'intervention militaire à Cuba : un navire de guerre américain repéré au large de l'île",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba"
       }
      ]
     }
