@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-28T19:10:40+00:00",
-  "verification": "2026-12-28T19:10:40+00:00",
+  "genere": "2026-12-29T02:29:04+00:00",
+  "verification": "2026-12-29T02:29:04+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -113,7 +113,7 @@ window.VIGIE_DATA={
     {
      "date": "2026-12-28",
      "heure": "18:16",
-     "texte": "EN DIRECT, guerre en Ukraine : « Nous couper du pétrole et du gaz russes (…) entraînera une grave crise énergétique en 2027 », affirme Robert Fico, premier ministre slovaque, après sa rencontre avec Vladimir Poutine",
+     "texte": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dit que la Russie prépare une offensive de grande ampleur, à la veille d’une deuxième trêve",
      "origine": "titre",
      "sources": [
       {
@@ -366,6 +366,42 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-28",
+     "heure": "22:59",
+     "texte": "Gaza : Le bilan des morts atteint 75.000, selon le ministère de la Santé",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/israel/4272488-20261228-gaza-bilan-morts-atteint-75-000-selon-ministere-sante?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "heure": "21:30",
+     "texte": "Gaza : le bilan des morts atteint 75 000, selon le ministère de la santé",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/gaza-le-bilan-des-morts-atteint-75-000-selon-le-ministere-de-la-sante-20261228"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "heure": "20:49",
+     "texte": "Gaza : le bilan de la guerre a atteint 75 000 morts, selon le ministère de la Santé",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
      "heure": "18:13",
      "texte": "Palestine: le bilan des morts à Gaza atteint les 75 000 personnes, selon le ministère de la Santé",
      "origine": "titre",
@@ -397,42 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-303-moyen-orient-bilan-resume-aujourdhui-20261228"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "17:39",
-     "texte": "Gaza: les secours palestiniens accusent l'armée israélienne d'avoir tué quatre personnes, dont une enfant de 11 ans",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261227-gaza-les-secours-palestiniens-accusent-isra%C3%ABl-d-avoir-tu%C3%A9-quatre-personnes-dont-une-enfant-de-11-ans"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "17:34",
-     "texte": "A Gaza, des bombardements israéliens tuent quatre Palestiniens, selon la défense civile",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/27/a-gaza-des-bombardements-israeliens-tuent-quatre-palestiniens-selon-la-defense-civile_6825899_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "04:34",
-     "texte": "Guerre au Moyen-Orient : 11 morts dont un enfant à Gaza, mort du chef militaire du Hezbollah, aéroport de Beyrouth… Les dernières infos",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-11-morts-dont-un-enfant-a-gaza-mort-du-chef-militaire-du-hezbollah-aeroport-bloque-les-dernieres-infos-aac3717c-01a4-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -810,7 +810,7 @@ window.VIGIE_DATA={
     {
      "date": "2026-12-28",
      "heure": "17:49",
-     "texte": "Après l’offensive lancée au Soudan par des paramilitaires depuis l’Ethiopie, le risque de l’escalade régionale",
+     "texte": "Après l’offensive lancée au Soudan par des paramilitaires en Ethiopie, le risque de l’escalade régionale",
      "origine": "titre",
      "sources": [
       {
@@ -926,7 +926,7 @@ window.VIGIE_DATA={
     {
      "date": "2026-12-28",
      "heure": "17:49",
-     "texte": "Après l’offensive lancée au Soudan par des paramilitaires depuis l’Ethiopie, le risque de l’escalade régionale",
+     "texte": "Après l’offensive lancée au Soudan par des paramilitaires en Ethiopie, le risque de l’escalade régionale",
      "origine": "titre",
      "sources": [
       {
@@ -1198,6 +1198,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-28",
+     "heure": "21:33",
+     "texte": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad"
+      }
+     ]
+    },
+    {
      "date": "2026-12-25",
      "heure": "11:20",
      "texte": "Burkina Faso : un influent pasteur enlevé par des « hommes armés » à Ouagadougou",
@@ -1254,18 +1266,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261224-d%C3%A9tentiond%C3%A9tention-de-moussa-kaka-au-niger-apr%C3%A8s-quatre-mois-on-ne-sait-rien-sur-son-%C3%A9tat-de-sant%C3%A9-de-moussa-kaka-au-niger-apr%C3%A8s-quatre-mois-on-ne-sait-rien-sur-son-%C3%A9tat-de-sant%C3%A9"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "00:24",
-     "texte": "Burkina Faso: un troisième sommet de l'AES entre renforcement de la coopération et bronca pour l'Europe",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261224-burkina-faso-un-troisi%C3%A8me-sommet-de-l-aes-entre-renforcement-de-la-coop%C3%A9ration-et-bronca-pour-l-europe"
       }
      ]
     }
@@ -1595,6 +1595,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-28",
+     "heure": "22:11",
+     "texte": "États-Unis: Donald Trump menace d'interdire les transferts d'argent vers la Somalie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261228-%C3%A9tats-unis-donald-trump-menace-d-interdire-les-transferts-d-argent-vers-la-somalie"
+      }
+     ]
+    },
+    {
      "date": "2026-12-24",
      "heure": "22:48",
      "texte": "Un juge américain suspend le plan d'expulsion de réfugiés somaliens de l'administration Trump",
@@ -1651,18 +1663,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-l-administration-trump-ouvre-la-voie-%C3%A0-l-expulsion-de-milliers-de-r%C3%A9fugi%C3%A9s-somaliens"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "02:40",
-     "texte": "Les Etats-Unis ouvrent la voie à l’expulsion de milliers de réfugiés somaliens n’ayant pas le statut de résident permanent",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/19/les-etats-unis-ouvrent-la-voie-a-l-expulsion-de-milliers-de-refugies-somaliens-n-ayant-pas-le-statut-de-resident-permanent_6823084_3210.html"
       }
      ]
     }
@@ -2848,74 +2848,74 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
-     "date": "2026-12-28",
-     "heure": "19:06",
-     "texte": "EN DIRECT – Frappes américaines sur Cuba : Donald Trump invite Emmanuel Macron à «se concentrer sur la Révolution française»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/en-direct-les-etats-unis-ont-mene-une-frappe-de-precision-contre-cuba-annonce-donald-trump-20261228_66G4PTGA3JHCJCWPYF5QLQ7ZRE/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "19:03",
-     "texte": "Attaques américaines sur Cuba : déclarations de Trump, réactions… Ce qu’il faut retenir",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/cuba-donald-trump-annonce-que-les-etats-unis-ont-frappe-le-port-de-la-havane-20261228"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "19:03",
-     "texte": "Frappes américaines sur Cuba. Au Mans, près de 200 personnes affichent leur soutien au peuple après « l’agression militaire » des États-Unis",
+     "date": "2026-12-29",
+     "heure": "00:51",
+     "texte": "À la Havane, des milliers de Cubains descendent dans la rue pour manifester contre les frappes américaines sur l’île",
      "origine": "titre",
      "sources": [
       {
        "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/cuba/frappes-americaines-sur-cuba-au-mans-pres-de-200-personnes-affichent-leur-soutien-au-peuple-apres-lagression-militaire-des-etats-unis-d389ded8-02db-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "url": "https://www.ouest-france.fr/monde/cuba/a-la-havane-des-milliers-de-cubains-descendent-dans-la-rue-pour-manifester-contre-les-frappes-americaines-sur-lile-d0deafb8-0305-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "00:46",
+     "texte": "Les frappes de Donald Trump sur Cuba condamnées à travers le monde, de nombreux appels au dialogue",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne"
       }
      ]
     },
     {
      "date": "2026-12-28",
-     "heure": "19:00",
-     "texte": "Frappe américaine contre Cuba : la chronologie de la montée en tension sous Donald Trump",
+     "heure": "22:39",
+     "texte": "USA / Cuba : le retour d'un bras de fer historique",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/28/frappe-americaine-contre-cuba-la-chronologie-de-la-montee-en-tension-sous-donald-trump_6826088_4355770.html"
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261228-usa-cuba-le-retour-d-un-bras-de-fer-historique"
       }
      ]
     },
     {
      "date": "2026-12-28",
-     "heure": "18:59",
-     "texte": "Frappes américaines sur Cuba : environ 200 personnes rassemblées à Nantes pour soutenir le peuple cubain, ce lundi soir",
+     "heure": "22:17",
+     "texte": "Frappes américaines sur La Havane : de Sao Paulo à Paris, la solidarité internationale envers Cuba",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/frappes-americaines-sur-cuba-environ-200-personnes-rassemblees-a-nantes-pour-soutenir-le-peuple-cubain-ce-lundi-soir-3bbfdc1c-02e8-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-sur-la-havane-de-sao-paulo-a-paris-la-solidarite-internationale-envers-cuba_8347688.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
      "date": "2026-12-28",
-     "heure": "18:58",
-     "texte": "Près de cent personnes réunies à Saint-Nazaire pour demander au gouvernement français de « condamner l’attaque militaire à Cuba »",
+     "heure": "22:01",
+     "texte": "Un drapeau américain brûlé lors d'un rassemblement à Paris en soutien à Cuba",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/societe/manifestation/pres-de-cent-personnes-reunies-a-saint-nazaire-pour-demander-au-gouvernement-francais-de-condamner-lattaque-militaire-a-cuba-ee1d7dce-02ed-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/un-drapeau-americain-brule-lors-d-un-rassemblement-a-paris-en-soutien-a-cuba_8347685.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "heure": "21:46",
+     "texte": "\"Ce n'est pas vraiment une surprise\" : témoignage et images de Cuba, après les frappes américaines",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-pas-vraiment-surprise-t%C3%A9moignage-images-cuba-apr%C3%A8s-frappes-am%C3%A9ricaines"
       }
      ]
     }
