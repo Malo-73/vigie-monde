@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-29T02:29:04+00:00",
-  "verification": "2026-12-29T02:29:04+00:00",
+  "genere": "2026-12-29T11:12:55+00:00",
+  "verification": "2026-12-29T11:12:55+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -87,74 +87,74 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
-     "date": "2026-12-28",
-     "heure": "19:02",
-     "texte": "Guerre en Ukraine : Poutine s’excuse, morts à Kharkiv… Le bilan du lundi 28 décembre",
+     "date": "2026-12-29",
+     "heure": "11:04",
+     "texte": "Guerre en Ukraine : un échange de 700 prisonniers prévu ; frappes mortelles sur Zaporijjia",
      "origine": "titre",
      "sources": [
       {
        "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1769-point-conflit-ukrainien-poutine-aujourdhui-20261228"
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1770-point-conflit-ukrainien-poutine-aujourdhui-20261229"
       }
      ]
     },
     {
-     "date": "2026-12-28",
-     "heure": "18:34",
-     "texte": "En Ukraine, une frappe russe fait quatre morts dans la région de Kharkiv",
+     "date": "2026-12-29",
+     "heure": "10:57",
+     "texte": "Une nouvelle attaque russe fait trois morts à Zaporijjia, dans le sud de l'Ukraine",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-une-frappe-russe-fait-quatre-morts-dans-la-region-de-kharkiv_8347544.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-nouvelle-attaque-russe-fait-trois-morts-a-zaporijjia-dans-le-sud-de-l-ukraine_8348477.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-28",
-     "heure": "18:16",
-     "texte": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dit que la Russie prépare une offensive de grande ampleur, à la veille d’une deuxième trêve",
+     "date": "2026-12-29",
+     "heure": "09:37",
+     "texte": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque russe à Zaporijia s’alourdit, des coupures d’électricité dans plusieurs régions d’Ukraine",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-nous-couper-du-petrole-et-du-gaz-russes-entrainera-une-grave-crise-energetique-en-2027-affirme-robert-fico-premier-ministre-slovaque-apres-sa-rencontre-avec-vladimir-poutine_6825724_3210.html"
+       "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-russe-a-zaporijia-s-alourdit-des-coupures-d-electricite-dans-plusieurs-regions-d-ukraine_6825724_3210.html"
       }
      ]
     },
     {
-     "date": "2026-12-28",
-     "heure": "17:26",
-     "texte": "Guerre en Ukraine : au moins quatre morts dans une frappe russe dans la région de Kharkiv",
+     "date": "2026-12-29",
+     "heure": "07:31",
+     "texte": "Kyiv et Moscou annoncent un échange de 700 prisonniers cette semaine",
      "origine": "titre",
      "sources": [
       {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261228-guerre-ukraine-moins-quatre-morts-frappe-russe-r%C3%A9gion-kharkiv"
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/europe/kyiv-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine-20261229_SRDTY2JLIFB4XPKO443QKCGHZQ/"
       }
      ]
     },
     {
-     "date": "2026-12-28",
-     "heure": "15:51",
-     "texte": "Guerre en Ukraine : Viktor Solianov, le triple champion national de saut de haies mort au combat",
+     "date": "2026-12-29",
+     "heure": "06:34",
+     "texte": "Trois morts dans des frappes russes sur le nord-est de l'Ukraine",
      "origine": "titre",
      "sources": [
       {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/guerre-en-ukraine-viktor-solianov-le-triple-champion-national-de-saut-de-haies-mort-au-combat-20261228"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-morts-dans-des-frappes-russes-dans-le-nord-est-de-l-ukraine_8348231.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-28",
-     "heure": "08:36",
-     "texte": "« Ici, sans la Russie, nous ne sommes rien » : Kaliningrad redoute l’extension du conflit ukrainien à la Baltique",
+     "date": "2026-12-29",
+     "heure": "06:30",
+     "texte": "EN DIRECT Guerre en Ukraine : Kiev redoute des bombardements massifs juste avant le Nouvel an…",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/ici-sans-la-russie-nous-ne-sommes-rien-kaliningrad-redoute-l-extension-du-conflit-ukrainien-a-la-baltique-20261227"
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4272469-20261229-direct-guerre-ukraine-kiev-redoute-bombardements-massifs-juste-avant-nouvel-an?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -228,6 +228,42 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-29",
+     "heure": "10:23",
+     "texte": "De l'Iran à Cuba, les interventions militaires de Donald Trump, qui promettait d'être un «président de la paix»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261229-de-l-iran-%C3%A0-cuba-les-interventions-militaires-de-donald-trump-qui-promettait-d-%C3%AAtre-un-pr%C3%A9sident-de-la-paix"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "07:00",
+     "texte": "La guerre en Iran, ça dit quoi ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/la-guerre-en-iran-ca-dit-quoi_8340725.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "05:47",
+     "texte": "300 appareils iraniens et russes, la base navale de Guantánamo pour cible : que sait-on du «programme de drones» cubain frappé par les États-Unis ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/300-appareils-iraniens-et-russes-la-base-navale-de-guantanamo-pour-cible-que-sait-on-du-programme-de-drones-cubain-frappe-par-les-etats-unis-20261228"
+      }
+     ]
+    },
+    {
      "date": "2026-12-28",
      "heure": "18:58",
      "texte": "Frappes américaines : «Trump peut difficilement présenter Cuba comme une menace aussi grande que l’Iran»",
@@ -260,42 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/cuba/iran-russie-mexique-bresil-france-les-reactions-politiques-se-succedent-apres-l-attaque-des-etats-unis-a-cuba_8347154.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "13:15",
-     "texte": "300 appareils iraniens et russes, la base navale de Guantánamo pour cible : que sait-on du «programme de drones» cubain frappé par les États-Unis ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/300-appareils-iraniens-et-russes-la-base-navale-de-guantanamo-pour-cible-que-sait-on-du-programme-de-drones-cubain-frappe-par-les-etats-unis-20261228"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "09:10",
-     "texte": "Guerre au Moyen-Orient : L’Iran affirme que les États-Unis veulent entamer des négociations directes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4272385-20261228-guerre-moyen-orient-iran-affirme-etats-unis-veulent-entamer-negociations-directes?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "08:48",
-     "texte": "En Iran, «la population a été sacrifiée», déplore Fariba Hachtroudi, un an après les manifestations",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261228-en-iran-la-population-a-%C3%A9t%C3%A9-sacrifi%C3%A9e-d%C3%A9plore-fariba-hachtroud-un-an-apr%C3%A8s-les-manifestations"
       }
      ]
     }
@@ -365,6 +365,42 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-29",
+     "heure": "08:07",
+     "texte": "Le bilan des morts à Gaza atteint 75 000, selon le ministère de la Santé",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/le-bilan-des-morts-a-gaza-atteint-75-000-selon-le-ministere-de-la-sante-20261229_7O4F6DXKSBCJBIB7KC4D3GQCIU/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "07:52",
+     "texte": "Le bilan des morts à Gaza atteint 75 000 personnes, selon le ministère de la Santé de l’enclave",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/gaza/le-bilan-des-morts-a-gaza-atteint-75-000-personnes-selon-le-ministere-de-la-sante-de-lenclave-953fa50c-035a-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "07:47",
+     "texte": "Bande de Gaza : 75 000 personnes ont été tuées depuis le début de la guerre, selon le ministère de la santé du Hamas",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/29/bande-de-gaza-75-000-personnes-ont-ete-tuees-depuis-le-debut-de-la-guerre-selon-le-ministere-de-la-sante-du-hamas_6826223_6325529.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-28",
      "heure": "22:59",
      "texte": "Gaza : Le bilan des morts atteint 75.000, selon le ministère de la Santé",
@@ -391,48 +427,12 @@ window.VIGIE_DATA={
     {
      "date": "2026-12-28",
      "heure": "20:49",
-     "texte": "Gaza : le bilan de la guerre a atteint 75 000 morts, selon le ministère de la Santé",
+     "texte": "À Gaza, la guerre a fait plus de 75 000 morts, selon le ministère de la Santé",
      "origine": "titre",
      "sources": [
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "18:13",
-     "texte": "Palestine: le bilan des morts à Gaza atteint les 75 000 personnes, selon le ministère de la Santé",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "17:21",
-     "texte": "A Gaza, 75 000 Palestiniens ont été tués dans les opérations militaires israéliennes depuis octobre 2023, des \"milliers d'autres sont toujours portés disparus\"",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/des-milliers-de-personnes-toujours-portees-disparues-le-nombre-de-palestiniens-tues-a-gaza-atteint-75-000-selon-le-decompte-du-ministere-de-la-sante-de-l-enclave_8347403.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "15:26",
-     "texte": "Guerre au Moyen-Orient : quatre morts à Gaza… Ce qu’il faut retenir du lundi 28 décembre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-303-moyen-orient-bilan-resume-aujourdhui-20261228"
       }
      ]
     }
@@ -796,6 +796,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-29",
+     "heure": "06:09",
+     "texte": "Guerre au Soudan : derrière le soutien éthiopien aux FSR, l'engrenage régional",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/afrique/20261229-guerre-soudan-derri%C3%A8re-soutien-%C3%A9thiopien-fsr-engrenage-r%C3%A9gional"
+      }
+     ]
+    },
+    {
      "date": "2026-12-28",
      "heure": "18:19",
      "texte": "Le chef de l'ONU demande la \"cessation immédiate\" des \"attaques transfrontalières\" au Soudan",
@@ -852,18 +864,6 @@ window.VIGIE_DATA={
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1160071"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "15:54",
-     "texte": "Au Soudan, l’armée accuse les paramilitaires d’avoir lancé une attaque de l’Ethiopie voisine, les affrontements ont fait trois morts",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html"
       }
      ]
     }
@@ -924,6 +924,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-29",
+     "heure": "06:09",
+     "texte": "Guerre au Soudan : derrière le soutien éthiopien aux FSR, l'engrenage régional",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/afrique/20261229-guerre-soudan-derri%C3%A8re-soutien-%C3%A9thiopien-fsr-engrenage-r%C3%A9gional"
+      }
+     ]
+    },
+    {
      "date": "2026-12-28",
      "heure": "17:49",
      "texte": "Après l’offensive lancée au Soudan par des paramilitaires en Ethiopie, le risque de l’escalade régionale",
@@ -980,18 +992,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261216-soudan-les-pays-du-g7-s-inqui%C3%A8tent-de-la-pr%C3%A9sence-de-troupes-%C3%A0-la-fronti%C3%A8re-%C3%A9thiopienne"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "15:51",
-     "texte": "Soudan : des frappes de drones de paramilitaires à la frontière avec l’Ethiopie ; les pays du G7 et l’UE appellent à la « désescalade »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/16/soudan-des-frappes-de-drones-de-paramilitaires-a-la-frontiere-avec-l-ethiopie-les-pays-du-g7-et-l-ue-appellent-a-la-desescalade_6822230_3212.html"
       }
      ]
     }
@@ -1198,6 +1198,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-29",
+     "heure": "06:25",
+     "texte": "Mali: nouvelle vague d'«arrestations» par la sécurité d'État",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261229-mali-nouvelle-vague-d-arrestations-par-la-s%C3%A9curit%C3%A9-d-%C3%A9tat"
+      }
+     ]
+    },
+    {
      "date": "2026-12-28",
      "heure": "21:33",
      "texte": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad",
@@ -1256,18 +1268,6 @@ window.VIGIE_DATA={
        "url": "https://www.la-croix.com/international/burkina-faso-au-moins-30-civils-ont-ete-tues-par-des-hommes-armes-dans-l-est-du-pays-20261224"
       }
      ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "11:41",
-     "texte": "Détention de Moussa Kaka au Niger: «Après quatre mois, on ne sait rien sur son état de santé»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261224-d%C3%A9tentiond%C3%A9tention-de-moussa-kaka-au-niger-apr%C3%A8s-quatre-mois-on-ne-sait-rien-sur-son-%C3%A9tat-de-sant%C3%A9-de-moussa-kaka-au-niger-apr%C3%A8s-quatre-mois-on-ne-sait-rien-sur-son-%C3%A9tat-de-sant%C3%A9"
-      }
-     ]
     }
    ]
   },
@@ -1323,6 +1323,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-29",
+     "heure": "10:34",
+     "texte": "Une star de la K-pop appelée à annuler un concert du Nouvel An en Birmanie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/culture/musique/une-star-de-la-k-pop-appelee-a-annuler-un-concert-du-nouvel-an-en-birmanie_8348396.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
     {
      "date": "2026-12-25",
      "heure": "14:33",
@@ -1380,18 +1392,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/malgre-la-guerre-civile-la-malaisie-determinee-a-expulser-des-birmans-dans-leur-pays-20261207"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "13:23",
-     "texte": "Malaisie: 1 450 migrants renvoyés en Birmanie, malgré les alertes des ONG",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261207-malaisie-1-450-migrants-renvoy%C3%A9s-en-birmanie-malgr%C3%A9-les-alertes-des-ong"
       }
      ]
     }
@@ -1842,6 +1842,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-29",
+     "heure": "03:00",
+     "texte": "Haïti: l'armée ivoirienne déploie ses premiers effectifs au sein de la mission multinationale de répression des gangs",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261229-ha%C3%AFti-l-arm%C3%A9e-ivoirienne-d%C3%A9ploie-ses-premiers-effectifs-au-sein-de-la-mission-multinationale-de-r%C3%A9pression-des-gangs"
+      }
+     ]
+    },
+    {
      "date": "2026-12-28",
      "heure": "08:13",
      "texte": "Haïti fait un nouveau pas vers les élections et publie des listes provisoires des candidats autorisés",
@@ -1898,18 +1910,6 @@ window.VIGIE_DATA={
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1160061"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "21:34",
-     "texte": "Haïti: des employés de Médecins sans frontières bloqués dans la commune de Carrefour, théâtre de violents affrontements",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-ha%C3%AFti-des-employ%C3%A9s-de-m%C3%A9decins-sans-fronti%C3%A8res-bloqu%C3%A9s-dans-la-commune-de-carrefour-th%C3%A9%C3%A2tre-de-violents-affrontements"
       }
      ]
     }
@@ -2453,6 +2453,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-29",
+     "heure": "08:00",
+     "texte": "Estonie : des cours de drone dans les lycées",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/estonie-des-cours-de-drone-dans-les-lycees_8347454.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
      "date": "2026-12-26",
      "heure": "05:00",
      "texte": "Estonie : des cours de drone dans les lycées",
@@ -2509,18 +2521,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-images-visualisez-comment-la-russie-renforce-ses-positions-militaires-aux-abords-de-ses-frontieres-avec-la-finlande-et-l-estonie_8320107.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "11:41",
-     "texte": "Estonie : l'Otan s'entraîne à faire face à une éventuelle guerre avec la Russie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-estonie-l-otan-s-entra%C3%AEne-%C3%A0-faire-face-%C3%A0-une-%C3%A9ventuelle-guerre-avec-la-russie"
       }
      ]
     }
@@ -2849,73 +2849,73 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-29",
-     "heure": "00:51",
-     "texte": "À la Havane, des milliers de Cubains descendent dans la rue pour manifester contre les frappes américaines sur l’île",
+     "heure": "11:11",
+     "texte": "DIRECT. Frappes américaines sur Cuba : réunion d’urgence de l’ONU à 16 h... Le point à la mi-journée",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/cuba/a-la-havane-des-milliers-de-cubains-descendent-dans-la-rue-pour-manifester-contre-les-frappes-americaines-sur-lile-d0deafb8-0305-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/direct-attaques-americaines-trump-cuba-usa-attaque-info-aujourdhui-20261229"
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "heure": "00:46",
-     "texte": "Les frappes de Donald Trump sur Cuba condamnées à travers le monde, de nombreux appels au dialogue",
+     "heure": "11:02",
+     "texte": "\"Ici, personne ne se rend, merde !\" : le message de Cuba aux États-Unis après les frappes",
      "origine": "titre",
      "sources": [
       {
        "nom": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne"
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-ici-personne-ne-se-rend-merde-le-message-de-cuba-aux-%C3%A9tats-unis-apr%C3%A8s-les-frappes"
       }
      ]
     },
     {
-     "date": "2026-12-28",
-     "heure": "22:39",
-     "texte": "USA / Cuba : le retour d'un bras de fer historique",
+     "date": "2026-12-29",
+     "heure": "11:01",
+     "texte": "Toute l’info en 2 minutes : Trump menace encore Cuba, un narcotrafiquant disparaît, mort de la doyenne des Français",
      "origine": "titre",
      "sources": [
       {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261228-usa-cuba-le-retour-d-un-bras-de-fer-historique"
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/societe/4272557-20261229-toute-info-2-minutes-trump-menace-encore-cuba-narcotrafiquant-disparait-mort-doyenne-francais?at_medium=display&at_campaign=149"
       }
      ]
     },
     {
-     "date": "2026-12-28",
-     "heure": "22:17",
-     "texte": "Frappes américaines sur La Havane : de Sao Paulo à Paris, la solidarité internationale envers Cuba",
+     "date": "2026-12-29",
+     "heure": "10:49",
+     "texte": "« L’attaque américaine contre Cuba enterre encore un peu plus profondément le droit international »",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-sur-la-havane-de-sao-paulo-a-paris-la-solidarite-internationale-envers-cuba_8347688.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/a-vif/l-attaque-americaine-contre-cuba-enterre-encore-un-peu-plus-profondement-le-droit-international-20261229"
       }
      ]
     },
     {
-     "date": "2026-12-28",
-     "heure": "22:01",
-     "texte": "Un drapeau américain brûlé lors d'un rassemblement à Paris en soutien à Cuba",
+     "date": "2026-12-29",
+     "heure": "10:46",
+     "texte": "EN DIRECT – Frappes américaines sur Cuba : le Royaume-Uni «ne peut pas soutenir» l’opération, affirme le chef de la diplomatie britannique",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/un-drapeau-americain-brule-lors-d-un-rassemblement-a-paris-en-soutien-a-cuba_8347685.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/amerique/en-direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-lonu-doit-se-reunir-ce-mardi-29-decembre-20261229_C2SYVSYJMZFVPAR2DD5EBFF7SM/"
       }
      ]
     },
     {
-     "date": "2026-12-28",
-     "heure": "21:46",
-     "texte": "\"Ce n'est pas vraiment une surprise\" : témoignage et images de Cuba, après les frappes américaines",
+     "date": "2026-12-29",
+     "heure": "10:38",
+     "texte": "«Diktat de la force» contre Cuba et «programme impérialiste» : la communauté internationale condamne «l’agression» des Etats-Unis",
      "origine": "titre",
      "sources": [
       {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-pas-vraiment-surprise-t%C3%A9moignage-images-cuba-apr%C3%A8s-frappes-am%C3%A9ricaines"
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/amerique/diktat-de-la-force-contre-cuba-et-programme-imperialiste-la-communaute-internationale-condamne-lagression-des-etats-unis-20261228_2N6WPP3V3JABZETTCNPWBYTX2M/"
       }
      ]
     }
