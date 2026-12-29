@@ -1,9 +1,9 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-29T11:12:55+00:00",
-  "verification": "2026-12-29T11:12:55+00:00",
+  "genere": "2026-12-29T18:54:31+00:00",
+  "verification": "2026-12-29T18:54:31+00:00",
   "mode": "mots-cles",
-  "sources_ok": 10,
+  "sources_ok": 9,
   "sources_total": 10
  },
  "situations": [
@@ -88,8 +88,8 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-29",
-     "heure": "11:04",
-     "texte": "Guerre en Ukraine : un échange de 700 prisonniers prévu ; frappes mortelles sur Zaporijjia",
+     "heure": "18:35",
+     "texte": "Guerre en Ukraine : frappes mortelles sur Zaporijjia… Le bilan du mardi 29 décembre",
      "origine": "titre",
      "sources": [
       {
@@ -100,61 +100,61 @@ window.VIGIE_DATA={
     },
     {
      "date": "2026-12-29",
-     "heure": "10:57",
-     "texte": "Une nouvelle attaque russe fait trois morts à Zaporijjia, dans le sud de l'Ukraine",
+     "heure": "15:36",
+     "texte": "La France prête à réfléchir à l’interception de missiles russes dans le ciel ukrainien",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-nouvelle-attaque-russe-fait-trois-morts-a-zaporijjia-dans-le-sud-de-l-ukraine_8348477.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "Le Figaro",
+       "url": "https://www.lefigaro.fr/international/la-france-prete-a-reflechir-a-l-interception-de-missiles-russes-dans-le-ciel-ukrainien-20261229"
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "heure": "09:37",
-     "texte": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque russe à Zaporijia s’alourdit, des coupures d’électricité dans plusieurs régions d’Ukraine",
+     "heure": "14:31",
+     "texte": "Guerre en Ukraine : des frappes russes sur la ville de Zaporijjia font au moins trois morts",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261229-guerre-ukraine-frappes-russes-drones-lance-roquettes-ville-zaporijjia-font-trois-morts"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "14:00",
+     "texte": "La guerre en Ukraine à travers les lettres d’Olga et de Sasha : « Pour 2027, j’ai souhaité à tous mes étudiants qu’on puisse enfin enlever le “t” du mot “trêve” et voir ce rêve se réaliser »",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-russe-a-zaporijia-s-alourdit-des-coupures-d-electricite-dans-plusieurs-regions-d-ukraine_6825724_3210.html"
+       "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/29/la-guerre-en-ukraine-a-travers-les-lettres-d-olga-et-de-sasha-pour-2027-j-ai-souhaite-a-tous-mes-etudiants-qu-on-puisse-enfin-enlever-le-t-du-mot-treve-et-voir-ce-reve-se-realiser_6826259_4500055.html"
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "heure": "07:31",
-     "texte": "Kyiv et Moscou annoncent un échange de 700 prisonniers cette semaine",
+     "heure": "13:49",
+     "texte": "Guerre en Ukraine : au moins trois personnes tuées à Soumy",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/europe/kyiv-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine-20261229_SRDTY2JLIFB4XPKO443QKCGHZQ/"
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-guerre-en-ukraine-au-moins-trois-personnes-tu%C3%A9es-%C3%A0-soumy"
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "heure": "06:34",
-     "texte": "Trois morts dans des frappes russes sur le nord-est de l'Ukraine",
+     "heure": "13:46",
+     "texte": "EN DIRECT, guerre en Ukraine : l’UE s’indigne de l’intensification des bombardements russes entre « les cessez-le-feu de fin d’année »",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-morts-dans-des-frappes-russes-dans-le-nord-est-de-l-ukraine_8348231.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "06:30",
-     "texte": "EN DIRECT Guerre en Ukraine : Kiev redoute des bombardements massifs juste avant le Nouvel an…",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4272469-20261229-direct-guerre-ukraine-kiev-redoute-bombardements-massifs-juste-avant-nouvel-an?at_medium=display&at_campaign=149"
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-la-pologne-craint-un-desinteret-de-la-part-des-etats-unis-apres-leur-attaque-sur-cuba_6825724_3210.html"
       }
      ]
     }
@@ -229,6 +229,42 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-29",
+     "heure": "17:00",
+     "texte": "Bombardements américains à Cuba : « Donald Trump, frustré de l’enlisement en Iran, avait envie d’un coup d’éclat pour entretenir sa marque »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/idees/article/2026/12/29/bombardements-americains-a-cuba-donald-trump-frustre-de-l-enlisement-en-iran-avait-envie-d-un-coup-d-eclat-pour-entretenir-sa-marque_6826284_3232.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "16:20",
+     "texte": "La médiation entre l'Iran et les États-Unis peine à produire des résultats",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261229-la-m%C3%A9diation-entre-l-iran-et-les-%C3%A9tats-unis-peine-%C3%A0-produire-des-r%C3%A9sultats"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "15:58",
+     "texte": "« Uncensored library » : comment RSF déjoue la censure russe et iranienne avec sa bibliothèque virtuelle sur Minecraft",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/societe/uncensored-library-comment-rsf-dejoue-la-censure-russe-et-iranienne-avec-sa-bibliotheque-virtuelle-sur-minecraft-20261229"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
      "heure": "10:23",
      "texte": "De l'Iran à Cuba, les interventions militaires de Donald Trump, qui promettait d'être un «président de la paix»",
      "origine": "titre",
@@ -260,42 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/300-appareils-iraniens-et-russes-la-base-navale-de-guantanamo-pour-cible-que-sait-on-du-programme-de-drones-cubain-frappe-par-les-etats-unis-20261228"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "18:58",
-     "texte": "Frappes américaines : «Trump peut difficilement présenter Cuba comme une menace aussi grande que l’Iran»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/frappes-americaines-trump-peut-difficilement-presenter-cuba-comme-une-menace-aussi-grande-que-liran-20261228_4UTCETM35NFO5PS6ZJBHAGPHQ4/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "15:39",
-     "texte": "Iran: Washington propose un dialogue direct, Téhéran dénonce une «guerre psychologique»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261228-iran-washington-propose-un-dialogue-direct-t%C3%A9h%C3%A9ran-d%C3%A9nonce-une-guerre-psychologique"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "14:51",
-     "texte": "Iran, Russie, Mexique, Brésil, France… Les réactions politiques se succèdent après l'attaque des Etats-Unis à Cuba",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/iran-russie-mexique-bresil-france-les-reactions-politiques-se-succedent-apres-l-attaque-des-etats-unis-a-cuba_8347154.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -366,6 +366,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-29",
+     "heure": "14:59",
+     "texte": "Gaza: «Le blocus empêche les humanitaires de faire entrer du matériel pour aider à la population»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261229-gaza-le-blocus-emp%C3%AAche-les-humanitaires-de-faire-entrer-du-mat%C3%A9riel-pour-aider-%C3%A0-la-population"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
      "heure": "08:07",
      "texte": "Le bilan des morts à Gaza atteint 75 000, selon le ministère de la Santé",
      "origine": "titre",
@@ -421,18 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/gaza-le-bilan-des-morts-atteint-75-000-selon-le-ministere-de-la-sante-20261228"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "20:49",
-     "texte": "À Gaza, la guerre a fait plus de 75 000 morts, selon le ministère de la Santé",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9"
       }
      ]
     }
@@ -642,6 +642,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-29",
+     "heure": "15:41",
+     "texte": "EN DIRECT, Cuba : devant l’ONU, les Etats-Unis justifient leur attaque en affirmant qu’ils « ne laisseront pas » l’île devenir « les houthistes des Caraïbes »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-a-la-reunion-d-urgence-de-l-onu-apres-le-bombardement-americain-le-secretaire-general-demande-aux-deux-pays-de-renoncer-a-toute-action-militaire_6826037_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-28",
      "heure": "04:24",
      "texte": "Guerre au Moyen-Orient : 18 morts au Yémen, menace du Hezbollah, frappes israéliennes sur le Liban… Les dernières infos",
@@ -698,18 +710,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/moyen-orient/20261226-arabie-saoudite-riyad-cible-d-une-nouvelle-attaque-houthie-deux-morts-et-24-bless%C3%A9s"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "15:45",
-     "texte": "En Arabie saoudite, deux morts et 24 blessés à Riyad après l’interception d’un missile houthiste",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/26/en-arabie-saoudite-deux-morts-et-24-blesses-a-riyad-apres-l-interception-d-un-missile-houthiste_6825508_3210.html"
       }
      ]
     }
@@ -797,6 +797,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-29",
+     "heure": "16:00",
+     "texte": "Soudan-Éthiopie: «Il y a une convergence d'intérêts entre Addis-Abeba et les FSR»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261229-soudan-%C3%A9thiopie-il-y-a-une-convergence-d-int%C3%A9r%C3%AAts-entre-addis-abeba-et-les-fsr"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
      "heure": "06:09",
      "texte": "Guerre au Soudan : derrière le soutien éthiopien aux FSR, l'engrenage régional",
      "origine": "titre",
@@ -852,18 +864,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/soudan-la-gomme-arabique-l-or-blanc-dune-guerre-sans-fin-20261227"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "12:00",
-     "texte": "Soudan : la guerre gagne l’est du pays, où des milliers de civils avaient trouvé refuge",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160071"
       }
      ]
     }
@@ -925,6 +925,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-29",
+     "heure": "16:00",
+     "texte": "Soudan-Éthiopie: «Il y a une convergence d'intérêts entre Addis-Abeba et les FSR»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261229-soudan-%C3%A9thiopie-il-y-a-une-convergence-d-int%C3%A9r%C3%AAts-entre-addis-abeba-et-les-fsr"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
      "heure": "06:09",
      "texte": "Guerre au Soudan : derrière le soutien éthiopien aux FSR, l'engrenage régional",
      "origine": "titre",
@@ -980,18 +992,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-l-%C3%A9thiopie-joue-t-elle-un-r%C3%B4le-dans-la-guerre-au-soudan"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "16:03",
-     "texte": "Soudan: les pays du G7 s’inquiètent de la présence de troupes à la frontière éthiopienne",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261216-soudan-les-pays-du-g7-s-inqui%C3%A8tent-de-la-pr%C3%A9sence-de-troupes-%C3%A0-la-fronti%C3%A8re-%C3%A9thiopienne"
       }
      ]
     }
@@ -1054,6 +1054,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-29",
+     "heure": "17:37",
+     "texte": "En RDC, les sous-sols du palais présidentiel soupçonnés d’abriter des prisons secrètes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/29/en-rdc-les-sous-sols-du-palais-presidentiel-soupconnes-d-abriter-des-prisons-secretes_6826288_3212.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-28",
      "heure": "16:03",
      "texte": "RDC: après les inondations à Kinshasa, le risque sanitaire s’ajoute au lourd bilan humain",
@@ -1110,18 +1122,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261227-est-de-la-rdc-%C3%A0-uvira-les-combats-perturbent-l-approvisionnement-des-march%C3%A9s-et-font-flamber-les-prix"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "16:07",
-     "texte": "RDC: à Beni, les attaques contre les structures de santé fragilisent la riposte contre Ebola",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261227-rdc-%C3%A0-beni-les-attaques-contre-les-structures-de-sant%C3%A9-fragilisent-la-riposte-contre-ebola"
       }
      ]
     }
@@ -1199,6 +1199,30 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-29",
+     "heure": "18:36",
+     "texte": "Affrontements entre jihadistes au Sahel : «Le Jnim a connu une évolution pragmatique, l’Etat islamique prétend appliquer la charia tout de suite»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/afrique/affrontements-entre-jihadistes-au-sahel-le-jnim-a-connu-une-evolution-pragmatique-letat-islamique-pretend-appliquer-la-charia-tout-de-suite-20261229_2B7PHDBZMJA27MYHORAK6FZ4XI/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "14:15",
+     "texte": "L'Algérie se repositionne dans le Sahel",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-l-alg%C3%A9rie-se-repositionne-dans-le-sahel"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
      "heure": "06:25",
      "texte": "Mali: nouvelle vague d'«arrestations» par la sécurité d'État",
      "origine": "titre",
@@ -1242,30 +1266,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-nig%C3%A9ria-ferme-sa-fronti%C3%A8re-avec-le-niger-face-%C3%A0-l-afflux-des-r%C3%A9fugi%C3%A9s-mahamid"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "15:52",
-     "texte": "Au moins 30 personnes tués par des «hommes armés» non identifiés dans l’est du Burkina Faso",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/afrique/au-moins-30-personnes-tues-par-des-hommes-armes-non-identifies-dans-lest-du-burkina-faso-20261224_4437QCFNW5BP7JA5LR7ZPDNLII/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "13:41",
-     "texte": "Burkina Faso : au moins 30 civils ont été tués par des « hommes armés » dans l’est du pays",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/burkina-faso-au-moins-30-civils-ont-ete-tues-par-des-hommes-armes-dans-l-est-du-pays-20261224"
       }
      ]
     }
@@ -1325,6 +1325,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-29",
+     "heure": "16:08",
+     "texte": "Birmanie: la junte lance des consultations locales de paix, mais exclut d'importants groupes armés ethniques",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-birmanie-la-junte-lance-des-consultations-locales-de-paix-mais-exclut-d-importants-groupes-arm%C3%A9s-ethniques"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
      "heure": "10:34",
      "texte": "Une star de la K-pop appelée à annuler un concert du Nouvel An en Birmanie",
      "origine": "titre",
@@ -1380,18 +1392,6 @@ window.VIGIE_DATA={
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1159989"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "16:17",
-     "texte": "Malgré la guerre civile, la Malaisie déterminée à expulser des Birmans dans leur pays",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/malgre-la-guerre-civile-la-malaisie-determinee-a-expulser-des-birmans-dans-leur-pays-20261207"
       }
      ]
     }
@@ -1843,6 +1843,30 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-29",
+     "heure": "18:15",
+     "texte": "Côte d'Ivoire : plus de 700 soldats déployés en Haïti pour la lutte anti-gang",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-c%C3%B4te-d-ivoire-plus-de-700-soldats-d%C3%A9ploy%C3%A9s-en-ha%C3%AFti-pour-la-lutte-anti-gang"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "16:10",
+     "texte": "La Côte d’Ivoire envoie des militaires pour la lutte contre les gangs en Haïti",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/29/la-cote-d-ivoire-envoie-a-son-tour-des-militaires-pour-la-lutte-contre-les-gangs-en-haiti_6826279_3212.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
      "heure": "03:00",
      "texte": "Haïti: l'armée ivoirienne déploie ses premiers effectifs au sein de la mission multinationale de répression des gangs",
      "origine": "titre",
@@ -1886,30 +1910,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-ha%C3%AFti-habitants-bloqu%C3%A9s-carrefour-onu-r%C3%A9clame-aide-urgente-nations-unies-gangs-s%C3%A9curit%C3%A9-salvador"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "23:57",
-     "texte": "« J’ai juste besoin de sauver ma peau » : en Haïti, 340 000 personnes ont besoin d’une « aide urgente » face aux gangs, alerte l’ONU",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/haiti/jai-juste-besoin-de-sauver-ma-peau-en-haiti-340-000-personnes-ont-besoin-dune-aide-urgente-face-aux-gangs-alerte-lonu-7df397f4-ff28-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "12:00",
-     "texte": "Haïti : à Carrefour, des milliers d’habitants pris au piège des violences armées",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160061"
       }
      ]
     }
@@ -2175,6 +2175,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-29",
+     "heure": "15:22",
+     "texte": "Taïwan : une petite phrase après l’autre, Donald Trump cède à la Chine sur le statut de l’île",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/29/taiwan-une-petite-phrase-apres-l-autre-donald-trump-cede-a-la-chine-sur-le-statut-de-l-ile_6826272_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "11:18",
+     "texte": "Taïwan : Donald Trump continue de donner des gages aux revendications de la Chine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/taiwan-donald-trump-continue-de-donner-des-gages-aux-revendications-de-la-chine-20261229"
+      }
+     ]
+    },
+    {
      "date": "2026-12-28",
      "heure": "13:30",
      "texte": "Taïwan: vives inquiétudes après que Donald Trump a désigné l'île comme faisant partie de la Chine",
@@ -2219,30 +2243,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/asie-pacifique/20261216-une-d%C3%A9l%C3%A9gation-chinoise-effectue-une-rare-visite-%C3%A0-ta%C3%AFwan-pour-parvenir-%C3%A0-un-consensus"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "10:25",
-     "texte": "Taïwan approuve la reprise du nucléaire par un référendum «pas équitable»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261212-ta%C3%AFwan-approuve-la-reprise-du-nucl%C3%A9aire-par-un-r%C3%A9f%C3%A9rendum-pas-%C3%A9quitable"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "23:28",
-     "texte": "Puces Nvidia retrouvées en Chine : Taïwan demande des comptes au géant américain",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261211-puces-nvidia-retrouv%C3%A9es-en-chine-ta%C3%AFwan-demande-des-comptes-au-g%C3%A9ant-am%C3%A9ricain"
       }
      ]
     }
@@ -2585,6 +2585,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-29",
+     "heure": "17:21",
+     "texte": "En Libye, un Haftar peut en cacher un autre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/afrique/en-libye-un-haftar-peut-en-cacher-un-autre-20261229_5HAWLR3K7VHTFD5S4W4B4XSKVA/"
+      }
+     ]
+    },
+    {
      "date": "2026-12-28",
      "heure": "19:01",
      "texte": "L'investiture de Saddam Haftar au commandement de l'ANL annonce une nouvelle période en Libye",
@@ -2641,18 +2653,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-en-libye-saddam-haftar-va-succ%C3%A9der-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e-de-l-est"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "11:23",
-     "texte": "La France rouvre son consulat à Benghazi, espérant regagner de l’influence dans l’Est libyen",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/22/la-france-rouvre-son-consulat-a-benghazi-esperant-regagner-de-l-influence-dans-l-est-libyen_6824495_3212.html"
       }
      ]
     }
@@ -2849,56 +2849,56 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-29",
-     "heure": "11:11",
-     "texte": "DIRECT. Frappes américaines sur Cuba : réunion d’urgence de l’ONU à 16 h... Le point à la mi-journée",
+     "heure": "18:48",
+     "texte": "« Le silence n’est plus une option » : après l’attaque américaine à Cuba, entre 250 et 300 personnes manifestent à Caen",
      "origine": "titre",
      "sources": [
       {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/direct-attaques-americaines-trump-cuba-usa-attaque-info-aujourdhui-20261229"
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/cuba/le-silence-nest-plus-une-option-apres-lattaque-americaine-a-cuba-entre-250-et-300-personnes-manifestent-a-caen-740ac438-03b0-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "heure": "11:02",
-     "texte": "\"Ici, personne ne se rend, merde !\" : le message de Cuba aux États-Unis après les frappes",
+     "heure": "18:43",
+     "texte": "TÉMOIGNAGES. À La Havane, après les frappes américaines, la peur des uns et les espoirs des autres",
      "origine": "titre",
      "sources": [
       {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-ici-personne-ne-se-rend-merde-le-message-de-cuba-aux-%C3%A9tats-unis-apr%C3%A8s-les-frappes"
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/cuba/temoignages-a-la-havane-apres-les-frappes-americaines-la-peur-des-uns-et-les-espoirs-des-autres-d32fa4d6-03ad-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "heure": "11:01",
-     "texte": "Toute l’info en 2 minutes : Trump menace encore Cuba, un narcotrafiquant disparaît, mort de la doyenne des Français",
+     "heure": "18:37",
+     "texte": "« Une attaque sans aucune justification possible » : environ 250 personnes clament à Angers leur soutien au peuple cubain",
      "origine": "titre",
      "sources": [
       {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/societe/4272557-20261229-toute-info-2-minutes-trump-menace-encore-cuba-narcotrafiquant-disparait-mort-doyenne-francais?at_medium=display&at_campaign=149"
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/cuba/une-attaque-sans-aucune-justification-possible-environ-250-personnes-clament-a-angers-leur-soutien-au-peuple-cubain-140ed2c8-03af-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "heure": "10:49",
-     "texte": "« L’attaque américaine contre Cuba enterre encore un peu plus profondément le droit international »",
+     "heure": "18:37",
+     "texte": "Frappes à Cuba : en Vendée, le Parti communiste propose aux communes jumelées avec des villes américaines de « manifester leur désaccord »",
      "origine": "titre",
      "sources": [
       {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/a-vif/l-attaque-americaine-contre-cuba-enterre-encore-un-peu-plus-profondement-le-droit-international-20261229"
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/cuba/frappes-a-cuba-en-vendee-le-parti-communiste-propose-aux-communes-jumelees-avec-des-villes-americaines-de-manifester-leur-desaccord-c5f4c2d4-03b1-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     },
     {
      "date": "2026-12-29",
-     "heure": "10:46",
-     "texte": "EN DIRECT – Frappes américaines sur Cuba : le Royaume-Uni «ne peut pas soutenir» l’opération, affirme le chef de la diplomatie britannique",
+     "heure": "18:34",
+     "texte": "EN DIRECT – Frappes américaines sur La Havane : Trump a «fait son devoir» selon les Etats-Unis, Cuba appelle l’ONU à «empêcher toute nouvelle agression»",
      "origine": "titre",
      "sources": [
       {
@@ -2909,13 +2909,13 @@ window.VIGIE_DATA={
     },
     {
      "date": "2026-12-29",
-     "heure": "10:38",
-     "texte": "«Diktat de la force» contre Cuba et «programme impérialiste» : la communauté internationale condamne «l’agression» des Etats-Unis",
+     "heure": "18:34",
+     "texte": "« En frappant Cuba, Donald Trump impose son agenda au Congrès» : La Havane au cœur d’un bras de fer politique américain",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/diktat-de-la-force-contre-cuba-et-programme-imperialiste-la-communaute-internationale-condamne-lagression-des-etats-unis-20261228_2N6WPP3V3JABZETTCNPWBYTX2M/"
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/etats-unis/donald-trump/en-frappant-cuba-donald-trump-impose-son-agenda-au-congres-la-havane-au-cur-dun-bras-de-fer-politique-americain-d9a80daa-038d-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -2960,6 +2960,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2026-12-29",
+     "heure": "17:28",
+     "texte": "Cuba-Venezuela : peut-on comparer Díaz-Canel et Maduro ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-venezuela-peut-on-comparer-d%C3%ADaz-canel-et-maduro"
+      }
+     ]
+    },
     {
      "date": "2026-12-28",
      "heure": "12:45",
@@ -3017,18 +3029,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/venezuela/au-venezuela-le-double-seisme-de-juin-a-fait-34-800-morts-selon-une-etude-probabiliste_8343359.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "04:00",
-     "texte": "Au Venezuela, six mois après les séismes, des bénévoles toujours à la recherche des corps perdus de La Guaira : « Je laisserai de la place à la douleur après ma mission »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/24/au-venezuela-six-mois-apres-les-seismes-des-benevoles-toujours-a-la-recherche-des-corps-perdus-de-la-guaira-je-laisserai-de-la-place-a-la-douleur-apres-ma-mission_6825035_3210.html"
       }
      ]
     }
