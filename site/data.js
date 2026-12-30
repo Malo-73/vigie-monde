@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-30T00:46:44+00:00",
-  "verification": "2026-12-30T00:46:44+00:00",
+  "genere": "2026-12-30T07:59:29+00:00",
+  "verification": "2026-12-30T07:59:29+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,55 +88,55 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-30",
-     "heure": "00:09",
-     "texte": "La capitale ukrainienne attaquée quelques heures avant la trêve du Nouvel an",
+     "heure": "07:50",
+     "texte": "Conflit entre la Russie et l’Ukraine : « Une trêve au nom de Noël oblige ceux qui l’invoquent »",
      "origine": "titre",
      "sources": [
       {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions"
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/a-vif/conflit-entre-la-russie-et-l-ukraine-une-treve-au-nom-de-noel-oblige-ceux-qui-linvoquent-20261230"
       }
      ]
     },
     {
-     "date": "2026-12-29",
-     "heure": "22:46",
-     "texte": "DIRECT - Guerre en Ukraine: des explosions retentissent à Kiev après une alerte aux missiles russes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "22:19",
-     "texte": "Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An",
+     "date": "2026-12-30",
+     "heure": "07:38",
+     "texte": "Frappes russes en Ukraine : pas de répit avant la trêve",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/frappes-russes-en-ukraine-pas-de-repit-avant-la-treve_8349557.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-29",
-     "heure": "21:39",
-     "texte": "Guerre en Ukraine : le Philharmonique de Vienne défend le choix controversé d'un chef d'orchestre russe pour son concert du Nouvel An",
+     "date": "2026-12-30",
+     "heure": "06:52",
+     "texte": "Des frappes russes provoquent une panne d'électricité totale dans le centre de l'Ukraine, 223 mineurs bloqués sous terre",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/guerre-en-ukraine-le-philharmonique-de-vienne-defend-le-choix-controverse-d-un-chef-d-orchestre-russe-pour-son-concert-du-nouvel-an_8348933.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-causent-une-panne-d-electricite-totale-dans-le-centre-de-l-ukraine-223-mineurs-sont-bloques-sous-terre_8349470.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-29",
-     "heure": "20:59",
+     "date": "2026-12-30",
+     "heure": "06:07",
+     "texte": "EN DIRECT Guerre en Ukraine : Nouvel échange de prisonniers, Kiev ciblée par des frappes dans la nuit...",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4272669-20261230-direct-guerre-ukraine-nouvel-echange-prisonniers-kiev-ciblee-frappes-nuit?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "05:45",
      "texte": "« Dans quelques mois, Kramatorsk sera entièrement rasée » : dans le Donbass, les Ukrainiens s’accrochent aux villes-forteresses pilonnées par les Russes",
      "origine": "titre",
      "sources": [
@@ -147,14 +147,14 @@ window.VIGIE_DATA={
      ]
     },
     {
-     "date": "2026-12-29",
-     "heure": "18:35",
-     "texte": "Guerre en Ukraine : frappes mortelles sur Zaporijjia… Le bilan du mardi 29 décembre",
+     "date": "2026-12-30",
+     "heure": "04:55",
+     "texte": "Nuit à haut risque en Ukraine avant la trêve du Nouvel an",
      "origine": "titre",
      "sources": [
       {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1770-point-conflit-ukrainien-poutine-aujourdhui-20261229"
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-nuit-%C3%A0-haut-risque-en-ukraine-avant-la-tr%C3%AAve-du-nouvel-an"
       }
      ]
     }
@@ -1198,6 +1198,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-30",
+     "heure": "05:33",
+     "texte": "Mali: la guerre des airs se poursuit dans la région de Kidal",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261230-mali-la-guerre-des-airs-se-poursuit-dans-la-r%C3%A9gion-de-kidal"
+      }
+     ]
+    },
+    {
      "date": "2026-12-29",
      "heure": "18:36",
      "texte": "Affrontements entre jihadistes au Sahel : «Le Jnim a connu une évolution pragmatique, l’Etat islamique prétend appliquer la charia tout de suite»",
@@ -1254,18 +1266,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/religion/burkina-faso-un-influent-pasteur-enleve-par-des-hommes-armes-a-ouagadougou-20261225"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "18:08",
-     "texte": "Le Nigéria ferme sa frontière avec le Niger face à l'afflux des réfugiés Mahamid",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-nig%C3%A9ria-ferme-sa-fronti%C3%A8re-avec-le-niger-face-%C3%A0-l-afflux-des-r%C3%A9fugi%C3%A9s-mahamid"
       }
      ]
     }
@@ -2318,6 +2318,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-30",
+     "heure": "05:04",
+     "texte": "La Corée du Sud accuse la Corée du Nord d’avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
      "heure": "00:02",
      "texte": "La Corée du Nord aurait volé le montant record de 7 milliards de dollars en cryptomonnaies en 2026, selon Séoul",
      "origine": "titre",
@@ -2373,18 +2385,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/asie-pacifique/20261222-kim-jong-un-promet-de-renforcer-les-forces-nucl%C3%A9aires-de-la-cor%C3%A9e-du-nord"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "23:39",
-     "texte": "Corée du Nord : Kim Jong-un annonce de nouvelles mesures de dissuasion nucléaire",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/coree_du_nord/4271539-20261222-coree-nord-kim-jong-annonce-nouvelles-mesures-dissuasion-nucleaire?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -2453,6 +2453,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-30",
+     "heure": "05:00",
+     "texte": "Pourquoi la Russie lorgne la Lettonie, l’Estonie et la Lituanie : « Dans le narratif russe, quand vous lui avez appartenu une fois, vous devez encore lui appartenir »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/30/pourquoi-la-russie-lorgne-la-lettonie-l-estonie-et-la-lituanie-dans-le-narratif-russe-quand-vous-lui-avez-appartenu-une-fois-vous-devez-encore-lui-appartenir_6826553_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-29",
      "heure": "08:00",
      "texte": "Estonie : des cours de drone dans les lycées",
@@ -2509,18 +2521,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/l-estonie-un-pays-a-la-pointe-de-la-cybersecurite-dans-tous-les-aspects-du-quotidien_8325933.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "05:02",
-     "texte": "EN IMAGES. Visualisez comment la Russie renforce ses positions militaires aux abords de ses frontières avec la Finlande et l'Estonie",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-images-visualisez-comment-la-russie-renforce-ses-positions-militaires-aux-abords-de-ses-frontieres-avec-la-finlande-et-l-estonie_8320107.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -2848,74 +2848,74 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
-     "date": "2026-12-29",
-     "heure": "23:12",
-     "texte": "Frappes américaines à Cuba : condamnation du Conseil de sécurité de l’ONU, réouverture de l’espace aérien cubain… Les dernières infos",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/cuba/frappes-americaines-a-cuba-condamnation-du-conseil-de-securite-de-lonu-reouverture-de-lespace-aerien-cubain-les-dernieres-infos-f9c688de-03d6-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "22:12",
-     "texte": "VIDEO. Après les frappes américaines, Cuba tourne au ralenti",
+     "date": "2026-12-30",
+     "heure": "07:42",
+     "texte": "DIRECT. Frappes américaines à Cuba : les Etats-Unis sont en pourparlers avec l'île, affirme Donald Trump",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/apres-les-frappes-americaines-cuba-tourne-au-ralenti_8349014.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-29",
-     "heure": "20:52",
-     "texte": "Crise cubaine : l'ONU prisonnière du droit de veto ?",
+     "date": "2026-12-30",
+     "heure": "07:36",
+     "texte": "DIRECT. Attaque américaine sur Cuba : pourparlers entre La Havane et Washington ; des opposants arrêtés",
      "origine": "titre",
      "sources": [
       {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261229-crise-cubaine-l-onu-prisonni%C3%A8re-du-droit-de-veto"
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/direct-attaques-americaines-trump-cuba-usa-attaque-info-aujourdhui-20261230"
       }
      ]
     },
     {
-     "date": "2026-12-29",
-     "heure": "20:45",
-     "texte": "Frappes américaines sur La Havane : Trump a «fait son devoir» selon les Etats-Unis, Cuba appelle l’ONU à «empêcher toute nouvelle agression»",
+     "date": "2026-12-30",
+     "heure": "07:26",
+     "texte": "Derrière les frappes américaines sur Cuba, les ambitions économiques de Donald Trump",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/en-direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-lonu-doit-se-reunir-ce-mardi-29-decembre-20261229_C2SYVSYJMZFVPAR2DD5EBFF7SM/"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/derriere-les-frappes-americaines-sur-cuba-les-ambitions-economiques-de-donald-trump_8314824.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-29",
-     "heure": "20:43",
-     "texte": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
+     "date": "2026-12-30",
+     "heure": "07:06",
+     "texte": "Cuba : A l'ONU, les États-Unis sur le banc des accusés",
      "origine": "titre",
      "sources": [
       {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-menace-r%C3%A9elle-coup-bluff-montrent-images-drones-cubains-partag%C3%A9es-trump"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/cuba-a-l-onu-les-etats-unis-sur-le-banc-des-accuses_8349524.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-29",
-     "heure": "20:25",
-     "texte": "Attaque contre Cuba : La rivalité entre J.D. Vance et Marco Rubio éclate au grand jour",
+     "date": "2026-12-30",
+     "heure": "07:00",
+     "texte": "\"En une heure, il gagne 10 000 dollars\" : nouveaux soupçons de paris frauduleux sur Polymarket après les frappes américaines sur Cuba",
      "origine": "titre",
      "sources": [
       {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4272652-20261229-attaque-contre-cuba-rivalite-entre-vance-marco-rubio-eclate-grand-jour?at_medium=display&at_campaign=149"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/nouveaux-soupcons-de-paris-frauduleux-sur-polymarket-apres-les-frappes-americaines-sur-cuba_8349518.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "06:47",
+     "texte": "Cuba : « Le peuple cubain mérite de pouvoir déterminer qui le dirige », selon Marco Rubio",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-selon-marco-rubio_6826037_3210.html"
       }
      ]
     }
