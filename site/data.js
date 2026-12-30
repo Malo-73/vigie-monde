@@ -1,9 +1,9 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-30T16:14:24+00:00",
-  "verification": "2026-12-30T16:14:24+00:00",
+  "genere": "2026-12-30T22:11:50+00:00",
+  "verification": "2026-12-30T22:11:50+00:00",
   "mode": "mots-cles",
-  "sources_ok": 10,
+  "sources_ok": 9,
   "sources_total": 10
  },
  "situations": [
@@ -88,7 +88,7 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-30",
-     "heure": "16:05",
+     "heure": "22:05",
      "texte": "DIRECT. Guerre en Ukraine : le Kremlin envisage \"un nouveau cycle de négociations\" sous médiation américaine en janvier à Abou Dhabi",
      "origine": "titre",
      "sources": [
@@ -100,8 +100,44 @@ window.VIGIE_DATA={
     },
     {
      "date": "2026-12-30",
-     "heure": "16:02",
-     "texte": "Guerre en Ukraine : frappes mortelles avant la trêve du Nouvel an ; 350 prisonniers échangés",
+     "heure": "21:26",
+     "texte": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An entre en vigueur ; des morts signalés juste avant dans l’oblast occupé de Louhansk",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-entre-en-vigueur-des-morts-signales-juste-avant-dans-l-oblast-occupe-de-louhansk_6825724_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "21:11",
+     "texte": "🔴 Début de la trêve du Nouvel An après des frappes meurtrières entre l'Ukraine et la Russie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261230-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an-entre-la-russie-et-l-ukraine-apr%C3%A8s-de-nouvelles-frappes-meurtri%C3%A8res"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "18:58",
+     "texte": "L’Italie suspend ses livraisons d’armes à l’Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/30/l-italie-suspend-ses-livraisons-d-armes-a-l-ukraine_6826636_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "18:37",
+     "texte": "Guerre en Ukraine : 350 prisonniers échangés dans chaque camp... Le bilan du mercredi 30 décembre",
      "origine": "titre",
      "sources": [
       {
@@ -112,49 +148,13 @@ window.VIGIE_DATA={
     },
     {
      "date": "2026-12-30",
-     "heure": "14:37",
-     "texte": "Entre Cuba et l’Ukraine, La France insoumise accusée d’un «deux poids, deux mesures»",
+     "heure": "17:51",
+     "texte": "Guerre en Ukraine: à qui profitent vraiment les trêves entre Kiev et Moscou?",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/politique/entre-cuba-et-lukraine-la-france-insoumise-accusee-dun-deux-poids-deux-mesures-20261230_V7JO4ZGHWZHOPA5VL7JD4NLX6E/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "14:20",
-     "texte": "« C’est un génocide énergétique » : d’Odessa à Dnipro, avec les sauveteurs du réseau électrique ukrainien visé par Moscou",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/conjoncture/tout-le-monde-a-peur-mais-nous-devons-le-faire-d-odessa-a-dnipro-avec-les-sauveteurs-du-reseau-electrique-ukrainien-vise-par-moscou-20261230"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "14:15",
-     "texte": "La Russie affirme avoir échangé avec l'Ukraine 350 prisonniers de guerre de chaque camp",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261230-russie-dit-avoir-%C3%A9chang%C3%A9-ukraine-350-prisonniers-guerre-chaque-camp"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "13:54",
-     "texte": "Guerre en Ukraine : de nouvelles frappes mortelles à quelques heures de la trêve du Nouvel An.",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-de-nouvelles-frappes-mortelles-a-quelques-heures-de-la-treve-du-nouvel-an_8350043.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/europe/20261230-guerre-en-ukraine-%C3%A0-qui-profitent-vraiment-les-tr%C3%AAves-entre-kiev-et-moscou"
       }
      ]
     }
@@ -229,6 +229,30 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-30",
+     "heure": "19:35",
+     "texte": "Irak: le groupe armé pro-iranien Al-Noujaba accepte le démantèlement d'une de ses brigades",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261230-irak-le-groupe-arm%C3%A9-pro-iranien-al-noujaba-accepte-le-d%C3%A9mant%C3%A8lement-d-une-de-ses-brigades"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "19:21",
+     "texte": "L'Iran met la Corée du sud en garde après l'expansion de sa mission navale près du détroit d'Ormuz",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261230-l-iran-met-la-cor%C3%A9e-du-sud-en-garde-apr%C3%A8s-l-expansion-de-sa-mission-navale-pr%C3%A8s-du-d%C3%A9troit-d-ormuz"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
      "heure": "15:20",
      "texte": "Des touristes iraniens bloqués en Thaïlande après la suspension de leurs vols par les États-Unis",
      "origine": "titre",
@@ -272,30 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/30/thailande-des-touristes-iraniens-bloques-a-phuket-au-c-ur-d-une-passe-d-armes-entre-washington-et-teheran_6826588_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "11:23",
-     "texte": "L’Arménie choisit le groupe français Egis pour concevoir la « Trump Route », un couloir commercial prévu pour contourner la Russie et l’Iran",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/30/l-armenie-choisit-un-groupe-francais-pour-concevoir-la-trump-route-un-couloir-commercial-prevu-pour-contourner-la-russie-et-l-iran_6826580_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "17:00",
-     "texte": "Bombardements américains à Cuba : « Donald Trump, frustré de l’enlisement en Iran, avait envie d’un coup d’éclat pour entretenir sa marque »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/idees/article/2026/12/29/bombardements-americains-a-cuba-donald-trump-frustre-de-l-enlisement-en-iran-avait-envie-d-un-coup-d-eclat-pour-entretenir-sa-marque_6826284_3232.html"
       }
      ]
     }
@@ -366,6 +366,30 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-30",
+     "heure": "18:00",
+     "texte": "A Gaza, le « cessez-le-feu » meurtrier perdure, malgré l’arrivée de Gadi Eisenkot à la tête du gouvernement israélien",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/30/a-gaza-le-cessez-le-feu-meurtrier-perdure-malgre-l-arrivee-de-gadi-eisenkot-a-la-tete-du-gouvernement-israelien_6826631_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "17:59",
+     "texte": "Gaza toujours interdite d’accès à la presse étrangère par les autorités israéliennes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/30/gaza-toujours-interdite-d-acces-a-la-presse-etrangere-par-les-autorites-israeliennes_6826630_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
      "heure": "14:19",
      "texte": "Après la visite de Jean-Noël Barrot à la frontière de Gaza, le collectif de solidarité avec la Palestine appelle à la mobilisation, à Caen",
      "origine": "titre",
@@ -409,30 +433,6 @@ window.VIGIE_DATA={
       {
        "nom": "Ouest-France",
        "url": "https://www.ouest-france.fr/monde/gaza/le-bilan-des-morts-a-gaza-atteint-75-000-personnes-selon-le-ministere-de-la-sante-de-lenclave-953fa50c-035a-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "07:47",
-     "texte": "Bande de Gaza : 75 000 personnes ont été tuées depuis le début de la guerre, selon le ministère de la santé du Hamas",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/29/bande-de-gaza-75-000-personnes-ont-ete-tuees-depuis-le-debut-de-la-guerre-selon-le-ministere-de-la-sante-du-hamas_6826223_6325529.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "22:59",
-     "texte": "Gaza : Le bilan des morts atteint 75.000, selon le ministère de la Santé",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/israel/4272488-20261228-gaza-bilan-morts-atteint-75-000-selon-ministere-sante?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -507,8 +507,20 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-30",
+     "heure": "20:49",
+     "texte": "Au Liban, Israël dit avoir frappé un car transportant des armes du Hezbollah, qui dément",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-israel-dit-avoir-frappe-un-car-transportant-des-armes-du-hezbollah-qui-dement_8350469.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
      "heure": "15:59",
-     "texte": "Liban: l'armée israélienne dit avoir frappé un véhicule transportant des armes pour le Hezbollah",
+     "texte": "Liban: l'armée israélienne frappe un car, l'accusant de transporter des armes pour le Hezbollah",
      "origine": "titre",
      "sources": [
       {
@@ -562,18 +574,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-apr%C3%A8s-les-frappes-isra%C3%A9liennes-le-hezbollah-reprend-sa-mobilisation"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "08:51",
-     "texte": "Liban : De fortes explosions à Beyrouth, le Hezbollah évoque un accident industriel et non une frappe israélienne",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4272379-20261228-liban-fortes-explosions-beyrouth-hezbollah-evoque-accident-industriel-non-frappe-israelienne?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -796,6 +796,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-30",
+     "heure": "16:21",
+     "texte": "Au Soudan, des archéologues détectives traquent les œuvres pillées",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/culture/au-soudan-des-archeologues-detectives-traquent-les-oeuvres-pillees-20261230_JUS65C3XPFFZFO3CACMF7DGPEM/"
+      }
+     ]
+    },
+    {
      "date": "2026-12-29",
      "heure": "23:31",
      "texte": "Soudan: la Ligue arabe condamne à l'unanimité l'«agression» éthiopienne",
@@ -852,18 +864,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/afrique/article/2026/12/28/apres-l-offensive-lancee-au-soudan-par-des-paramilitaires-depuis-l-ethiopie-le-risque-de-l-escalade-regionale_6826082_3212.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "14:24",
-     "texte": "Est du Soudan: des milliers de personnes fuient les combats, l'Éthiopie à nouveau accusée d'ingérence",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261228-est-du-soudan-des-milliers-de-personnes-fuient-les-combats-l-%C3%A9thiopie-%C3%A0-nouveau-accus%C3%A9e-d-ing%C3%A9rence"
       }
      ]
     }
@@ -1055,6 +1055,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-30",
+     "heure": "16:09",
+     "texte": "En RDC, de jeunes danseurs font vivre le Breakdance",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-en-rdc-de-jeunes-danseurs-font-vivre-le-breakdance"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
      "heure": "09:10",
      "texte": "\"Ils m'ont aspergée d'essence\" : en RD Congo, les agressions de soignants d'Ebola en hausse",
      "origine": "titre",
@@ -1110,18 +1122,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261228-rdc-apr%C3%A8s-les-inondations-%C3%A0-kinshasa-le-risque-sanitaire-s-ajoute-au-lourd-bilan-humain"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "15:00",
-     "texte": "Ebola en RDC : un centre de santé vandalisé à Beni",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-ebola-en-rdc-un-centre-de-sant%C3%A9-vandalis%C3%A9-%C3%A0-beni"
       }
      ]
     }
@@ -1199,6 +1199,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-30",
+     "heure": "21:20",
+     "texte": "Les Mahamid expulsés fuient le Niger alors que les frontières se ferment et que l'échéance approche",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261230-les-mahamid-expuls%C3%A9s-fuient-le-niger-alors-que-les-fronti%C3%A8res-se-ferment-et-que-l-%C3%A9ch%C3%A9ance-approche"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
      "heure": "16:00",
      "texte": "Sommés de quitter le Niger avant le 31 décembre, des dizaines de milliers d’Arabes mahamid fuient vers le Tchad et le Nigeria",
      "origine": "titre",
@@ -1254,18 +1266,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-l-alg%C3%A9rie-se-repositionne-dans-le-sahel"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "06:25",
-     "texte": "Mali: nouvelle vague d'«arrestations» par la sécurité d'État",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261229-mali-nouvelle-vague-d-arrestations-par-la-s%C3%A9curit%C3%A9-d-%C3%A9tat"
       }
      ]
     }
@@ -1595,6 +1595,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-30",
+     "heure": "17:01",
+     "texte": "Donald Trump veut interdire les transferts d’argent vers la Somalie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-donald-trump-veut-interdire-les-transferts-d-argent-vers-la-somalie"
+      }
+     ]
+    },
+    {
      "date": "2026-12-28",
      "heure": "22:11",
      "texte": "États-Unis: Donald Trump menace d'interdire les transferts d'argent vers la Somalie",
@@ -1651,18 +1663,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-un-juge-donne-un-repit-aux-refugies-somaliens-en-suspendant-leur-expulsion-voulue-par-l-administration-trump_6824965_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "17:42",
-     "texte": "États-Unis: l'administration Trump ouvre la voie à l'expulsion de milliers de réfugiés somaliens",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-l-administration-trump-ouvre-la-voie-%C3%A0-l-expulsion-de-milliers-de-r%C3%A9fugi%C3%A9s-somaliens"
       }
      ]
     }
@@ -2849,8 +2849,20 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-30",
-     "heure": "16:00",
-     "texte": "DIRECT. Attaque américaine sur Cuba : le pape Léon XIV appelle à un « dialogue constructif »",
+     "heure": "21:40",
+     "texte": "Donald Trump veut négocier avec Cuba : qui sont les héritiers de la famille Castro ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/donald-trump-veut-negocier-avec-cuba-qui-sont-les-heritiers-de-la-famille-castro_8350472.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "19:02",
+     "texte": "Attaque américaine sur Cuba : le pape Léon XIV appelle à un « dialogue constructif »... Ce qu’il faut retenir",
      "origine": "titre",
      "sources": [
       {
@@ -2861,61 +2873,49 @@ window.VIGIE_DATA={
     },
     {
      "date": "2026-12-30",
-     "heure": "15:55",
-     "texte": "Frappes sur Cuba : Donald Trump peut-il appliquer la même recette qu'au Venezuela ?",
+     "heure": "18:35",
+     "texte": "« Face à une telle misère, ils rêvent que quelqu’un les sauve » : cette Bretonne était présente à Cuba lors des frappes américaines",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/bretagne/finistere/face-a-une-telle-misere-ils-revent-que-quelquun-les-sauve-cette-bretonne-etait-presente-a-cuba-lors-des-frappes-americaines-eba66ca0-0472-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "17:04",
+     "texte": "Après les frappes contre Cuba, Trump n'obtient qu'un soutien mitigé de ses alliés d'Amérique latine",
      "origine": "titre",
      "sources": [
       {
        "nom": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-frappe-cuba-trump-peut-appliquer-m%C3%AAme-recette-venezuela"
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-frappes-cuba-mar-a-lago-trump-obtient-soutien-mitig%C3%A9-ses-alli%C3%A9s-am%C3%A9rique-latine"
       }
      ]
     },
     {
      "date": "2026-12-30",
-     "heure": "15:22",
-     "texte": "Les images d’armement cubain diffusées par l’administration Trump sont-elles la preuve d’une menace réelle pour les Etats-Unis ?",
+     "heure": "16:54",
+     "texte": "La crise des déchets à Cuba est-elle réellement la faute du communisme ?",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/30/les-images-d-armement-cubain-brandies-par-l-administration-trump-sont-elles-la-preuve-d-une-menace-reelle-pour-les-etats-unis_6826607_6717263.html"
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-crise-d%C3%A9chets-cuba-est-elle-r%C3%A9ellement-faute-communisme"
       }
      ]
     },
     {
      "date": "2026-12-30",
-     "heure": "15:03",
-     "texte": "Les images satellites des dégâts causés par les bombardements américains à Cuba",
+     "heure": "16:45",
+     "texte": "Cuba : plusieurs ONG dont Amnesty International réclament la libération des opposants arrêtés depuis l’attaque des Etats-Unis",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/30/les-images-satellites-des-degats-causes-par-les-frappes-americaines-a-cuba_6826604_6717263.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "15:02",
-     "texte": "« Cuba libre », « agression impérialiste »… Après les frappes sur La Havane, l’Amérique latine divisée",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/cuba-libre-agression-imperialiste-apres-les-frappes-sur-la-havane-l-amerique-latine-divisee-20261230"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "14:43",
-     "texte": "Des métaux \"essentiels\" : le nickel et le cobalt, les autres motivations de Donald Trump pour cibler Cuba ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/des-metaux-essentiels-le-nickel-et-cobalt-les-autres-motivations-de-donald-trump-pour-cibler-cuba_8348705.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/amerique/a-cuba-des-ong-alertent-sur-plusieurs-arrestations-dopposants-politiques-apres-les-frappes-americaines-20261229_A7LB3I57TRAMFEOGAVUQGG3SCA/"
       }
      ]
     }
