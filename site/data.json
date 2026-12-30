@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere": "2026-12-30T07:59:29+00:00",
-  "verification": "2026-12-30T07:59:29+00:00",
+  "genere": "2026-12-30T16:14:24+00:00",
+  "verification": "2026-12-30T16:14:24+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,73 +88,73 @@
    "depeches": [
     {
      "date": "2026-12-30",
-     "heure": "07:50",
-     "texte": "Conflit entre la Russie et l’Ukraine : « Une trêve au nom de Noël oblige ceux qui l’invoquent »",
+     "heure": "16:05",
+     "texte": "DIRECT. Guerre en Ukraine : le Kremlin envisage \"un nouveau cycle de négociations\" sous médiation américaine en janvier à Abou Dhabi",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-apres-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres_8350064.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "16:02",
+     "texte": "Guerre en Ukraine : frappes mortelles avant la trêve du Nouvel an ; 350 prisonniers échangés",
      "origine": "titre",
      "sources": [
       {
        "nom": "La Croix",
-       "url": "https://www.la-croix.com/a-vif/conflit-entre-la-russie-et-l-ukraine-une-treve-au-nom-de-noel-oblige-ceux-qui-linvoquent-20261230"
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1771-point-conflit-ukrainien-poutine-aujourdhui-20261230"
       }
      ]
     },
     {
      "date": "2026-12-30",
-     "heure": "07:38",
-     "texte": "Frappes russes en Ukraine : pas de répit avant la trêve",
+     "heure": "14:37",
+     "texte": "Entre Cuba et l’Ukraine, La France insoumise accusée d’un «deux poids, deux mesures»",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/frappes-russes-en-ukraine-pas-de-repit-avant-la-treve_8349557.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/politique/entre-cuba-et-lukraine-la-france-insoumise-accusee-dun-deux-poids-deux-mesures-20261230_V7JO4ZGHWZHOPA5VL7JD4NLX6E/"
       }
      ]
     },
     {
      "date": "2026-12-30",
-     "heure": "06:52",
-     "texte": "Des frappes russes provoquent une panne d'électricité totale dans le centre de l'Ukraine, 223 mineurs bloqués sous terre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-causent-une-panne-d-electricite-totale-dans-le-centre-de-l-ukraine-223-mineurs-sont-bloques-sous-terre_8349470.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "06:07",
-     "texte": "EN DIRECT Guerre en Ukraine : Nouvel échange de prisonniers, Kiev ciblée par des frappes dans la nuit...",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4272669-20261230-direct-guerre-ukraine-nouvel-echange-prisonniers-kiev-ciblee-frappes-nuit?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "05:45",
-     "texte": "« Dans quelques mois, Kramatorsk sera entièrement rasée » : dans le Donbass, les Ukrainiens s’accrochent aux villes-forteresses pilonnées par les Russes",
+     "heure": "14:20",
+     "texte": "« C’est un génocide énergétique » : d’Odessa à Dnipro, avec les sauveteurs du réseau électrique ukrainien visé par Moscou",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/dans-quelques-mois-kramatorsk-sera-entierement-rasee-dans-le-donbass-les-ukrainiens-s-accrochent-aux-villes-forteresses-pilonnees-par-les-russes-20261229"
+       "url": "https://www.lefigaro.fr/conjoncture/tout-le-monde-a-peur-mais-nous-devons-le-faire-d-odessa-a-dnipro-avec-les-sauveteurs-du-reseau-electrique-ukrainien-vise-par-moscou-20261230"
       }
      ]
     },
     {
      "date": "2026-12-30",
-     "heure": "04:55",
-     "texte": "Nuit à haut risque en Ukraine avant la trêve du Nouvel an",
+     "heure": "14:15",
+     "texte": "La Russie affirme avoir échangé avec l'Ukraine 350 prisonniers de guerre de chaque camp",
      "origine": "titre",
      "sources": [
       {
        "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-nuit-%C3%A0-haut-risque-en-ukraine-avant-la-tr%C3%AAve-du-nouvel-an"
+       "url": "https://www.france24.com/fr/europe/20261230-russie-dit-avoir-%C3%A9chang%C3%A9-ukraine-350-prisonniers-guerre-chaque-camp"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "13:54",
+     "texte": "Guerre en Ukraine : de nouvelles frappes mortelles à quelques heures de la trêve du Nouvel An.",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-de-nouvelles-frappes-mortelles-a-quelques-heures-de-la-treve-du-nouvel-an_8350043.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -228,6 +228,66 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-30",
+     "heure": "15:20",
+     "texte": "Des touristes iraniens bloqués en Thaïlande après la suspension de leurs vols par les États-Unis",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261230-des-touristes-iraniens-bloqu%C3%A9s-en-tha%C3%AFlande-apr%C3%A8s-la-suspension-de-leurs-vols-par-les-%C3%A9tats-unis"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "14:15",
+     "texte": "L’Iran aurait livré des drones à Cuba qui auraient pu servir à attaquer les Etats-Unis, selon les renseignements israéliens",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/amerique/liran-aurait-livre-des-drones-a-cuba-qui-auraient-pu-servir-a-attaquer-les-etats-unis-selon-les-renseignements-israeliens-20261230_CX3QHRPXKVAPDFVIFWN6JWONMM/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "14:12",
+     "texte": "Irak, Iran et Cuba: comment les États-Unis ont justifié des guerres et opérations contestées",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-irak-iran-et-cuba-comment-les-%C3%A9tats-unis-ont-justifi%C3%A9-des-guerres-et-op%C3%A9rations-contest%C3%A9es"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "12:43",
+     "texte": "Thaïlande : des touristes iraniens bloqués à Phuket au cœur d’une passe d’armes entre Washington et Téhéran",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/30/thailande-des-touristes-iraniens-bloques-a-phuket-au-c-ur-d-une-passe-d-armes-entre-washington-et-teheran_6826588_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "11:23",
+     "texte": "L’Arménie choisit le groupe français Egis pour concevoir la « Trump Route », un couloir commercial prévu pour contourner la Russie et l’Iran",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/30/l-armenie-choisit-un-groupe-francais-pour-concevoir-la-trump-route-un-couloir-commercial-prevu-pour-contourner-la-russie-et-l-iran_6826580_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-29",
      "heure": "17:00",
      "texte": "Bombardements américains à Cuba : « Donald Trump, frustré de l’enlisement en Iran, avait envie d’un coup d’éclat pour entretenir sa marque »",
@@ -236,66 +296,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/idees/article/2026/12/29/bombardements-americains-a-cuba-donald-trump-frustre-de-l-enlisement-en-iran-avait-envie-d-un-coup-d-eclat-pour-entretenir-sa-marque_6826284_3232.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "16:20",
-     "texte": "La médiation entre l'Iran et les États-Unis peine à produire des résultats",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261229-la-m%C3%A9diation-entre-l-iran-et-les-%C3%A9tats-unis-peine-%C3%A0-produire-des-r%C3%A9sultats"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "15:58",
-     "texte": "« Uncensored library » : comment RSF déjoue la censure russe et iranienne avec sa bibliothèque virtuelle sur Minecraft",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/societe/uncensored-library-comment-rsf-dejoue-la-censure-russe-et-iranienne-avec-sa-bibliotheque-virtuelle-sur-minecraft-20261229"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "10:23",
-     "texte": "De l'Iran à Cuba, les interventions militaires de Donald Trump, qui promettait d'être un «président de la paix»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261229-de-l-iran-%C3%A0-cuba-les-interventions-militaires-de-donald-trump-qui-promettait-d-%C3%AAtre-un-pr%C3%A9sident-de-la-paix"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "07:00",
-     "texte": "La guerre en Iran, ça dit quoi ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/la-guerre-en-iran-ca-dit-quoi_8340725.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "05:47",
-     "texte": "300 appareils iraniens et russes, la base navale de Guantánamo pour cible : que sait-on du «programme de drones» cubain frappé par les États-Unis ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/international/300-appareils-iraniens-et-russes-la-base-navale-de-guantanamo-pour-cible-que-sait-on-du-programme-de-drones-cubain-frappe-par-les-etats-unis-20261228"
       }
      ]
     }
@@ -365,6 +365,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-30",
+     "heure": "14:19",
+     "texte": "Après la visite de Jean-Noël Barrot à la frontière de Gaza, le collectif de solidarité avec la Palestine appelle à la mobilisation, à Caen",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/palestine/apres-la-visite-de-jean-noel-barrot-a-la-frontiere-de-gaza-le-collectif-de-solidarite-avec-la-palestine-appelle-a-la-mobilisation-a-caen-b5a6489a-01df-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-29",
      "heure": "14:59",
      "texte": "Gaza: «Le blocus empêche les humanitaires de faire entrer du matériel pour aider à la population»",
@@ -421,18 +433,6 @@
       {
        "nom": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/israel/4272488-20261228-gaza-bilan-morts-atteint-75-000-selon-ministere-sante?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "21:30",
-     "texte": "Gaza : le bilan des morts atteint 75 000, selon le ministère de la santé",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/gaza-le-bilan-des-morts-atteint-75-000-selon-le-ministere-de-la-sante-20261228"
       }
      ]
     }
@@ -506,6 +506,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-30",
+     "heure": "15:59",
+     "texte": "Liban: l'armée israélienne dit avoir frappé un véhicule transportant des armes pour le Hezbollah",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261230-liban-l-arm%C3%A9e-isra%C3%A9lienne-dit-avoir-frapp%C3%A9-un-v%C3%A9hicule-transportant-des-armes-pour-le-hezbollah"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "09:47",
+     "texte": "Liban: l'armée a-t-elle vraiment les moyens d'agir face au Hezbollah?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261230-liban-l-arm%C3%A9e-a-t-elle-vraiment-les-moyens-d-agir-face-au-hezbollah"
+      }
+     ]
+    },
+    {
      "date": "2026-12-28",
      "heure": "17:38",
      "texte": "Liban : dans la banlieue de Beyrouth, trois explosions rouvrent les blessures de la guerre",
@@ -550,30 +574,6 @@
       {
        "nom": "20 Minutes",
        "url": "https://www.20minutes.fr/monde/4272379-20261228-liban-fortes-explosions-beyrouth-hezbollah-evoque-accident-industriel-non-frappe-israelienne?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "08:01",
-     "texte": "Liban : la mort du chef militaire du Hezbollah ravive les tensions avec Israël",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/israel/liban-la-mort-du-chef-militaire-du-hezbollah-ravive-les-tensions-avec-israel_8346722.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "06:06",
-     "texte": "Trois explosions et un immeuble incendié au sud de Beyrouth, le Hezbollah évoque un accident industriel",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/trois-explosions-et-un-immeuble-incendie-au-sud-de-beyrouth-le-hezbollah-evoque-un-accident-industriel_8346644.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -1055,6 +1055,18 @@
    "depeches": [
     {
      "date": "2026-12-30",
+     "heure": "09:10",
+     "texte": "\"Ils m'ont aspergée d'essence\" : en RD Congo, les agressions de soignants d'Ebola en hausse",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/afrique/20261230-aspergee-essence-rdc-agressions-soignants-ebola-hausse"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
      "heure": "00:07",
      "texte": "RDC : libération de Jean-Marie Michel Mokoko et André Okombi Salissa, figures de l’opposition graciées par le président Denis Sassou Nguesso",
      "origine": "titre",
@@ -1110,18 +1122,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-ebola-en-rdc-un-centre-de-sant%C3%A9-vandalis%C3%A9-%C3%A0-beni"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "13:19",
-     "texte": "Est de la RDC: les bombardements se poursuivent autour de la cité de Sange, les efforts humanitaires se multiplient",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261228-est-de-la-rdc-les-bombardements-se-poursuivent-autour-de-la-cit%C3%A9-de-sange-les-efforts-humanitaires-se-multiplient"
       }
      ]
     }
@@ -1199,6 +1199,30 @@
    "depeches": [
     {
      "date": "2026-12-30",
+     "heure": "16:00",
+     "texte": "Sommés de quitter le Niger avant le 31 décembre, des dizaines de milliers d’Arabes mahamid fuient vers le Tchad et le Nigeria",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/30/sommes-de-quitter-le-niger-avant-le-31-decembre-des-dizaines-de-milliers-d-arabes-mahamid-fuient-vers-le-tchad-et-le-nigeria_6826611_3212.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "11:55",
+     "texte": "Tchad-Niger : une relation de voisinage marquée par le soupçon, sur fond de crise sécuritaire",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/afrique/20261230-tchad-niger-relation-voisinage-marqu%C3%A9e-soup%C3%A7on-fond-crise-s%C3%A9curitaire"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
      "heure": "05:33",
      "texte": "Mali: la guerre des airs se poursuit dans la région de Kidal",
      "origine": "titre",
@@ -1242,30 +1266,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261229-mali-nouvelle-vague-d-arrestations-par-la-s%C3%A9curit%C3%A9-d-%C3%A9tat"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "21:33",
-     "texte": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-25",
-     "heure": "11:20",
-     "texte": "Burkina Faso : un influent pasteur enlevé par des « hommes armés » à Ouagadougou",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/religion/burkina-faso-un-influent-pasteur-enleve-par-des-hommes-armes-a-ouagadougou-20261225"
       }
      ]
     }
@@ -2318,6 +2318,18 @@
    "depeches": [
     {
      "date": "2026-12-30",
+     "heure": "10:12",
+     "texte": "La Corée du Nord accusée d'avoir volé sept milliards de dollars en cryptomonnaies en 2026, un record",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/la-coree-du-nord-accusee-d-avoir-vole-sept-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_8319867.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
      "heure": "05:04",
      "texte": "La Corée du Sud accuse la Corée du Nord d’avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record",
      "origine": "titre",
@@ -2373,18 +2385,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/23/la-coree-du-nord-menace-le-japon-en-raison-du-renforcement-imprudent-de-ses-capacites-militaires_6824737_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "00:39",
-     "texte": "Kim Jong-un promet de renforcer les forces nucléaires de la Corée du Nord",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/asie-pacifique/20261222-kim-jong-un-promet-de-renforcer-les-forces-nucl%C3%A9aires-de-la-cor%C3%A9e-du-nord"
       }
      ]
     }
@@ -2849,20 +2849,8 @@
    "depeches": [
     {
      "date": "2026-12-30",
-     "heure": "07:42",
-     "texte": "DIRECT. Frappes américaines à Cuba : les Etats-Unis sont en pourparlers avec l'île, affirme Donald Trump",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "07:36",
-     "texte": "DIRECT. Attaque américaine sur Cuba : pourparlers entre La Havane et Washington ; des opposants arrêtés",
+     "heure": "16:00",
+     "texte": "DIRECT. Attaque américaine sur Cuba : le pape Léon XIV appelle à un « dialogue constructif »",
      "origine": "titre",
      "sources": [
       {
@@ -2873,49 +2861,61 @@
     },
     {
      "date": "2026-12-30",
-     "heure": "07:26",
-     "texte": "Derrière les frappes américaines sur Cuba, les ambitions économiques de Donald Trump",
+     "heure": "15:55",
+     "texte": "Frappes sur Cuba : Donald Trump peut-il appliquer la même recette qu'au Venezuela ?",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/derriere-les-frappes-americaines-sur-cuba-les-ambitions-economiques-de-donald-trump_8314824.html#xtor=RSS-3-%5Bmonde%5D"
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-frappe-cuba-trump-peut-appliquer-m%C3%AAme-recette-venezuela"
       }
      ]
     },
     {
      "date": "2026-12-30",
-     "heure": "07:06",
-     "texte": "Cuba : A l'ONU, les États-Unis sur le banc des accusés",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/cuba-a-l-onu-les-etats-unis-sur-le-banc-des-accuses_8349524.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "07:00",
-     "texte": "\"En une heure, il gagne 10 000 dollars\" : nouveaux soupçons de paris frauduleux sur Polymarket après les frappes américaines sur Cuba",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/nouveaux-soupcons-de-paris-frauduleux-sur-polymarket-apres-les-frappes-americaines-sur-cuba_8349518.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "06:47",
-     "texte": "Cuba : « Le peuple cubain mérite de pouvoir déterminer qui le dirige », selon Marco Rubio",
+     "heure": "15:22",
+     "texte": "Les images d’armement cubain diffusées par l’administration Trump sont-elles la preuve d’une menace réelle pour les Etats-Unis ?",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-selon-marco-rubio_6826037_3210.html"
+       "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/30/les-images-d-armement-cubain-brandies-par-l-administration-trump-sont-elles-la-preuve-d-une-menace-reelle-pour-les-etats-unis_6826607_6717263.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "15:03",
+     "texte": "Les images satellites des dégâts causés par les bombardements américains à Cuba",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/30/les-images-satellites-des-degats-causes-par-les-frappes-americaines-a-cuba_6826604_6717263.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "15:02",
+     "texte": "« Cuba libre », « agression impérialiste »… Après les frappes sur La Havane, l’Amérique latine divisée",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/cuba-libre-agression-imperialiste-apres-les-frappes-sur-la-havane-l-amerique-latine-divisee-20261230"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "14:43",
+     "texte": "Des métaux \"essentiels\" : le nickel et le cobalt, les autres motivations de Donald Trump pour cibler Cuba ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/des-metaux-essentiels-le-nickel-et-cobalt-les-autres-motivations-de-donald-trump-pour-cibler-cuba_8348705.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -2961,6 +2961,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-30",
+     "heure": "15:55",
+     "texte": "Frappes sur Cuba : Donald Trump peut-il appliquer la même recette qu'au Venezuela ?",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-frappe-cuba-trump-peut-appliquer-m%C3%AAme-recette-venezuela"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "11:03",
+     "texte": "«Vivre ici, c'est un cauchemar»: six mois après le séisme, les Vénézuéliens toujours sans logement stable",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-vivre-ici-c-est-un-cauchemar-six-mois-apr%C3%A8s-le-s%C3%A9isme-les-v%C3%A9n%C3%A9zu%C3%A9liens-toujours-sans-logement-stable"
+      }
+     ]
+    },
+    {
      "date": "2026-12-29",
      "heure": "17:28",
      "texte": "Cuba-Venezuela : peut-on comparer Díaz-Canel et Maduro ?",
@@ -3005,30 +3029,6 @@
       {
        "nom": "Ouest-France",
        "url": "https://www.ouest-france.fr/monde/venezuela/au-venezuela-une-veillee-de-noel-sur-les-ruines-du-double-seisme-meurtrier-de-juillet-qui-a-fait-plus-de-6-500-morts-3c3349f6-0020-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "19:39",
-     "texte": "Séismes au Venezuela: une étude estime à 34 800 le nombre de victimes, loin du bilan officiel",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261224-s%C3%A9ismes-au-venezuela-une-%C3%A9tude-estime-%C3%A0-34-800-le-nombre-de-victimes-loin-du-bilan-officiel"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "18:14",
-     "texte": "Au Venezuela, le double séisme de juin a fait 34 800 morts, selon une étude probabiliste",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/venezuela/au-venezuela-le-double-seisme-de-juin-a-fait-34-800-morts-selon-une-etude-probabiliste_8343359.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
