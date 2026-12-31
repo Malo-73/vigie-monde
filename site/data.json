@@ -1,9 +1,9 @@
 {
  "meta": {
-  "genere": "2026-12-31T11:10:27+00:00",
-  "verification": "2026-12-31T11:10:27+00:00",
+  "genere": "2026-12-31T18:51:28+00:00",
+  "verification": "2026-12-31T18:51:28+00:00",
   "mode": "mots-cles",
-  "sources_ok": 9,
+  "sources_ok": 10,
   "sources_total": 10
  },
  "situations": [
@@ -88,73 +88,73 @@
    "depeches": [
     {
      "date": "2026-12-31",
-     "heure": "11:05",
-     "texte": "La Russie dit avoir de nouveau échangé avec l'Ukraine 350 prisonniers de guerre de chaque camp",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-dit-avoir-de-nouveau-echange-avec-l-ukraine-350-prisonniers-de-guerre-de-chaque-camp_8351165.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "10:35",
-     "texte": "Guerre en Ukraine : La France n’exclut pas la possibilité d’intercepter des missiles russes dans le ciel ukrainien",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4272862-20261231-guerre-ukraine-france-exclut-possibilite-intercepter-missiles-russes-ciel-ukrainien?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "10:22",
-     "texte": "Guerre en Ukraine : Moscou accuse Kiev d’avoir violé la trêve de Nouvel An",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1772-point-conflit-ukrainien-poutine-aujourdhui-20261231"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "10:18",
-     "texte": "EN DIRECT, guerre en Ukraine : la Russie accuse Kiev d’avoir violé la trêve du Nouvel An avec plusieurs centaines d’attaques de drones et d’artillerie",
+     "heure": "18:20",
+     "texte": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-avec-plusieurs-centaines-d-attaques-de-drones-et-d-artillerie_6825724_3210.html"
+       "url": "https://www.lemonde.fr/videos/video/2026/12/31/video-guerre-en-ukraine-en-pleine-treve-un-adolescent-tue-par-un-drone-russe-a-kharkiv_6827012_1669088.html"
       }
      ]
     },
     {
      "date": "2026-12-31",
-     "heure": "10:18",
-     "texte": "DIRECT - La Russie accuse l'Ukraine d'avoir violé la trêve du Nouvel An avec des attaques de drones et d'artillerie",
+     "heure": "16:47",
+     "texte": "Budget, Ukraine, élections… La Lituanie hérite d’une présidence décisive pour l’avenir de l’Europe",
      "origine": "titre",
      "sources": [
       {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/europe/20261231-direct-la-russie-accuse-l-ukraine-d-avoir-viol%C3%A9-la-tr%C3%AAve-du-nouvel-an-avec-des-attaques-de-drones-et-d-artillerie"
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/europe/budget-ukraine-elections-la-lituanie-herite-dune-presidence-decisive-pour-lavenir-de-leurope-20261231_4I2HMXP6QFBEDNZQQ7RATYFXHQ/"
       }
      ]
     },
     {
      "date": "2026-12-31",
-     "heure": "10:15",
-     "texte": "Moscou fait la promotion d’une « Russie sans frontières » avec des œuvres pillées pendant l’invasion de l’Ukraine",
+     "heure": "16:35",
+     "texte": "Pour préserver sa coalition, Giorgia Meloni suspend temporairement ses livraisons d’armes à l’Ukraine",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Figaro",
-       "url": "https://www.lefigaro.fr/culture/patrimoine/moscou-fait-la-promotion-d-une-russie-sans-frontieres-avec-des-oeuvres-pillees-pendant-l-invasion-de-l-ukraine-20261231"
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/europe/pour-preserver-sa-coalition-giorgia-meloni-suspend-temporairement-ses-livraisons-darmes-a-lukraine-20261231_AOSHL4NRCJHVFN6EHQXC32FMDA/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "15:15",
+     "texte": "Trêve du nouvel an déjà bafouée, enfant tué à Kharkiv, échange de prisonniers… L’actu de la guerre en Ukraine ce jeudi 31 décembre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/europe/treve-du-nouvel-an-deja-bafouee-enfant-tue-a-kharkiv-echange-de-prisonniers-lactu-de-la-guerre-en-ukraine-ce-jeudi-31-decembre-20261231_2MTIRNM3AVGGJOZDP7JVTTURYM/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "14:16",
+     "texte": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky appelle les Ukrainiens à rester unis et à œuvrer pour protéger leur mémoire à l’occasion du Nouvel An",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-un-enfant-mort-a-kharkiv-apres-des-frappes-de-drones-russes-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-en-menant-plusieurs-centaines-d-attaques_6825724_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "14:13",
+     "texte": "Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-enfant-tue-dans-des-frappes-de-drones-russes-a-kharkiv-pendant-la-treve_8351393.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -229,73 +229,73 @@
    "depeches": [
     {
      "date": "2026-12-31",
-     "heure": "09:36",
-     "texte": "Trump, canicule, Coupe du monde et guerre en Iran : retour sur les temps forts de 2026",
+     "heure": "17:30",
+     "texte": "En Irak, Bagdad accentue la pression sur les milices pro-iraniennes pour reprendre leur contrôle",
      "origine": "titre",
      "sources": [
       {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261231-trump-canicule-coupe-du-monde-guerre-iran-retour-sur-les-temps-forts-de-2026-retro"
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/31/en-irak-bagdad-accentue-la-pression-sur-les-milices-pro-iraniennes-pour-reprendre-leur-controle_6827009_3210.html"
       }
      ]
     },
     {
      "date": "2026-12-31",
-     "heure": "06:07",
-     "texte": "Iran: la télévision d'État accuse Israël d'avoir assassiné un scientifique près de Téhéran",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261231-iran-la-t%C3%A9l%C3%A9vision-d-%C3%A9tat-accuse-isra%C3%ABl-d-avoir-assassin%C3%A9-un-scientifique-pr%C3%A8s-de-t%C3%A9h%C3%A9ra"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "06:06",
-     "texte": "Cuba, Iran, Venezuela, Syrie… Quelles sont les opérations militaires menées par Donald Trump depuis le début de son second mandat ?",
+     "heure": "13:45",
+     "texte": "Selon plusieurs médias, Donald Trump envisage de nouvelles frappes sur l'Iran",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-iran-venezuela-syrie-quelles-sont-les-operations-militaires-menees-par-donald-trump-depuis-le-debut-de-son-second-mandat_8348840.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/selon-plusieurs-medias-donald-trump-envisage-de-nouvelles-frappes-sur-l-iran_8351297.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
      "date": "2026-12-31",
-     "heure": "04:55",
-     "texte": "Donald Trump envisage une nouvelle salve de frappes sur l'Iran, selon plusieurs médias",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "02:12",
-     "texte": "Guerre au Moyen-Orient : Donald Trump envisage une nouvelle salve de frappes contre l’Iran",
+     "heure": "12:48",
+     "texte": "Les cours du pétrole rebondissent, les marchés craignent une nouvelle guerre en Iran",
      "origine": "titre",
      "sources": [
       {
        "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4272843-20261231-guerre-moyen-orient-trump-envisage-nouvelle-salve-frappes-contre-iran?at_medium=display&at_campaign=149"
+       "url": "https://www.20minutes.fr/economie/4272916-20261231-cours-petrole-rebondissent-marches-craignent-nouvelle-guerre-iran?at_medium=display&at_campaign=149"
       }
      ]
     },
     {
-     "date": "2026-12-30",
-     "heure": "19:35",
-     "texte": "Irak: le groupe armé pro-iranien Al-Noujaba accepte le démantèlement d'une de ses brigades",
+     "date": "2026-12-31",
+     "heure": "12:25",
+     "texte": "Trump préside une réunion consacrée à de nouvelles frappes en Iran, Téhéran réplique en prévenant que «toute la région doit faire attention»",
      "origine": "titre",
      "sources": [
       {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261230-irak-le-groupe-arm%C3%A9-pro-iranien-al-noujaba-accepte-le-d%C3%A9mant%C3%A8lement-d-une-de-ses-brigades"
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/trump-preside-une-reunion-consacree-a-de-nouvelles-frappes-en-iran-teheran-replique-en-prevenant-que-toute-la-region-doit-faire-attention-20261231_I4N3SJMAI5GDJDZJ6WKFRM4K7M/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "11:46",
+     "texte": "Iran : Donald Trump envisage de nouvelles frappes, selon plusieurs médias",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-iran-donald-trump-envisage-de-nouvelles-frappes-selon-plusieurs-m%C3%A9dias"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "11:29",
+     "texte": "L'Iran se dit \"prêt\" à une éventuelle reprise de la guerre avec les Etats-Unis",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/l-iran-se-dit-pret-a-toute-eventuelle-reprise-de-la-guerre-par-les-etats-unis_8351207.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -365,6 +365,54 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-31",
+     "heure": "17:26",
+     "texte": "Gaza : Israël donne jusqu’au 15 avril pour désarmer le Hamas, avant de se laisser le droit «d’agir par tous les moyens nécessaires»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/gaza-israel-donne-jusquau-15-avril-pour-desarmer-le-hamas-avant-de-se-laisser-le-droit-dagir-par-tous-les-moyens-necessaires-20261231_4LQY66AAJVHVTE2OIJ6XO446YQ/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "16:51",
+     "texte": "Gaza : accusés d’utiliser des Palestiniens comme boucliers humains, trois officiers israéliens ont été entendus par les autorités",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/israel-accuses-dutiliser-des-palestiniens-comme-boucliers-humains-a-gaza-trois-officiers-israeliens-ont-ete-entendus-par-les-autorites-20261231_GLKXZFJ5SJAETMFQ5KDXYN5Q5I/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "12:00",
+     "texte": "Agriculture à Gaza : premiers signes d’une reprise sur des terres ravagées",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160093"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "12:00",
+     "texte": "Gaza et Cisjordanie : les violences et les morts se poursuivent malgré le cessez-le-feu",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160096"
+      }
+     ]
+    },
+    {
      "date": "2026-12-30",
      "heure": "18:00",
      "texte": "A Gaza, le « cessez-le-feu » meurtrier perdure, malgré l’arrivée de Gadi Eisenkot à la tête du gouvernement israélien",
@@ -385,54 +433,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/30/gaza-toujours-interdite-d-acces-a-la-presse-etrangere-par-les-autorites-israeliennes_6826630_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "14:19",
-     "texte": "Après la visite de Jean-Noël Barrot à la frontière de Gaza, le collectif de solidarité avec la Palestine appelle à la mobilisation, à Caen",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/palestine/apres-la-visite-de-jean-noel-barrot-a-la-frontiere-de-gaza-le-collectif-de-solidarite-avec-la-palestine-appelle-a-la-mobilisation-a-caen-b5a6489a-01df-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "14:59",
-     "texte": "Gaza: «Le blocus empêche les humanitaires de faire entrer du matériel pour aider à la population»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261229-gaza-le-blocus-emp%C3%AAche-les-humanitaires-de-faire-entrer-du-mat%C3%A9riel-pour-aider-%C3%A0-la-population"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "08:07",
-     "texte": "Le bilan des morts à Gaza atteint 75 000, selon le ministère de la Santé",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/le-bilan-des-morts-a-gaza-atteint-75-000-selon-le-ministere-de-la-sante-20261229_7O4F6DXKSBCJBIB7KC4D3GQCIU/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "07:52",
-     "texte": "Le bilan des morts à Gaza atteint 75 000 personnes, selon le ministère de la Santé de l’enclave",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/gaza/le-bilan-des-morts-a-gaza-atteint-75-000-personnes-selon-le-ministere-de-la-sante-de-lenclave-953fa50c-035a-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -507,6 +507,30 @@
    "depeches": [
     {
      "date": "2026-12-31",
+     "heure": "15:46",
+     "texte": "Dans le sud du Liban, des sociétés privées déjà prêtes à prendre le relais des casques bleus",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/dans-le-sud-du-liban-des-societes-privees-deja-pretes-a-prendre-le-relais-des-casques-bleus-20261231"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "13:52",
+     "texte": "La Finul au Liban (1978-2026) : près de cinquante ans de maintien de la paix controversé",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261231-finul-liban-bilan-mandat-israel-casques-bleus-maintien-paix-onu"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
      "heure": "08:59",
      "texte": "Retrait des Casques bleus du Sud-Liban : quelle solution après la Finul ?",
      "origine": "titre",
@@ -550,30 +574,6 @@
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-israel-dit-avoir-frappe-un-car-transportant-des-armes-du-hezbollah-qui-dement_8350469.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "15:59",
-     "texte": "Liban: l'armée israélienne frappe un car, l'accusant de transporter des armes pour le Hezbollah",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261230-liban-l-arm%C3%A9e-isra%C3%A9lienne-dit-avoir-frapp%C3%A9-un-v%C3%A9hicule-transportant-des-armes-pour-le-hezbollah"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "12:00",
-     "texte": "Au Liban, le rideau tombe sur un demi-siècle de présence des Casques bleus",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160090"
       }
      ]
     }
@@ -797,6 +797,30 @@
    "depeches": [
     {
      "date": "2026-12-31",
+     "heure": "18:47",
+     "texte": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "15:56",
+     "texte": "Un caméraman d’Al-Jazeera tué par un drone au Soudan, en pleine escalade guerrière avec l’Ethiopie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/afrique/un-cameraman-dal-jazeera-tue-par-un-drone-au-soudan-en-pleine-escalade-guerriere-avec-lethiopie-20261231_C5JYQJM2CBCSFPMOABBEXQN2KA/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
      "heure": "10:06",
      "texte": "Le Soudan et l’Ethiopie entraînés dans la spirale de la guerre",
      "origine": "titre",
@@ -840,30 +864,6 @@
       {
        "nom": "Libération",
        "url": "https://www.liberation.fr/culture/au-soudan-des-archeologues-detectives-traquent-les-oeuvres-pillees-20261230_JUS65C3XPFFZFO3CACMF7DGPEM/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "23:31",
-     "texte": "Soudan: la Ligue arabe condamne à l'unanimité l'«agression» éthiopienne",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261229-soudan-la-ligue-arabe-condamne-%C3%A0-l-unanimit%C3%A9-l-agression-%C3%A9thiopienne"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "16:00",
-     "texte": "Soudan-Éthiopie: «Il y a une convergence d'intérêts entre Addis-Abeba et les FSR»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261229-soudan-%C3%A9thiopie-il-y-a-une-convergence-d-int%C3%A9r%C3%AAts-entre-addis-abeba-et-les-fsr"
       }
      ]
     }
@@ -925,6 +925,30 @@
    "depeches": [
     {
      "date": "2026-12-31",
+     "heure": "18:47",
+     "texte": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "15:56",
+     "texte": "Un caméraman d’Al-Jazeera tué par un drone au Soudan, en pleine escalade guerrière avec l’Ethiopie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/afrique/un-cameraman-dal-jazeera-tue-par-un-drone-au-soudan-en-pleine-escalade-guerriere-avec-lethiopie-20261231_C5JYQJM2CBCSFPMOABBEXQN2KA/"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
      "heure": "10:06",
      "texte": "Le Soudan et l’Ethiopie entraînés dans la spirale de la guerre",
      "origine": "titre",
@@ -968,30 +992,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/afrique/20261229-guerre-soudan-derri%C3%A8re-soutien-%C3%A9thiopien-fsr-engrenage-r%C3%A9gional"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "17:49",
-     "texte": "Après l’offensive lancée au Soudan par des paramilitaires en Ethiopie, le risque de l’escalade régionale",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/28/apres-l-offensive-lancee-au-soudan-par-des-paramilitaires-depuis-l-ethiopie-le-risque-de-l-escalade-regionale_6826082_3212.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "14:24",
-     "texte": "Est du Soudan: des milliers de personnes fuient les combats, l'Éthiopie à nouveau accusée d'ingérence",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261228-est-du-soudan-des-milliers-de-personnes-fuient-les-combats-l-%C3%A9thiopie-%C3%A0-nouveau-accus%C3%A9e-d-ing%C3%A9rence"
       }
      ]
     }
@@ -1199,6 +1199,30 @@
    "depeches": [
     {
      "date": "2026-12-31",
+     "heure": "14:47",
+     "texte": "Au Niger, la communauté pastorale des Mahamids poussée brutalement à l’exil",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/au-niger-la-communaute-pastorale-des-mahamids-poussee-brutalement-a-l-exil-20261231"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "12:10",
+     "texte": "Niger : les Mahamid sommés de quitter le pays avant le 31 décembre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-niger-les-mahamid-somm%C3%A9s-de-quitter-le-pays-avant-le-31-d%C3%A9cembre"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
      "heure": "06:48",
      "texte": "Moussa Kaka «est une voix connue et respectée dans la région du Sahel», dit le chercheur Seidik Abba",
      "origine": "titre",
@@ -1242,30 +1266,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/afrique/20261230-tchad-niger-relation-voisinage-marqu%C3%A9e-soup%C3%A7on-fond-crise-s%C3%A9curitaire"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "05:33",
-     "texte": "Mali: la guerre des airs se poursuit dans la région de Kidal",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261230-mali-la-guerre-des-airs-se-poursuit-dans-la-r%C3%A9gion-de-kidal"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "18:36",
-     "texte": "Affrontements entre jihadistes au Sahel : «Le Jnim a connu une évolution pragmatique, l’Etat islamique prétend appliquer la charia tout de suite»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/afrique/affrontements-entre-jihadistes-au-sahel-le-jnim-a-connu-une-evolution-pragmatique-letat-islamique-pretend-appliquer-la-charia-tout-de-suite-20261229_2B7PHDBZMJA27MYHORAK6FZ4XI/"
       }
      ]
     }
@@ -1324,6 +1324,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-31",
+     "heure": "12:25",
+     "texte": "Thaïlande: après la découverte de migrants Rohingyas sur une île, le HCR appelle à mieux les protéger",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261231-tha%C3%AFlande-apr%C3%A8s-la-d%C3%A9couverte-de-migrants-rohingyas-sur-une-%C3%AEle-le-hcr-appelle-%C3%A0-mieux-les-prot%C3%A9ger"
+      }
+     ]
+    },
+    {
      "date": "2026-12-29",
      "heure": "16:08",
      "texte": "Birmanie: la junte lance des consultations locales de paix, mais exclut d'importants groupes armés ethniques",
@@ -1380,18 +1392,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/20/thailande-plus-de-120-personnes-originaires-du-bangladesh-et-de-birmanie-decouvertes-sur-une-ile-une-enquete-pour-traite-d-etres-humains-ouverte_6823733_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "12:00",
-     "texte": "Myanmar : les cultures d’opium explosent sur fond de guerre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1159989"
       }
      ]
     }
@@ -1595,6 +1595,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-31",
+     "heure": "15:00",
+     "texte": "Donald Trump interdit les transferts d’argent vers la Somalie à partir des Etats-Unis",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/31/donald-trump-interdit-les-transferts-d-argent-vers-la-somalie-a-partir-des-etats-unis_6826995_3212.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-30",
      "heure": "17:01",
      "texte": "Donald Trump veut interdire les transferts d’argent vers la Somalie",
@@ -1651,18 +1663,6 @@
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/usa/le-chef-des-droits-de-l-homme-de-l-onu-consterne-par-le-plan-americain-d-expulsion-de-refugies-somaliens_8342822.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "01:26",
-     "texte": "Aux Etats-Unis, un juge donne un répit aux réfugiés somaliens en suspendant leur expulsion voulue par l’administration Trump",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-un-juge-donne-un-repit-aux-refugies-somaliens-en-suspendant-leur-expulsion-voulue-par-l-administration-trump_6824965_3210.html"
       }
      ]
     }
@@ -2175,6 +2175,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-31",
+     "heure": "13:35",
+     "texte": "Après les frappes sur Cuba, Taiwan s’inquiète",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/asie-pacifique/apres-les-frappes-sur-cuba-taiwan-sinquiete-20261231_UQSGJRRXJFDZ5IT7NOS7S6ZFTQ/"
+      }
+     ]
+    },
+    {
      "date": "2026-12-29",
      "heure": "15:22",
      "texte": "Taïwan : une petite phrase après l’autre, Donald Trump cède à la Chine sur le statut de l’île",
@@ -2231,18 +2243,6 @@
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/la-chine-poursuit-son-travail-de-sape-anti-taiwan-dans-les-caraibes-20261224"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "13:50",
-     "texte": "Une délégation chinoise effectue une rare visite à Taïwan «pour parvenir à un consensus»",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261216-une-d%C3%A9l%C3%A9gation-chinoise-effectue-une-rare-visite-%C3%A0-ta%C3%AFwan-pour-parvenir-%C3%A0-un-consensus"
       }
      ]
     }
@@ -2317,6 +2317,18 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-31",
+     "heure": "18:00",
+     "texte": "Kim Jong-un pose entouré de milliers de soldats",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/coree-du-nord/kim-jong-un/kim-jong-un-pose-entoure-de-milliers-de-soldats_8351426.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
      "date": "2026-12-30",
      "heure": "10:12",
      "texte": "La Corée du Nord accusée d'avoir volé sept milliards de dollars en cryptomonnaies en 2026, un record",
@@ -2373,18 +2385,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/25/l-impossible-voyage-en-coree-du-nord-d-anne-isabelle-tollet-qui-pretend-dans-un-livre-avoir-participe-au-marathon-de-pyongyang_6825247_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "02:15",
-     "texte": "La Corée du Nord menace le Japon en raison du renforcement « imprudent » de ses capacités militaires",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/23/la-coree-du-nord-menace-le-japon-en-raison-du-renforcement-imprudent-de-ses-capacites-militaires_6824737_3210.html"
       }
      ]
     }
@@ -2849,43 +2849,7 @@
    "depeches": [
     {
      "date": "2026-12-31",
-     "heure": "10:43",
-     "texte": "DIRECT. Frappes américaines à Cuba : les Etats-Unis suggèrent à leurs ressortissants de quitter l'île",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-suggerent-a-leurs-ressortissants-d-envisager-de-quitter-l-ile_8350964.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "10:07",
-     "texte": "Frappes américaines à Cuba : les renseignements américains n’ont pas trouvé la preuve des missiles cubains évoqués par Donald Trump",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/cuba/frappes-americaines-a-cuba-les-renseignements-americains-nont-pas-trouve-la-preuve-des-missiles-cubains-evoques-par-donald-trump-489733ce-04fd-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "09:07",
-     "texte": "Frappes américaines à Cuba, relations avec Jean-Luc Mélenchon, avenir du BHV... Le \"8h30 franceinfo\" de Ian Brossat",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/frappes-americaines-a-cuba-relations-avec-jean-luc-melenchon-avenir-du-bhv-le-8h30-franceinfo-de-ian-brossat_8314803.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "07:55",
+     "heure": "17:18",
      "texte": "L’opposition cubaine, grande absente du dialogue entre Washington et La Havane",
      "origine": "titre",
      "sources": [
@@ -2897,25 +2861,61 @@
     },
     {
      "date": "2026-12-31",
-     "heure": "07:06",
-     "texte": "Bases d’espionnage russes et chinoises à Cuba : l’argument peu étayé des frappes américaines",
+     "heure": "17:16",
+     "texte": "Cuba: dans l’ombre du président Miguel Diaz-Canel, comment la famille Castro continue de peser sur le pouvoir",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/31/bases-d-espionnage-russes-et-chinoises-a-cuba-l-argument-peu-etaye-des-frappes-americaines_6826953_3210.html"
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-dans-l-ombre-du-pr%C3%A9sident-miguel-diaz-canel-comment-la-famille-castro-continue-de-peser-sur-le-pouvoir"
       }
      ]
     },
     {
      "date": "2026-12-31",
-     "heure": "06:06",
-     "texte": "\"Toute sa carrière a été guidée par cette idée\" : Marco Rubio, le secrétaire d'Etat américain d'origine cubaine qui rêve de renverser le régime castriste",
+     "heure": "16:42",
+     "texte": "Cuba : Manuel Cuesta, figure de l’opposition sur l’île, a été libéré deux jours après son arrestation",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/4272964-20261231-cuba-manuel-cuesta-figure-opposition-ile-libere-deux-jours-apres-arrestation?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "16:40",
+     "texte": "Cuba: bloqués à l’étranger après les frappes américaines, la joie des Cubains de retour à La Havane",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-apr%C3%A8s-des-nuits-d-angoisse-dans-les-a%C3%A9roports-des-cubains-ont-pu-atterrir-%C3%A0-la-havane"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "16:08",
+     "texte": "\"Une fois le premier coup parti, on ne sait pas comment ça peut tourner\" : à Cuba, la crainte de nouvelles frappes américaines",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/toute-sa-carriere-a-ete-guidee-par-cette-idee-marco-rubio-le-secretaire-d-etat-americain-d-origine-cubaine-qui-reve-de-renverser-le-regime-castriste_8349698.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/une-fois-le-premier-coup-parti-on-ne-sait-pas-comment-ca-peut-tourner-a-cuba-la-crainte-de-nouvelles-frappes-americaines_8351417.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "15:31",
+     "texte": "« Le seul qui agit, c’est Trump » : pourquoi cet expatrié cubain voit d’un bon œil l’attaque américaine contre son pays",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/cuba/le-seul-qui-agit-cest-trump-pourquoi-cet-expatrie-cubain-voit-dun-bon-il-lattaque-americaine-contre-son-pays-1daaca02-0455-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
