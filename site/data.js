@@ -1,9 +1,9 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2026-12-30T22:11:50+00:00",
-  "verification": "2026-12-30T22:11:50+00:00",
+  "genere": "2026-12-31T02:49:05+00:00",
+  "verification": "2026-12-31T02:49:05+00:00",
   "mode": "mots-cles",
-  "sources_ok": 9,
+  "sources_ok": 10,
   "sources_total": 10
  },
  "situations": [
@@ -87,14 +87,26 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
-     "date": "2026-12-30",
-     "heure": "22:05",
-     "texte": "DIRECT. Guerre en Ukraine : le Kremlin envisage \"un nouveau cycle de négociations\" sous médiation américaine en janvier à Abou Dhabi",
+     "date": "2026-12-31",
+     "heure": "02:41",
+     "texte": "Guerre en Ukraine : le Kremlin envisage \"un nouveau cycle de négociations\" sous médiation américaine en janvier à Abou Dhabi",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-apres-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres_8350064.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "22:19",
+     "texte": "Guerre en Ukraine : la trêve du Nouvel an entre Moscou et Kiev est entrée en vigueur",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-debut-de-la-treve-du-nouvel-an-entre-moscou-et-kiev_8350544.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
@@ -143,18 +155,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/ukraine-russie-jour-1771-point-conflit-ukrainien-poutine-aujourdhui-20261230"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "17:51",
-     "texte": "Guerre en Ukraine: à qui profitent vraiment les trêves entre Kiev et Moscou?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/europe/20261230-guerre-en-ukraine-%C3%A0-qui-profitent-vraiment-les-tr%C3%AAves-entre-kiev-et-moscou"
       }
      ]
     }
@@ -228,6 +228,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-31",
+     "heure": "02:12",
+     "texte": "Guerre au Moyen-Orient : Trump envisage une nouvelle salve de frappes contre l’Iran",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/etats-unis/4272843-20261231-guerre-moyen-orient-trump-envisage-nouvelle-salve-frappes-contre-iran?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
      "date": "2026-12-30",
      "heure": "19:35",
      "texte": "Irak: le groupe armé pro-iranien Al-Noujaba accepte le démantèlement d'une de ses brigades",
@@ -284,18 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-irak-iran-et-cuba-comment-les-%C3%A9tats-unis-ont-justifi%C3%A9-des-guerres-et-op%C3%A9rations-contest%C3%A9es"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "12:43",
-     "texte": "Thaïlande : des touristes iraniens bloqués à Phuket au cœur d’une passe d’armes entre Washington et Téhéran",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/30/thailande-des-touristes-iraniens-bloques-a-phuket-au-c-ur-d-une-passe-d-armes-entre-washington-et-teheran_6826588_3210.html"
       }
      ]
     }
@@ -531,6 +531,18 @@ window.VIGIE_DATA={
     },
     {
      "date": "2026-12-30",
+     "heure": "12:00",
+     "texte": "Au Liban, le rideau tombe sur un demi-siècle de présence des Casques bleus",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160090"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
      "heure": "09:47",
      "texte": "Liban: l'armée a-t-elle vraiment les moyens d'agir face au Hezbollah?",
      "origine": "titre",
@@ -562,18 +574,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/moyen-orient/20261228-armee-libanaise-enquete-explosions-beyrouth-hezbollah"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "11:34",
-     "texte": "Liban: après les frappes israéliennes, le Hezbollah reprend sa mobilisation",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-apr%C3%A8s-les-frappes-isra%C3%A9liennes-le-hezbollah-reprend-sa-mobilisation"
       }
      ]
     }
@@ -642,6 +642,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-30",
+     "heure": "23:38",
+     "texte": "Avant son départ, Antonio Guterres salue la Finul et appelle les Houthis à libérer les employés de l'ONU",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261230-avant-depart-antonio-guterres-salue-finul-appelle-houthis-yemen-liberer-employes-onu-nations-unies-mandat-liban-humanitaire"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "12:00",
+     "texte": "Yémen : Guterres exige la libération immédiate des humanitaires et employés de l’ONU détenus par les Houthis",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160089"
+      }
+     ]
+    },
+    {
      "date": "2026-12-29",
      "heure": "19:24",
      "texte": "EN DIRECT, Cuba : devant l’ONU, les Etats-Unis affirment qu’ils ne laisseront pas les soldats cubains devenir les « houthistes des Caraïbes »",
@@ -686,30 +710,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/27/au-yemen-dans-la-ville-assiegee-de-taez-le-systeme-de-sante-au-bord-de-la-paralysie-d-ici-a-dix-jours-les-blocs-operatoires-vont-devoir-etre-fermes-faute-d-anesthesiant_6825889_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "12:00",
-     "texte": "Au Yémen, des femmes contraintes d’accoucher sur le bord de la route",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160072"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "17:27",
-     "texte": "L’Arabie saoudite ciblée par de nouvelles attaques houthies, deux morts et plusieurs blessés après l’interception d’un missile à Riyad",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/arabie-saoudite/larabie-saoudite-ciblee-par-de-nouvelles-attaques-houthies-deux-morts-et-plusieurs-blesses-apres-linterception-dun-missile-a-riyad-fd144bb8-014a-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -796,6 +796,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-31",
+     "heure": "01:28",
+     "texte": "Soudan : une attaque de drones frappe Gedaref, un caméraman d'Al Jazeera tué",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere"
+      }
+     ]
+    },
+    {
      "date": "2026-12-30",
      "heure": "16:21",
      "texte": "Au Soudan, des archéologues détectives traquent les œuvres pillées",
@@ -852,18 +864,6 @@ window.VIGIE_DATA={
       {
        "nom": "Franceinfo",
        "url": "https://www.franceinfo.fr/monde/afrique/soudan/le-chef-de-l-onu-demande-la-cessation-immediate-des-attaques-transfrontalieres-au-soudan_8347526.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "17:49",
-     "texte": "Après l’offensive lancée au Soudan par des paramilitaires en Ethiopie, le risque de l’escalade régionale",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/28/apres-l-offensive-lancee-au-soudan-par-des-paramilitaires-depuis-l-ethiopie-le-risque-de-l-escalade-regionale_6826082_3212.html"
       }
      ]
     }
@@ -1055,6 +1055,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2026-12-30",
+     "heure": "22:27",
+     "texte": "RDC: le gouvernement répond à l'enquête de RFI sur l'exposition à l'uranium près des mines de cobalt",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261230-rdc-le-gouvernement-r%C3%A9pond-%C3%A0-l-enqu%C3%AAte-de-rfi-sur-l-exposition-%C3%A0-l-uranium-pr%C3%A8s-des-mines-de-cobalt"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
      "heure": "16:09",
      "texte": "En RDC, de jeunes danseurs font vivre le Breakdance",
      "origine": "titre",
@@ -1062,6 +1074,30 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-en-rdc-de-jeunes-danseurs-font-vivre-le-breakdance"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "12:00",
+     "texte": "RDC : Ebola franchit le cap des 14 000 cas et des 7 000 morts",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160087"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "12:00",
+     "texte": "RDC : six ménages sur dix peinent à se nourrir, les enfants durement touchés",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160086"
       }
      ]
     },
@@ -1086,42 +1122,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/30/rdc-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "22:44",
-     "texte": "RDC: où sont passés les présumés détenus du Palais de marbre?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261229-rdc-o%C3%B9-sont-pass%C3%A9s-les-pr%C3%A9sum%C3%A9s-d%C3%A9tenus-du-palais-de-marbre"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "17:37",
-     "texte": "En RDC, les sous-sols du palais présidentiel soupçonnés d’abriter des prisons secrètes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/29/en-rdc-les-sous-sols-du-palais-presidentiel-soupconnes-d-abriter-des-prisons-secretes_6826288_3212.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "16:03",
-     "texte": "RDC: après les inondations à Kinshasa, le risque sanitaire s’ajoute au lourd bilan humain",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261228-rdc-apr%C3%A8s-les-inondations-%C3%A0-kinshasa-le-risque-sanitaire-s-ajoute-au-lourd-bilan-humain"
       }
      ]
     }
@@ -2848,6 +2848,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2026-12-31",
+     "heure": "00:29",
+     "texte": "Premiers pas vers une réouverture des vols entre les États-Unis et Cuba",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-premiers-pas-vers-une-r%C3%A9ouverture-des-vols-entre-les-%C3%A9tats-unis-et-cuba"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "23:14",
+     "texte": "Présidentielle 2027: Jean-Luc Mélenchon attaqué pour son «deux poids deux mesures» sur Cuba",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/france/20261230-pr%C3%A9sidentielle-2027-jean-luc-m%C3%A9lenchon-attaqu%C3%A9-pour-son-deux-poids-deux-mesures-sur-cuba"
+      }
+     ]
+    },
+    {
      "date": "2026-12-30",
      "heure": "21:40",
      "texte": "Donald Trump veut négocier avec Cuba : qui sont les héritiers de la famille Castro ?",
@@ -2892,30 +2916,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-frappes-cuba-mar-a-lago-trump-obtient-soutien-mitig%C3%A9-ses-alli%C3%A9s-am%C3%A9rique-latine"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "16:54",
-     "texte": "La crise des déchets à Cuba est-elle réellement la faute du communisme ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-crise-d%C3%A9chets-cuba-est-elle-r%C3%A9ellement-faute-communisme"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "16:45",
-     "texte": "Cuba : plusieurs ONG dont Amnesty International réclament la libération des opposants arrêtés depuis l’attaque des Etats-Unis",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/a-cuba-des-ong-alertent-sur-plusieurs-arrestations-dopposants-politiques-apres-les-frappes-americaines-20261229_A7LB3I57TRAMFEOGAVUQGG3SCA/"
       }
      ]
     }
