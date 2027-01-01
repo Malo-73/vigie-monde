@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2027-01-01T17:32:21+00:00",
-  "verification": "2027-01-01T17:32:21+00:00",
+  "genere": "2027-01-01T23:48:10+00:00",
+  "verification": "2027-01-01T23:48:10+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,6 +88,42 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2027-01-01",
+     "heure": "20:02",
+     "texte": "EN DIRECT, guerre en Ukraine : la deuxième trêve a pris fin vendredi soir",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-deuxieme-treve-doit-prendre-fin-vendredi-soir_6825724_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "19:00",
+     "texte": "A Kiev, des adieux à un soldat dans un cimetière à une soirée festive en club techno, un réveillon entre gravité et détermination : « J’aimerais que ça aille mieux en 2027, mais on n’y croit plus vraiment »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2027/01/01/a-kiev-des-adieux-a-un-soldat-dans-un-cimetiere-a-une-soiree-festive-en-club-techno-un-reveillon-entre-gravite-et-determination-j-aimerais-que-ca-aille-mieux-en-2027-mais-on-n-y-croit-plus-vraiment_6827337_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "18:16",
+     "texte": "Guerre en Ukraine : Fin du GNL russe en Europe, la Finlande pointe son ennemi, Moscou et Kiev s’accusent sur la trêve",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4273031-20270101-guerre-ukraine-fin-gnl-russe-europe-finlande-pointe-ennemi-moscou-kiev-accusent-treve?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
      "heure": "16:26",
      "texte": "Guerre en Ukraine : six civils tués pendant la trêve… Le bilan du vendredi 1er janvier",
      "origine": "titre",
@@ -119,42 +155,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-semble-globalement-tenir-malgre-des-accusations-reciproques-de-violer-le-cessez-le-feu_6825724_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "13:53",
-     "texte": "Guerre en Ukraine: une trêve du Nouvel An fragile et des accusations de violations sur la ligne de front",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/europe/20270101-guerre-en-ukraine-une-tr%C3%AAve-du-nouvel-an-fragile-et-des-accusations-de-violations-sur-la-ligne-de-front"
-      }
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "13:00",
-     "texte": "Dorothée Schmid, géopolitiste : « Le futur équilibre du monde dépendra beaucoup de l’issue des guerres en Ukraine et en Iran »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2027/01/01/dorothee-schmid-geopolitiste-le-futur-equilibre-du-monde-dependra-beaucoup-de-l-issue-des-guerres-en-ukraine-et-en-iran_6827307_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "11:31",
-     "texte": "Élections en Europe, guerres en Ukraine et au Proche-Orient… Quels seront les enjeux internationaux de 2027 ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/elections-en-europe-guerres-en-ukraine-et-au-proche-orient-quels-seront-les-enjeux-internationaux-de-2027-20270101"
       }
      ]
     }
@@ -229,6 +229,54 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2027-01-01",
+     "heure": "23:26",
+     "texte": "Guerre au Moyen-Orient : Les Etats-Unis et Israël lancent une nouvelle série de frappes contre l’Iran",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/etats-unis/4273044-20270102-guerre-moyen-orient-etats-unis-israel-lancent-nouvelle-serie-frappes-contre-iran?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "23:01",
+     "texte": "DIRECT - Les États-Unis et Israël bombardent l'Iran, Trump évoque une «attaque rarement vue»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "22:45",
+     "texte": "EN DIRECT, Iran : les Etats-Unis et Israël confirment avoir lancé une attaque « conjointe » sur plusieurs villes iraniennes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-iran-des-explosions-entendues-a-teheran-et-a-machhad-deuxieme-ville-du-pays_6827344_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "20:33",
+     "texte": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
      "heure": "17:27",
      "texte": "Frappes américaines sur Cuba : pourquoi l’Iran se retrouve-t-il au cœur de la crise ?",
      "origine": "titre",
@@ -248,54 +296,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/moyen-orient/20270101-l-iran-resserre-son-blocus-sur-le-d%C3%A9troit-d-ormuz-contre-les-navires-transitant-par-isra%C3%ABl"
-      }
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "14:58",
-     "texte": "L'Iran dément avoir fourni des armes à Cuba après des accusations américaines",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/l-iran-dement-avoir-fourni-des-armes-a-cuba-apres-des-accusations-americaines_8352536.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "13:00",
-     "texte": "Dorothée Schmid, géopolitiste : « Le futur équilibre du monde dépendra beaucoup de l’issue des guerres en Ukraine et en Iran »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2027/01/01/dorothee-schmid-geopolitiste-le-futur-equilibre-du-monde-dependra-beaucoup-de-l-issue-des-guerres-en-ukraine-et-en-iran_6827307_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "10:33",
-     "texte": "L’Iran dément toute aide militaire à Cuba, contrairement à ce qu’ont affirmé les Etats-Unis",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2027/01/01/l-iran-dement-toute-aide-militaire-a-cuba-contrairement-a-ce-qu-ont-affirme-les-etats-unis_6827298_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "04:34",
-     "texte": "Guerre au Moyen-Orient : Donald Trump met l’Iran en garde, les Houthistes posent des mines en mer Rouge… Les dernières infos",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-donald-trump-met-liran-en-garde-les-houthistes-posent-des-mines-en-mer-rouge-les-dernieres-infos-44949bd2-04d9-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -366,6 +366,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2027-01-01",
+     "heure": "19:02",
+     "texte": "Gaza : 18 morts dont deux enfants dans les pires frappes israéliennes depuis l’arrivée au pouvoir d’Eisenkot",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/gaza-13-morts-dont-deux-enfants-dans-des-frappes-israeliennes-20270101_KRAQQJMUXVFRPPNBBT5SZXA6IM/"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
      "heure": "16:00",
      "texte": "Dans la bande de Gaza, l’armée israélienne tue toujours malgré le cessez-le-feu et le changement de gouvernement",
      "origine": "titre",
@@ -373,6 +385,18 @@ window.VIGIE_DATA={
       {
        "nom": "Ouest-France",
        "url": "https://www.ouest-france.fr/monde/gaza/dans-la-bande-de-gaza-larmee-israelienne-tue-toujours-malgre-le-cessez-le-feu-et-le-changement-de-gouvernement-493845ca-05d4-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "14:52",
+     "texte": "Gaza : 15 morts dont deux enfants dans des frappes israéliennes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/gaza-15-morts-dont-deux-enfants-dans-des-frappes-israeliennes-secours-20270101"
       }
      ]
     },
@@ -403,36 +427,12 @@ window.VIGIE_DATA={
     {
      "date": "2027-01-01",
      "heure": "11:44",
-     "texte": "Gaza : 15 morts dont deux enfants dans des frappes israéliennes",
+     "texte": "Gaza : au moins 18 morts dont quatre enfants dans des frappes israéliennes",
      "origine": "titre",
      "sources": [
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/moyen-orient/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-isra%C3%A9liennes"
-      }
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "11:35",
-     "texte": "Gaza : quinze morts dont deux enfants dans des frappes israéliennes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/moyen-orient/gaza-13-morts-dont-deux-enfants-dans-des-frappes-israeliennes-20270101_KRAQQJMUXVFRPPNBBT5SZXA6IM/"
-      }
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "10:08",
-     "texte": "Palestine: au moins treize morts dans des frappes israéliennes à Gaza",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20270101-palestine-au-moins-treize-morts-dans-des-frappes-isra%C3%A9liennes-%C3%A0-gaza"
       }
      ]
     }
@@ -1055,6 +1055,30 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2027-01-01",
+     "heure": "21:57",
+     "texte": "RD Congo : trêve d'un mois dans l'est entre les forces gouvernementales et les rebelles du FRN",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20270101-rd-congo-une-tr%C3%AAve-d-un-mois-dans-l-est-entre"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "12:00",
+     "texte": "RDC : l’ONU salue une trêve humanitaire d’un mois, cruciale face à Ebola",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2027/01/1160099"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
      "heure": "11:18",
      "texte": "Escalade entre le Soudan et l'Éthiopie, cessez-le-feu en RDC, Ebola court toujours : l'hebdo Afrique",
      "origine": "titre",
@@ -1098,30 +1122,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261230-rdc-le-gouvernement-r%C3%A9pond-%C3%A0-l-enqu%C3%AAte-de-rfi-sur-l-exposition-%C3%A0-l-uranium-pr%C3%A8s-des-mines-de-cobalt"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "16:09",
-     "texte": "En RDC, de jeunes danseurs font vivre le Breakdance",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-en-rdc-de-jeunes-danseurs-font-vivre-le-breakdance"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "12:00",
-     "texte": "RDC : Ebola franchit le cap des 14 000 cas et des 7 000 morts",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "ONU Info",
-       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160087"
       }
      ]
     }
@@ -1198,6 +1198,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2027-01-01",
+     "heure": "19:02",
+     "texte": "Mali: une frappe de drone de l'armée tue 15 civils dans la région de Ménaka",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20270101-mali-une-frappe-de-drone-de-l-arm%C3%A9e-tue-15-civils-dans-la-r%C3%A9gion-de-m%C3%A9naka"
+      }
+     ]
+    },
+    {
      "date": "2026-12-31",
      "heure": "14:47",
      "texte": "Au Niger, la communauté pastorale des Mahamids poussée brutalement à l’exil",
@@ -1254,18 +1266,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/afrique/article/2026/12/30/sommes-de-quitter-le-niger-avant-le-31-decembre-des-dizaines-de-milliers-d-arabes-mahamid-fuient-vers-le-tchad-et-le-nigeria_6826611_3212.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "11:55",
-     "texte": "Tchad-Niger : une relation de voisinage marquée par le soupçon, sur fond de crise sécuritaire",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/afrique/20261230-tchad-niger-relation-voisinage-marqu%C3%A9e-soup%C3%A7on-fond-crise-s%C3%A9curitaire"
       }
      ]
     }
@@ -2849,6 +2849,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2027-01-01",
+     "heure": "18:38",
+     "texte": "Donald Trump exhume une vieille loi anti-communiste contre la gauche américaine qui défend Cuba",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-donald-trump-exhume-une-vieille-loi-anti-communiste-contre-la-gauche-am%C3%A9ricaine-qui-d%C3%A9fend-cuba"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
      "heure": "17:30",
      "texte": "REPORTAGE. « Ils ne lâcheront le pouvoir que par la force » : à Cuba, les opposants au régime divisés sur l’intervention des États-Unis",
      "origine": "titre",
@@ -2904,18 +2916,6 @@ window.VIGIE_DATA={
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/frappes-sur-cuba-le-communist-control-act-cette-loi-de-la-guerre-froide-que-trump-veut-exhumer-20270101"
-      }
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "16:53",
-     "texte": "Cuba indique que plusieurs dizaines de drones « défensifs » étaient fabriqués dans les installations bombardées par les Etats-Unis à La Havane",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-indique-que-plusieurs-dizaines-de-drones-defensifs-etaient-fabriques-dans-les-installations-bombardees-par-les-etats-unis-a-la-havane_6827328_3210.html"
       }
      ]
     }
