@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere": "2027-01-01T00:45:54+00:00",
-  "verification": "2027-01-01T00:45:54+00:00",
+  "genere": "2027-01-01T08:29:44+00:00",
+  "verification": "2027-01-01T08:29:44+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -87,74 +87,74 @@
    ],
    "depeches": [
     {
-     "date": "2026-12-31",
-     "heure": "23:35",
-     "texte": "Australie, Ukraine, France... Les images des célébrations du Nouvel An dans le monde",
+     "date": "2027-01-01",
+     "heure": "08:26",
+     "texte": "Six civils ukrainiens tués par des frappes russes malgré la trêve du Nouvel An",
      "origine": "titre",
      "sources": [
       {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/monde/20261231-australie-ukraine-france-les-images-des-c%C3%A9l%C3%A9brations-du-nouvel-an-dans-le-monde"
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/europe/six-civils-ukrainiens-tues-par-des-frappes-russes-malgre-la-treve-du-nouvel-an-20270101_W3Y56554PRC4PNXUOOIH4KHMQI/"
       }
      ]
     },
     {
-     "date": "2026-12-31",
-     "heure": "22:05",
-     "texte": "Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
+     "date": "2027-01-01",
+     "heure": "07:52",
+     "texte": "En direct : la trêve se poursuit en Ukraine, les Russes n'ont quasiment pas progressé en 2026",
      "origine": "titre",
      "sources": [
       {
        "nom": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie"
+       "url": "https://www.france24.com/fr/europe/20270101-en-direct-la-tr%C3%AAve-se-pousuit-en-ukraine-les-russes-n-ont-quasiment-pas-progress%C3%A9-en-2026"
       }
      ]
     },
     {
-     "date": "2026-12-31",
-     "heure": "20:42",
-     "texte": "Des moteurs chinois dans des drones russes, le nouveau casse-tête de la défense aérienne de l'Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/europe/20261231-des-moteurs-chinois-dans-des-drones-russes-le-nouveau-casse-t%C3%AAte-de-la-d%C3%A9fense-a%C3%A9rienne-de-l-ukraine"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "20:07",
-     "texte": "Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
+     "date": "2027-01-01",
+     "heure": "07:31",
+     "texte": "Au moins trois personnes tuées lors de violations par Moscou de la trêve de Nouvel An, selon Kiev",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-31",
-     "heure": "19:46",
-     "texte": "Guerre en Ukraine : frappes russes pendant la trêve… Le bilan du jeudi 31 décembre",
+     "date": "2027-01-01",
+     "heure": "07:11",
+     "texte": "Ukraine / Russie : une trêve fragile",
      "origine": "titre",
      "sources": [
       {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1772-point-conflit-ukrainien-poutine-aujourdhui-20261231"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/ukraine-russie-une-treve-fragile_8352230.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2026-12-31",
-     "heure": "18:20",
-     "texte": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv",
+     "date": "2027-01-01",
+     "heure": "05:45",
+     "texte": "EN DIRECT, guerre en Ukraine : l’interdiction d’importer du gaz naturel liquéfié russe est entrée en vigueur dans l’Union européenne",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/videos/video/2026/12/31/video-guerre-en-ukraine-en-pleine-treve-un-adolescent-tue-par-un-drone-russe-a-kharkiv_6827012_1669088.html"
+       "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-l-interdiction-d-importer-du-gaz-naturel-liquefie-russe-est-entree-en-vigueur-dans-l-union-europeenne_6825724_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "01:52",
+     "texte": "Guerre en Ukraine : Pour ses vœux, Zelensky tacle Trump et promet la victoire face à la « poule russe »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/ukraine/4272995-20270101-guerre-ukraine-voeux-zelensky-tacle-trump-promet-victoire-face-poule-russe?at_medium=display&at_campaign=149"
       }
      ]
     }
@@ -228,6 +228,18 @@
    ],
    "depeches": [
     {
+     "date": "2027-01-01",
+     "heure": "04:34",
+     "texte": "Guerre au Moyen-Orient : Donald Trump met l’Iran en garde, les Houthistes posent des mines en mer Rouge… Les dernières infos",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-donald-trump-met-liran-en-garde-les-houthistes-posent-des-mines-en-mer-rouge-les-dernieres-infos-44949bd2-04d9-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-31",
      "heure": "17:30",
      "texte": "En Irak, Bagdad accentue la pression sur les milices pro-iraniennes pour reprendre leur contrôle",
@@ -284,18 +296,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-iran-donald-trump-envisage-de-nouvelles-frappes-selon-plusieurs-m%C3%A9dias"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "11:29",
-     "texte": "L'Iran se dit \"prêt\" à une éventuelle reprise de la guerre avec les Etats-Unis",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/l-iran-se-dit-pret-a-toute-eventuelle-reprise-de-la-guerre-par-les-etats-unis_8351207.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -365,6 +365,30 @@
    ],
    "depeches": [
     {
+     "date": "2027-01-01",
+     "heure": "08:14",
+     "texte": "Gaza : 13 morts dont deux enfants dans des frappes israéliennes",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/gaza-13-morts-dont-deux-enfants-dans-des-frappes-israeliennes-20270101_KRAQQJMUXVFRPPNBBT5SZXA6IM/"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "08:10",
+     "texte": "A Gaza, 13 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2027/01/01/a-gaza-13-morts-dont-deux-enfants-de-4-et-15-ans-a-la-suite-de-bombardements-et-de-tirs-israeliens_6827287_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2026-12-31",
      "heure": "17:26",
      "texte": "Gaza : Israël donne jusqu’au 15 avril pour désarmer le Hamas, avant de se laisser le droit «d’agir par tous les moyens nécessaires»",
@@ -409,30 +433,6 @@
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1160096"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "18:00",
-     "texte": "A Gaza, le « cessez-le-feu » meurtrier perdure, malgré l’arrivée de Gadi Eisenkot à la tête du gouvernement israélien",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/30/a-gaza-le-cessez-le-feu-meurtrier-perdure-malgre-l-arrivee-de-gadi-eisenkot-a-la-tete-du-gouvernement-israelien_6826631_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "17:59",
-     "texte": "Gaza toujours interdite d’accès à la presse étrangère par les autorités israéliennes",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/30/gaza-toujours-interdite-d-acces-a-la-presse-etrangere-par-les-autorites-israeliennes_6826630_3210.html"
       }
      ]
     }
@@ -642,6 +642,18 @@
    ],
    "depeches": [
     {
+     "date": "2027-01-01",
+     "heure": "04:34",
+     "texte": "Guerre au Moyen-Orient : Donald Trump met l’Iran en garde, les Houthistes posent des mines en mer Rouge… Les dernières infos",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-donald-trump-met-liran-en-garde-les-houthistes-posent-des-mines-en-mer-rouge-les-dernieres-infos-44949bd2-04d9-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-31",
      "heure": "09:30",
      "texte": "Marieke Brandt, anthropologue : « Pour les houthistes du Yémen, perdre le soutien des tribus constituerait une menace existentielle pour leur pouvoir »",
@@ -698,18 +710,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-a-la-reunion-d-urgence-de-l-onu-apres-le-bombardement-americain-le-secretaire-general-demande-aux-deux-pays-de-renoncer-a-toute-action-militaire_6826037_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "04:24",
-     "texte": "Guerre au Moyen-Orient : 18 morts au Yémen, menace du Hezbollah, frappes israéliennes sur le Liban… Les dernières infos",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-18-morts-au-yemen-menace-du-hezbollah-frappes-israeliennes-sur-le-liban-les-dernieres-infos-59daa488-0271-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
@@ -796,6 +796,18 @@
    ],
    "depeches": [
     {
+     "date": "2027-01-01",
+     "heure": "00:22",
+     "texte": "Soudan: des soldats ukrainiens auraient prêté main-forte aux FSR lors de la chute d'El-Fasher",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20270101-soudan-des-soldats-ukrainiens-auraient-pr%C3%AAt%C3%A9-main-forte-aux-fsr-lors-de-la-chute-d-el-fasher"
+      }
+     ]
+    },
+    {
      "date": "2026-12-31",
      "heure": "18:47",
      "texte": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
@@ -852,18 +864,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261231-est-du-soudan-attaque-de-drones-sur-gedaref-un-cam%C3%A9raman-d-al-jazeera-tu%C3%A9"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "01:28",
-     "texte": "Soudan : une attaque de drones vise Gedaref, un caméraman d'Al Jazeera tué",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere"
       }
      ]
     }
@@ -2848,6 +2848,30 @@
    ],
    "depeches": [
     {
+     "date": "2027-01-01",
+     "heure": "07:09",
+     "texte": "REPORTAGE. \"Nous vivons dans une prison\" : une semaine après les frappes américaines sur Cuba, des habitants épuisés par leurs conditions de vie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/reportage-nous-vivons-dans-une-prison-une-semaine-apres-les-frappes-americaines-sur-cuba-des-habitants-epuises-par-leurs-conditions-de-vie_8352209.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "05:35",
+     "texte": "Attaque contre Cuba : « Je pense qu’ils vont partir »… Trump parie sur l’exil des Castro",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/etats-unis/4273001-20270101-attaque-contre-cuba-pense-vont-partir-trump-parie-exil-castro?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
      "date": "2026-12-31",
      "heure": "22:24",
      "texte": "Cuba: le président Miguel Dìaz-Canel convaincu qu'un «dialogue respectueux» est possible avec Washington",
@@ -2892,30 +2916,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "17:18",
-     "texte": "L’opposition cubaine, grande absente du dialogue entre Washington et La Havane",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/lopposition-cubaine-grande-absente-du-dialogue-entre-washington-et-la-havane-20261231_AGXQEWPQQNEOVEDSHFCNYXUAVI/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "17:16",
-     "texte": "Cuba: dans l’ombre du président Miguel Diaz-Canel, comment la famille Castro continue de peser sur le pouvoir",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-dans-l-ombre-du-pr%C3%A9sident-miguel-diaz-canel-comment-la-famille-castro-continue-de-peser-sur-le-pouvoir"
       }
      ]
     }
