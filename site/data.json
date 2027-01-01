@@ -1,7 +1,7 @@
 {
  "meta": {
-  "genere": "2026-12-31T18:51:28+00:00",
-  "verification": "2026-12-31T18:51:28+00:00",
+  "genere": "2027-01-01T00:45:54+00:00",
+  "verification": "2027-01-01T00:45:54+00:00",
   "mode": "mots-cles",
   "sources_ok": 10,
   "sources_total": 10
@@ -88,6 +88,66 @@
    "depeches": [
     {
      "date": "2026-12-31",
+     "heure": "23:35",
+     "texte": "Australie, Ukraine, France... Les images des célébrations du Nouvel An dans le monde",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/monde/20261231-australie-ukraine-france-les-images-des-c%C3%A9l%C3%A9brations-du-nouvel-an-dans-le-monde"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "22:05",
+     "texte": "Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "20:42",
+     "texte": "Des moteurs chinois dans des drones russes, le nouveau casse-tête de la défense aérienne de l'Ukraine",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/europe/20261231-des-moteurs-chinois-dans-des-drones-russes-le-nouveau-casse-t%C3%AAte-de-la-d%C3%A9fense-a%C3%A9rienne-de-l-ukraine"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "20:07",
+     "texte": "Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "19:46",
+     "texte": "Guerre en Ukraine : frappes russes pendant la trêve… Le bilan du jeudi 31 décembre",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1772-point-conflit-ukrainien-poutine-aujourdhui-20261231"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
      "heure": "18:20",
      "texte": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv",
      "origine": "titre",
@@ -95,66 +155,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/videos/video/2026/12/31/video-guerre-en-ukraine-en-pleine-treve-un-adolescent-tue-par-un-drone-russe-a-kharkiv_6827012_1669088.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "16:47",
-     "texte": "Budget, Ukraine, élections… La Lituanie hérite d’une présidence décisive pour l’avenir de l’Europe",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/europe/budget-ukraine-elections-la-lituanie-herite-dune-presidence-decisive-pour-lavenir-de-leurope-20261231_4I2HMXP6QFBEDNZQQ7RATYFXHQ/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "16:35",
-     "texte": "Pour préserver sa coalition, Giorgia Meloni suspend temporairement ses livraisons d’armes à l’Ukraine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/europe/pour-preserver-sa-coalition-giorgia-meloni-suspend-temporairement-ses-livraisons-darmes-a-lukraine-20261231_AOSHL4NRCJHVFN6EHQXC32FMDA/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "15:15",
-     "texte": "Trêve du nouvel an déjà bafouée, enfant tué à Kharkiv, échange de prisonniers… L’actu de la guerre en Ukraine ce jeudi 31 décembre",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/europe/treve-du-nouvel-an-deja-bafouee-enfant-tue-a-kharkiv-echange-de-prisonniers-lactu-de-la-guerre-en-ukraine-ce-jeudi-31-decembre-20261231_2MTIRNM3AVGGJOZDP7JVTTURYM/"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "14:16",
-     "texte": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky appelle les Ukrainiens à rester unis et à œuvrer pour protéger leur mémoire à l’occasion du Nouvel An",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-un-enfant-mort-a-kharkiv-apres-des-frappes-de-drones-russes-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-en-menant-plusieurs-centaines-d-attaques_6825724_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "14:13",
-     "texte": "Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-enfant-tue-dans-des-frappes-de-drones-russes-a-kharkiv-pendant-la-treve_8351393.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -507,6 +507,30 @@
    "depeches": [
     {
      "date": "2026-12-31",
+     "heure": "23:14",
+     "texte": "Liban: avec les soldats français de la FINUL, aux portes de la zone occupée",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261231-liban-avec-les-soldats-fran%C3%A7ais-de-la-finul-aux-portes-de-la-zone-occup%C3%A9e"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "18:31",
+     "texte": "Pneus enflammés et quartiers paralysés: à Beyrouth, le Hezbollah poursuit ses blocages",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/moyen-orient/20261231-%C3%A0-beyrouth-le-hezbollah-provoque-blocages-et-embouteillages-pour-le-r%C3%A9veillon"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
      "heure": "15:46",
      "texte": "Dans le sud du Liban, des sociétés privées déjà prêtes à prendre le relais des casques bleus",
      "origine": "titre",
@@ -550,30 +574,6 @@
       {
        "nom": "Le Figaro",
        "url": "https://www.lefigaro.fr/international/elle-n-a-pas-atteint-ses-objectifs-mais-a-ete-utile-quel-bilan-pour-la-finul-qui-va-disparaitre-apres-48-ans-de-presence-au-sud-liban-20261231"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "03:18",
-     "texte": "Nouvelle frappe au Liban, \"une continuité de la politique de Benjamin Netanyahu\"",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-nouvelle-frappe-au-liban-une-continuit%C3%A9-de-la-politique-de-benjamin-netanyahu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "20:49",
-     "texte": "Au Liban, Israël dit avoir frappé un car transportant des armes du Hezbollah, qui dément",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-israel-dit-avoir-frappe-un-car-transportant-des-armes-du-hezbollah-qui-dement_8350469.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -821,6 +821,18 @@
     },
     {
      "date": "2026-12-31",
+     "heure": "12:00",
+     "texte": "Soudan : l’escalade des combats fait craindre une contagion régionale",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "ONU Info",
+       "url": "https://news.un.org/feed/view/fr/story/2026/12/1160098"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
      "heure": "10:06",
      "texte": "Le Soudan et l’Ethiopie entraînés dans la spirale de la guerre",
      "origine": "titre",
@@ -852,18 +864,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "16:21",
-     "texte": "Au Soudan, des archéologues détectives traquent les œuvres pillées",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/culture/au-soudan-des-archeologues-detectives-traquent-les-oeuvres-pillees-20261230_JUS65C3XPFFZFO3CACMF7DGPEM/"
       }
      ]
     }
@@ -1054,6 +1054,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-31",
+     "heure": "22:54",
+     "texte": "RDC : Kinshasa et le groupe armé antigouvernemental FRN s’accordent sur une trêve d’un mois",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "21:25",
+     "texte": "Est de la RDC: le FRN et Kinshasa annoncent l'entrée en vigueur d'une «pause humanitaire» d'un mois",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20261231-est-de-la-rdc-le-frn-et-kinshasa-annoncent-l-entr%C3%A9e-en-vigueur-d-une-pause-humanitaire-d-un-mois"
+      }
+     ]
+    },
+    {
      "date": "2026-12-30",
      "heure": "22:27",
      "texte": "RDC: le gouvernement répond à l'enquête de RFI sur l'exposition à l'uranium près des mines de cobalt",
@@ -1098,30 +1122,6 @@
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1160086"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "09:10",
-     "texte": "\"Ils m'ont aspergée d'essence\" : en RD Congo, les agressions de soignants d'Ebola en hausse",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/afrique/20261230-aspergee-essence-rdc-agressions-soignants-ebola-hausse"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "00:07",
-     "texte": "RDC : libération de Jean-Marie Michel Mokoko et André Okombi Salissa, figures de l’opposition graciées par le président Denis Sassou Nguesso",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/30/rdc-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3210.html"
       }
      ]
     }
@@ -1842,6 +1842,30 @@
    ],
    "depeches": [
     {
+     "date": "2026-12-31",
+     "heure": "23:27",
+     "texte": "Haïti: les 300 premiers militaires ivoiriens déployés contre les gangs sont arrivés",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-ha%C3%AFti-les-300-premiers-militaires-ivoiriens-d%C3%A9ploy%C3%A9s-contre-les-gangs-sont-arriv%C3%A9s"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "22:03",
+     "texte": "Arrivée d’un premier contingent ivoirien en Haïti pour rejoindre la force contre les gangs",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/haiti/arrivee-dun-premier-contingent-ivoirien-en-haiti-pour-rejoindre-la-force-contre-les-gangs-70720aa2-0563-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
      "date": "2026-12-29",
      "heure": "18:15",
      "texte": "Côte d'Ivoire : plus de 700 soldats déployés en Haïti pour la lutte anti-gang",
@@ -1886,30 +1910,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/afrique/20261229-ha%C3%AFti-l-arm%C3%A9e-ivoirienne-d%C3%A9ploie-ses-premiers-effectifs-au-sein-de-la-mission-multinationale-de-r%C3%A9pression-des-gangs"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "08:13",
-     "texte": "Haïti fait un nouveau pas vers les élections et publie des listes provisoires des candidats autorisés",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-ha%C3%AFti-les-autorit%C3%A9s-publient-la-liste-des-candidats-autoris%C3%A9s-aux-%C3%A9lections-pr%C3%A9sidentielles-et-l%C3%A9gislatives"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "01:00",
-     "texte": "En Haïti, deux ex-présidents et la veuve de Jovenel Moïse écartés de la course présidentielle",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-haiti-candidats-michel-matelly-jocelerme-privert-martine-moise-ecartes-course-presidentielle"
       }
      ]
     }
@@ -2849,6 +2849,54 @@
    "depeches": [
     {
      "date": "2026-12-31",
+     "heure": "22:24",
+     "texte": "Cuba: le président Miguel Dìaz-Canel convaincu qu'un «dialogue respectueux» est possible avec Washington",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-le-pr%C3%A9sident-miguel-d%C3%ACaz-canel-convaincu-qu-un-dialogue-respectueux-est-possible-avec-washington"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "21:26",
+     "texte": "\"On se sent menacé, personne ne dort plus\" : un 31 décembre aux côtés des Cubains inquiets",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/on-se-sent-menace-personne-ne-dort-plus-un-31-decembre-aux-cotes-des-cubains-inquiets_8351819.html#xtor=RSS-3-%5Bmonde%5D"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "21:15",
+     "texte": "Attaque contre Cuba : Un « dialogue respectueux » est possible avec les Etats-Unis, dit le président Diaz-Canel",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "20 Minutes",
+       "url": "https://www.20minutes.fr/monde/etats-unis/4272974-20261231-attaque-contre-cuba-dialogue-respectueux-possible-etats-unis-dit-president-diaz-canel?at_medium=display&at_campaign=149"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "21:12",
+     "texte": "Cuba : un \"dialogue respectueux\" est possible avec les États-Unis, assure le président Diaz-Canel",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
      "heure": "17:18",
      "texte": "L’opposition cubaine, grande absente du dialogue entre Washington et La Havane",
      "origine": "titre",
@@ -2868,54 +2916,6 @@
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-dans-l-ombre-du-pr%C3%A9sident-miguel-diaz-canel-comment-la-famille-castro-continue-de-peser-sur-le-pouvoir"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "16:42",
-     "texte": "Cuba : Manuel Cuesta, figure de l’opposition sur l’île, a été libéré deux jours après son arrestation",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/4272964-20261231-cuba-manuel-cuesta-figure-opposition-ile-libere-deux-jours-apres-arrestation?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "16:40",
-     "texte": "Cuba: bloqués à l’étranger après les frappes américaines, la joie des Cubains de retour à La Havane",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-apr%C3%A8s-des-nuits-d-angoisse-dans-les-a%C3%A9roports-des-cubains-ont-pu-atterrir-%C3%A0-la-havane"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "16:08",
-     "texte": "\"Une fois le premier coup parti, on ne sait pas comment ça peut tourner\" : à Cuba, la crainte de nouvelles frappes américaines",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/une-fois-le-premier-coup-parti-on-ne-sait-pas-comment-ca-peut-tourner-a-cuba-la-crainte-de-nouvelles-frappes-americaines_8351417.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "15:31",
-     "texte": "« Le seul qui agit, c’est Trump » : pourquoi cet expatrié cubain voit d’un bon œil l’attaque américaine contre son pays",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/cuba/le-seul-qui-agit-cest-trump-pourquoi-cet-expatrie-cubain-voit-dun-bon-il-lattaque-americaine-contre-son-pays-1daaca02-0455-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     }
