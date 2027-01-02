@@ -1,7 +1,7 @@
 window.VIGIE_DATA={
  "meta": {
-  "genere": "2027-01-02T06:37:24+00:00",
-  "verification": "2027-01-02T06:37:24+00:00",
+  "genere": "2027-01-02T14:37:12+00:00",
+  "verification": "2027-01-02T14:37:12+00:00",
   "mode": "mots-cles",
   "sources_ok": 9,
   "sources_total": 10
@@ -88,6 +88,42 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2027-01-02",
+     "heure": "14:30",
+     "texte": "Guerre en Ukraine : fin de la trêve ; Zelensky accuse la Russie de préparer des frappes « massives »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1774-point-conflit-ukrainien-poutine-aujourdhui-20270102"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "09:40",
+     "texte": "EN DIRECT, guerre en Ukraine : la Russie a enfreint le deuxième cessez-le-feu près de 10 000 fois, selon Kiev",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-russie-a-enfreint-le-deuxieme-cessez-le-feu-pres-de-10-000-fois-selon-l-kiev_6825724_3210.html"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "08:39",
+     "texte": "Guerre en Ukraine: les frappes russes reprennent après la fragile trêve du Nouvel An",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/europe/20270102-en-ukraine-la-fragile-tr%C3%AAve-du-nouvel-an-a-pris-fin"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
      "heure": "06:01",
      "texte": "Guerre en Ukraine : la trêve du Nouvel An terminée, 16 civils tués selon Kiev… Le point sur la nuit",
      "origine": "titre",
@@ -119,42 +155,6 @@ window.VIGIE_DATA={
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-deuxieme-treve-doit-prendre-fin-vendredi-soir_6825724_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "19:00",
-     "texte": "A Kiev, des adieux à un soldat dans un cimetière à une soirée festive en club techno, un réveillon entre gravité et détermination : « J’aimerais que ça aille mieux en 2027, mais on n’y croit plus vraiment »",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2027/01/01/a-kiev-des-adieux-a-un-soldat-dans-un-cimetiere-a-une-soiree-festive-en-club-techno-un-reveillon-entre-gravite-et-determination-j-aimerais-que-ca-aille-mieux-en-2027-mais-on-n-y-croit-plus-vraiment_6827337_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "18:16",
-     "texte": "Guerre en Ukraine : Fin du GNL russe en Europe, la Finlande pointe son ennemi, Moscou et Kiev s’accusent sur la trêve",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/ukraine/4273031-20270101-guerre-ukraine-fin-gnl-russe-europe-finlande-pointe-ennemi-moscou-kiev-accusent-treve?at_medium=display&at_campaign=149"
-      }
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "16:26",
-     "texte": "Guerre en Ukraine : six civils tués pendant la trêve… Le bilan du vendredi 1er janvier",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/ukraine-russie-jour-1773-point-conflit-ukrainien-poutine-aujourdhui-20270101"
       }
      ]
     }
@@ -229,73 +229,73 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2027-01-02",
-     "heure": "06:26",
-     "texte": "Les Etats-Unis et Israël ont lancé des bombardements massifs contre l'Iran dans la nuit, Téhéran riposte contre plusieurs pays du Golfe",
+     "heure": "14:31",
+     "texte": "\"La mère de toutes les bombes\" : la GBU-43, l'arme des États-Unis contre le régime iranien",
      "origine": "titre",
      "sources": [
       {
        "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/les-etats-unis-et-israel-ont-lance-des-bombardements-massifs-contre-l-iran-dans-la-nuit-teheran-riposte-contre-plusieurs-pays-du-golfe_8353241.html#xtor=RSS-3-%5Bmonde%5D"
+       "url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/la-mere-de-toutes-les-bombes-la-gbu-43-l-arme-des-etats-unis-contre-le-regime-iranien_8353550.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
      "date": "2027-01-02",
-     "heure": "06:13",
-     "texte": "Les États-Unis et Israël ont frappé l’Iran pendant la nuit, de nombreuses explosions entendues dans plusieurs villes dont Téhéran",
+     "heure": "14:31",
+     "texte": "« Internet n’a heureusement pas été coupé » par les bombardements : sa famille vit en Iran où les États-Unis et Israël ont de nouveau frappé",
      "origine": "titre",
      "sources": [
       {
        "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/iran/les-etats-unis-et-israel-frappent-liran-de-nombreuses-explosions-entendues-dans-plusieurs-villes-dont-teheran-36865e1c-0638-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "url": "https://www.ouest-france.fr/monde/proche-orient/internet-na-heureusement-pas-ete-coupe-par-les-bombardements-sa-famille-vit-en-iran-ou-les-etats-unis-et-israel-ont-de-nouveau-frappe-3a07e480-06af-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     },
     {
      "date": "2027-01-02",
-     "heure": "05:54",
-     "texte": "Les Etats-Unis et Israël lancent une nouvelle série de bombardements contre l’Iran",
+     "heure": "14:29",
+     "texte": "L'Iran visé par des frappes massives américaines et israéliennes, plusieurs hauts responsables tués",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2027/01/02/les-etats-unis-et-israel-lancent-une-nouvelle-serie-de-bombardements-contre-l-iran_6827459_3210.html"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/l-iran-vise-par-des-frappes-massives-americaines-et-israeliennes-plusieurs-hauts-responsables-tues_8353541.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
      "date": "2027-01-02",
-     "heure": "05:33",
-     "texte": "Guerre au Moyen-Orient : Les États-Unis et Israël frappent l’Iran, qui riposte… Le point sur la nuit",
+     "heure": "14:27",
+     "texte": "DIRECT. Guerre au Moyen-Orient : Donald Trump va s'exprimer après les frappes américaines et israéliennes menées en Iran",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Ouest-France",
-       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-les-etats-unis-et-israel-frappent-liran-qui-riposte-le-point-sur-la-nuit-41324512-0636-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
      "date": "2027-01-02",
-     "heure": "05:19",
-     "texte": "EN DIRECT, Iran : ​les Etats-Unis et Israël bombardent massivement l’Iran, disant viser le Guide suprême et les capacités nucléaires de Téhéran",
+     "heure": "14:22",
+     "texte": "DIRECT. Frappes au Moyen-Orient : un général des Gardiens de la révolution tué ; l’Iran riposte",
      "origine": "titre",
      "sources": [
       {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-les-etats-unis-et-israel-bombardent-massivement-l-iran-disant-viser-le-guide-supreme-et-vouloir-annihiler-le-programme-nucleaire-de-teheran_6827344_3210.html"
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/international/guerre-au-moyen-orient-nouvelle-attaque-massive-des-etats-unis-et-israel-contre-l-iran-teheran-riposte-20270102"
       }
      ]
     },
     {
      "date": "2027-01-02",
-     "heure": "01:48",
-     "texte": "Assassinats de responsables et attaques chimiques : la justification des frappes en Iran par Trump",
+     "heure": "14:22",
+     "texte": "EN DIRECT – Guerre au Moyen-Orient : le sort du Guide suprême iranien toujours incertain, un général des Gardiens a été tué",
      "origine": "titre",
      "sources": [
       {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-assassinats-de-responsables-et-attaques-chimiques-la-justification-des-frappes-en-iran-par-trump"
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/en-direct-guerre-au-moyen-orient-les-etats-unis-et-israel-bombardent-massivement-liran-teheran-riposte-20270102_DTL4JDROVNC6LFHZ24DVZUKLXQ/"
       }
      ]
     }
@@ -1055,6 +1055,18 @@ window.VIGIE_DATA={
    "depeches": [
     {
      "date": "2027-01-02",
+     "heure": "09:30",
+     "texte": "CAN, dette sénégalaise, Constitution en RDC: cinq grandes questions qui pourraient marquer l'année 2027 en Afrique",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20270102-can-dette-s%C3%A9n%C3%A9galaise-constitution-en-rdc-cinq-grandes-questions-qui-pourraient-marquer-l-ann%C3%A9e-2027-en-afrique"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
      "heure": "06:11",
      "texte": "RDC: dans les Kivu, une nouvelle forme de solidarité s'organise autour du skate et de la trottinette",
      "origine": "titre",
@@ -1110,18 +1122,6 @@ window.VIGIE_DATA={
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/afrique/20270101-escalade-entre-soudan-%C3%A9thiopie-cessez-le-feu-rdc-ebola-court-toujours-l-hebdo-afrique"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "22:54",
-     "texte": "RDC : Kinshasa et le groupe armé antigouvernemental FRN s’accordent sur une trêve d’un mois",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html"
       }
      ]
     }
@@ -1210,6 +1210,18 @@ window.VIGIE_DATA={
      ]
     },
     {
+     "date": "2027-01-02",
+     "heure": "03:52",
+     "texte": "Burkina Faso: une vingtaine de civils tués par l'armée dans le nord du pays",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20270102-burkina-faso-une-vingtaine-de-civils-tu%C3%A9s-par-l-arm%C3%A9e-dans-le-nord-du-pays"
+      }
+     ]
+    },
+    {
      "date": "2027-01-01",
      "heure": "19:02",
      "texte": "Mali: une frappe de drone de l'armée tue 15 civils dans la région de Ménaka",
@@ -1254,18 +1266,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261231-moussa-kaka-est-une-voix-connue-dans-la-r%C3%A9gion-du-sahel-qui-est-respect%C3%A9-dit-le-chercheur-seidik-abba"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "21:20",
-     "texte": "Les Mahamid fuient le Niger alors que l'échéance d'expulsion approche",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261230-les-mahamid-expuls%C3%A9s-fuient-le-niger-alors-que-les-fronti%C3%A8res-se-ferment-et-que-l-%C3%A9ch%C3%A9ance-approche"
       }
      ]
     }
@@ -2711,6 +2711,18 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2027-01-02",
+     "heure": "10:00",
+     "texte": "Syrie : à Sednaya, religieuses et habitants luttent pour que leur village ne soit plus associé à la prison du régime Assad",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/moyen-orient/syrie-a-sednaya-religieuses-et-habitants-luttent-pour-que-leur-village-ne-soit-plus-associe-a-la-prison-du-regime-assad-20270102_GNRUYXWXQJBDTAFDYKX3FRMWCQ/"
+      }
+     ]
+    },
+    {
      "date": "2026-12-31",
      "heure": "06:06",
      "texte": "Cuba, Iran, Venezuela, Syrie… Quelles sont les opérations militaires menées par Donald Trump depuis le début de son second mandat ?",
@@ -2767,18 +2779,6 @@ window.VIGIE_DATA={
       {
        "nom": "RFI",
        "url": "https://www.rfi.fr/fr/moyen-orient/20261224-syrie-l-explosion-d-une-voiture-fait-trois-morts-et-sept-bless%C3%A9s-%C3%A0-damas"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "17:48",
-     "texte": "En Syrie, l'explosion d'une voiture à Damas fait trois morts et sept blessés",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/revolte-en-syrie/en-syrie-l-explosion-d-une-voiture-a-damas-fait-trois-morts-et-sept-blesses_8343326.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -2848,6 +2848,30 @@ window.VIGIE_DATA={
    ],
    "depeches": [
     {
+     "date": "2027-01-02",
+     "heure": "10:26",
+     "texte": "Cuba: après la frappe américaine, les opposants craignent un durcissement de la répression",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-cuba-apr%C3%A8s-la-frappe-am%C3%A9ricaine-les-opposants-craignent-un-durcissement-de-la-r%C3%A9pression"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "08:00",
+     "texte": "Cuba, fil rouge entre le Vatican et les États-Unis",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "La Croix",
+       "url": "https://www.la-croix.com/religion/cuba-fil-rouge-entre-le-vatican-et-les-etats-unis-20270101"
+      }
+     ]
+    },
+    {
      "date": "2027-01-01",
      "heure": "18:38",
      "texte": "Donald Trump exhume une vieille loi anti-communiste contre la gauche américaine qui défend Cuba",
@@ -2894,30 +2918,6 @@ window.VIGIE_DATA={
        "url": "https://www.liberation.fr/international/amerique/bombardements-des-etats-unis-sur-la-havane-cuba-reconnait-la-fabrication-de-drones-defensifs-dans-les-installations-touchees-20270101_5VHIQOAAFBCSHKIAYV2MO5LO3U/"
       }
      ]
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "17:15",
-     "texte": "Cuba reconnaît avoir fabriqué des drones \"défensifs\" sur les installations bombardées par les Etats-Unis",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-bombardees-par-les-etats-unis_8352701.html#xtor=RSS-3-%5Bmonde%5D"
-      }
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "17:10",
-     "texte": "Frappes sur Cuba : le « Communist Control Act », cette loi de la guerre froide que Trump veut exhumer",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/frappes-sur-cuba-le-communist-control-act-cette-loi-de-la-guerre-froide-que-trump-veut-exhumer-20270101"
-      }
-     ]
     }
    ]
   },
@@ -2960,6 +2960,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2027-01-02",
+     "heure": "07:42",
+     "texte": "Au Venezuela, un an après la chute de Maduro, dissidents et exilés prennent le chemin du retour",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Libération",
+       "url": "https://www.liberation.fr/international/amerique/au-venezuela-un-an-apres-la-chute-de-maduro-dissidents-et-exiles-prennent-le-chemin-du-retour-20270102_UJFQUSGNVZDLVDEB7H5ZJQ4WZM/"
+      }
+     ]
+    },
     {
      "date": "2027-01-01",
      "heure": "23:02",
@@ -3019,18 +3031,6 @@ window.VIGIE_DATA={
        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-vivre-ici-c-est-un-cauchemar-six-mois-apr%C3%A8s-le-s%C3%A9isme-les-v%C3%A9n%C3%A9zu%C3%A9liens-toujours-sans-logement-stable"
       }
      ]
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "17:28",
-     "texte": "Cuba-Venezuela : peut-on comparer Díaz-Canel et Maduro ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-venezuela-peut-on-comparer-d%C3%ADaz-canel-et-maduro"
-      }
-     ]
     }
    ]
   },
@@ -3078,6 +3078,18 @@ window.VIGIE_DATA={
     }
    ],
    "depeches": [
+    {
+     "date": "2027-01-02",
+     "heure": "13:01",
+     "texte": "Dans l’œil du dessinateur Frap. Le nouveau Yalta : le partage façon Donald Trump, Vladimir Poutine et Xi Jinping",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/politique/dans-lil-du-dessinateur-frap-le-nouveau-yalta-le-partage-facon-donald-trump-vladimir-poutine-et-xi-jinping-903a5dda-069e-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
     {
      "date": "2026-12-14",
      "heure": "05:00",
