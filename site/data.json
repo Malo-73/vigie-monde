@@ -1,9 +1,9 @@
 {
  "meta": {
-  "genere": "2027-01-01T23:48:10+00:00",
-  "verification": "2027-01-01T23:48:10+00:00",
+  "genere": "2027-01-02T06:37:24+00:00",
+  "verification": "2027-01-02T06:37:24+00:00",
   "mode": "mots-cles",
-  "sources_ok": 10,
+  "sources_ok": 9,
   "sources_total": 10
  },
  "situations": [
@@ -87,6 +87,30 @@
    ],
    "depeches": [
     {
+     "date": "2027-01-02",
+     "heure": "06:01",
+     "texte": "Guerre en Ukraine : la trêve du Nouvel An terminée, 16 civils tués selon Kiev… Le point sur la nuit",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-la-treve-du-nouvel-an-terminee-16-civils-tues-selon-kiev-le-point-sur-la-nuit-63065096-066f-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "04:01",
+     "texte": "EN DIRECT, guerre en Ukraine : la deuxième trêve a pris fin vendredi soir",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-deuxieme-treve-a-pris-fin-vendredi-soir_6825724_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2027-01-01",
      "heure": "20:02",
      "texte": "EN DIRECT, guerre en Ukraine : la deuxième trêve a pris fin vendredi soir",
@@ -131,30 +155,6 @@
       {
        "nom": "La Croix",
        "url": "https://www.la-croix.com/international/ukraine-russie-jour-1773-point-conflit-ukrainien-poutine-aujourdhui-20270101"
-      }
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "15:34",
-     "texte": "Guerre en Ukraine : une trêve de Nouvel an fragile",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-guerre-en-ukraine-une-tr%C3%AAve-de-nouvel-an-fragile"
-      }
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "14:46",
-     "texte": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An semble globalement tenir, malgré des accusations réciproques de violation du cessez-le-feu",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-semble-globalement-tenir-malgre-des-accusations-reciproques-de-violer-le-cessez-le-feu_6825724_3210.html"
       }
      ]
     }
@@ -228,74 +228,74 @@
    ],
    "depeches": [
     {
-     "date": "2027-01-01",
-     "heure": "23:26",
-     "texte": "Guerre au Moyen-Orient : Les Etats-Unis et Israël lancent une nouvelle série de frappes contre l’Iran",
+     "date": "2027-01-02",
+     "heure": "06:26",
+     "texte": "Les Etats-Unis et Israël ont lancé des bombardements massifs contre l'Iran dans la nuit, Téhéran riposte contre plusieurs pays du Golfe",
      "origine": "titre",
      "sources": [
       {
-       "nom": "20 Minutes",
-       "url": "https://www.20minutes.fr/monde/etats-unis/4273044-20270102-guerre-moyen-orient-etats-unis-israel-lancent-nouvelle-serie-frappes-contre-iran?at_medium=display&at_campaign=149"
+       "nom": "Franceinfo",
+       "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/les-etats-unis-et-israel-ont-lance-des-bombardements-massifs-contre-l-iran-dans-la-nuit-teheran-riposte-contre-plusieurs-pays-du-golfe_8353241.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     },
     {
-     "date": "2027-01-01",
-     "heure": "23:01",
-     "texte": "DIRECT - Les États-Unis et Israël bombardent l'Iran, Trump évoque une «attaque rarement vue»",
+     "date": "2027-01-02",
+     "heure": "06:13",
+     "texte": "Les États-Unis et Israël ont frappé l’Iran pendant la nuit, de nombreuses explosions entendues dans plusieurs villes dont Téhéran",
      "origine": "titre",
      "sources": [
       {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan"
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/iran/les-etats-unis-et-israel-frappent-liran-de-nombreuses-explosions-entendues-dans-plusieurs-villes-dont-teheran-36865e1c-0638-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
       }
      ]
     },
     {
-     "date": "2027-01-01",
-     "heure": "22:45",
-     "texte": "EN DIRECT, Iran : les Etats-Unis et Israël confirment avoir lancé une attaque « conjointe » sur plusieurs villes iraniennes",
+     "date": "2027-01-02",
+     "heure": "05:54",
+     "texte": "Les Etats-Unis et Israël lancent une nouvelle série de bombardements contre l’Iran",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-iran-des-explosions-entendues-a-teheran-et-a-machhad-deuxieme-ville-du-pays_6827344_3210.html"
+       "url": "https://www.lemonde.fr/international/article/2027/01/02/les-etats-unis-et-israel-lancent-une-nouvelle-serie-de-bombardements-contre-l-iran_6827459_3210.html"
       }
      ]
     },
     {
-     "date": "2027-01-01",
-     "heure": "20:33",
-     "texte": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+     "date": "2027-01-02",
+     "heure": "05:33",
+     "texte": "Guerre au Moyen-Orient : Les États-Unis et Israël frappent l’Iran, qui riposte… Le point sur la nuit",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Ouest-France",
+       "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-les-etats-unis-et-israel-frappent-liran-qui-riposte-le-point-sur-la-nuit-41324512-0636-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "05:19",
+     "texte": "EN DIRECT, Iran : ​les Etats-Unis et Israël bombardent massivement l’Iran, disant viser le Guide suprême et les capacités nucléaires de Téhéran",
      "origine": "titre",
      "sources": [
       {
        "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html"
+       "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-les-etats-unis-et-israel-bombardent-massivement-l-iran-disant-viser-le-guide-supreme-et-vouloir-annihiler-le-programme-nucleaire-de-teheran_6827344_3210.html"
       }
      ]
     },
     {
-     "date": "2027-01-01",
-     "heure": "17:27",
-     "texte": "Frappes américaines sur Cuba : pourquoi l’Iran se retrouve-t-il au cœur de la crise ?",
+     "date": "2027-01-02",
+     "heure": "01:48",
+     "texte": "Assassinats de responsables et attaques chimiques : la justification des frappes en Iran par Trump",
      "origine": "titre",
      "sources": [
       {
-       "nom": "La Croix",
-       "url": "https://www.la-croix.com/international/frappes-americaines-sur-cuba-pourquoi-l-iran-se-retrouve-t-il-au-cour-de-la-crise-20270101"
-      }
-     ]
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "17:00",
-     "texte": "L'Iran resserre son blocus sur le détroit d'Ormuz contre les navires transitant par Israël",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/moyen-orient/20270101-l-iran-resserre-son-blocus-sur-le-d%C3%A9troit-d-ormuz-contre-les-navires-transitant-par-isra%C3%ABl"
+       "nom": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-assassinats-de-responsables-et-attaques-chimiques-la-justification-des-frappes-en-iran-par-trump"
       }
      ]
     }
@@ -506,6 +506,18 @@
    ],
    "depeches": [
     {
+     "date": "2027-01-02",
+     "heure": "05:30",
+     "texte": "Dans le sud du Liban, les restes explosifs de la guerre font peser un danger mortel : « Si je passe un appel, est-ce que je ne risque pas de déclencher la bombe ? »",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "Le Monde",
+       "url": "https://www.lemonde.fr/international/article/2027/01/02/dans-le-sud-du-liban-les-restes-explosifs-de-la-guerre-font-peser-un-danger-mortel-si-je-passe-un-appel-est-ce-que-je-ne-risque-pas-de-declencher-la-bombe_6827458_3210.html"
+      }
+     ]
+    },
+    {
      "date": "2027-01-01",
      "heure": "11:42",
      "texte": "Liban : le Hezbollah bloque à nouveau des routes à Beyrouth",
@@ -562,18 +574,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/moyen-orient/20261231-finul-liban-bilan-mandat-israel-casques-bleus-maintien-paix-onu"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "08:59",
-     "texte": "Retrait des Casques bleus du Sud-Liban : quelle solution après la Finul ?",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/focus/20261231-retrait-des-casques-bleus-du-sud-liban-quelle-solution-apr%C3%A8s-la-finul"
       }
      ]
     }
@@ -1054,6 +1054,30 @@
    ],
    "depeches": [
     {
+     "date": "2027-01-02",
+     "heure": "06:11",
+     "texte": "RDC: dans les Kivu, une nouvelle forme de solidarité s'organise autour du skate et de la trottinette",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20270102-rdc-dans-les-kivu-une-nouvelle-forme-de-solidarit%C3%A9-s-organise-autour-du-skate-et-de-la-trottinette"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "22:19",
+     "texte": "Est de la RDC: la trêve déjà fragilisée, le FRN dénonce des attaques",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20270101-est-de-la-rdc-la-tr%C3%AAve-d%C3%A9j%C3%A0-fragilis%C3%A9e-le-frn-d%C3%A9noncent-des-attaques"
+      }
+     ]
+    },
+    {
      "date": "2027-01-01",
      "heure": "21:57",
      "texte": "RD Congo : trêve d'un mois dans l'est entre les forces gouvernementales et les rebelles du FRN",
@@ -1098,30 +1122,6 @@
       {
        "nom": "Le Monde",
        "url": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "21:25",
-     "texte": "Est de la RDC: le FRN et Kinshasa annoncent l'entrée en vigueur d'une «pause humanitaire» d'un mois",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261231-est-de-la-rdc-le-frn-et-kinshasa-annoncent-l-entr%C3%A9e-en-vigueur-d-une-pause-humanitaire-d-un-mois"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "22:27",
-     "texte": "RDC: le gouvernement répond à l'enquête de RFI sur l'exposition à l'uranium près des mines de cobalt",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "RFI",
-       "url": "https://www.rfi.fr/fr/afrique/20261230-rdc-le-gouvernement-r%C3%A9pond-%C3%A0-l-enqu%C3%AAte-de-rfi-sur-l-exposition-%C3%A0-l-uranium-pr%C3%A8s-des-mines-de-cobalt"
       }
      ]
     }
@@ -1198,6 +1198,18 @@
    ],
    "depeches": [
     {
+     "date": "2027-01-02",
+     "heure": "06:31",
+     "texte": "L'UE appelle à renouer avec l'AES: «Il s'agit avant tout de ne pas abandonner le Sahel aux autres puissances»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20270102-l-ue-appelle-%C3%A0-renouer-avec-l-aes-il-s-agit-avant-tout-de-ne-pas-abandonner-le-sahel-aux-autres-puissances"
+      }
+     ]
+    },
+    {
      "date": "2027-01-01",
      "heure": "19:02",
      "texte": "Mali: une frappe de drone de l'armée tue 15 civils dans la région de Ménaka",
@@ -1254,18 +1266,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261230-les-mahamid-expuls%C3%A9s-fuient-le-niger-alors-que-les-fronti%C3%A8res-se-ferment-et-que-l-%C3%A9ch%C3%A9ance-approche"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "16:00",
-     "texte": "Sommés de quitter le Niger avant le 31 décembre, des dizaines de milliers d’Arabes mahamid fuient vers le Tchad et le Nigeria",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Le Monde",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/30/sommes-de-quitter-le-niger-avant-le-31-decembre-des-dizaines-de-milliers-d-arabes-mahamid-fuient-vers-le-tchad-et-le-nigeria_6826611_3212.html"
       }
      ]
     }
@@ -1595,6 +1595,18 @@
    ],
    "depeches": [
     {
+     "date": "2027-01-02",
+     "heure": "05:47",
+     "texte": "La Somalie s'inquiète des conséquences de l'interdiction américaine des transferts d'argent",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/afrique/20270102-la-somalie-s-inqui%C3%A8te-des-cons%C3%A9quences-de-l-interdiction-am%C3%A9ricaine-des-transferts-d-argent"
+      }
+     ]
+    },
+    {
      "date": "2026-12-31",
      "heure": "15:00",
      "texte": "Donald Trump interdit les transferts d’argent vers la Somalie à partir des Etats-Unis",
@@ -1651,18 +1663,6 @@
       {
        "nom": "ONU Info",
        "url": "https://news.un.org/feed/view/fr/story/2026/12/1160066"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "11:41",
-     "texte": "Le chef des droits de l'homme de l'ONU \"consterné\" par le plan américain d'expulsion de réfugiés somaliens",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Franceinfo",
-       "url": "https://www.franceinfo.fr/monde/usa/le-chef-des-droits-de-l-homme-de-l-onu-consterne-par-le-plan-americain-d-expulsion-de-refugies-somaliens_8342822.html#xtor=RSS-3-%5Bmonde%5D"
       }
      ]
     }
@@ -2962,6 +2962,18 @@
    "depeches": [
     {
      "date": "2027-01-01",
+     "heure": "23:02",
+     "texte": "Venezuela, un an après la chute de Maduro: «On vit comme des pauvres dans un pays de riches»",
+     "origine": "titre",
+     "sources": [
+      {
+       "nom": "RFI",
+       "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20270101-venezuela-un-an-apr%C3%A8s-la-chute-de-maduro-on-vit-comme-des-pauvres-dans-un-pays-de-riches"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
      "heure": "09:27",
      "texte": "Venezuela: six mois après les séismes, un quotidien marqué par la précarité et l'interminable recherche des morts",
      "origine": "titre",
@@ -3017,18 +3029,6 @@
       {
        "nom": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-venezuela-peut-on-comparer-d%C3%ADaz-canel-et-maduro"
-      }
-     ]
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "12:45",
-     "texte": "Du Guatemala à Cuba, en passant par le Chili et le Venezuela… Ces interventions militaires des Etats-Unis en Amérique latine",
-     "origine": "titre",
-     "sources": [
-      {
-       "nom": "Libération",
-       "url": "https://www.liberation.fr/international/amerique/du-guatemala-a-cuba-en-passant-par-le-chili-et-le-venezuela-ces-interventions-militaires-des-etats-unis-en-amerique-latine-20261228_G422BZJJPNDK7CHPALR4LRUFKI/"
       }
      ]
     }
